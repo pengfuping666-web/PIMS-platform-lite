@@ -1,0 +1,91 @@
+{
+ "canonical_to_internal": {
+  "UGFAIRIUMAVXCW-UHFFFAOYSA-N": [
+   "CO"
+  ],
+  "CURLTUGMZLYLDI-UHFFFAOYSA-N": [
+   "CO2"
+  ],
+  "YZCKVEUIGOORGS-UHFFFAOYSA-N": [
+   "H"
+  ],
+  "QVGXLLKOCUKJST-UHFFFAOYSA-N": [
+   "O"
+  ],
+  "TUJKJAMUKRIRHC-UHFFFAOYSA-N": [
+   "OH"
+  ],
+  "UFHFLCQGNIYNRP-UHFFFAOYSA-N": [
+   "H2"
+  ],
+  "MYMOFIZGZYHOMD-UHFFFAOYSA-N": [
+   "O2"
+  ],
+  "OUUQCZGPVNCOIJ-UHFFFAOYSA-N": [
+   "HO2"
+  ],
+  "XLYOFNOQVPJJNP-UHFFFAOYSA-N": [
+   "H2O"
+  ],
+  "MHAJPDPJQMAIIY-UHFFFAOYSA-N": [
+   "H2O2"
+  ],
+  "VNWKTOKETHGBQD-UHFFFAOYSA-N": [
+   "CH4"
+  ],
+  "WCYWZMWISLQXQU-UHFFFAOYSA-N": [
+   "CH3"
+  ],
+  "OKKJLVBELUTLKV-UHFFFAOYSA-N": [
+   "CH3OH"
+  ],
+  "GRVDJDISBSALJP-UHFFFAOYSA-N": [
+   "CH3O"
+  ],
+  "WSFSSNUMVMOOMR-UHFFFAOYSA-N": [
+   "CH2O"
+  ],
+  "CFHIDWOYWUOIHU-UHFFFAOYSA-N": [
+   "HCO"
+  ],
+  "XKRFYHLGVUSROY-UHFFFAOYSA-N": [
+   "AR"
+  ],
+  "IJGRMHOSHXDMSA-UHFFFAOYSA-N": [
+   "N2"
+  ]
+ },
+ "internal_to_canonical": {
+  "CO": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+  "CO2": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+  "H": "YZCKVEUIGOORGS-UHFFFAOYSA-N",
+  "O": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+  "OH": "TUJKJAMUKRIRHC-UHFFFAOYSA-N",
+  "H2": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+  "O2": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+  "HO2": "OUUQCZGPVNCOIJ-UHFFFAOYSA-N",
+  "H2O": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+  "H2O2": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+  "CH4": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+  "CH3": "WCYWZMWISLQXQU-UHFFFAOYSA-N",
+  "CH3OH": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+  "CH3O": "GRVDJDISBSALJP-UHFFFAOYSA-N",
+  "CH2O": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+  "HCO": "CFHIDWOYWUOIHU-UHFFFAOYSA-N",
+  "AR": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+  "N2": "IJGRMHOSHXDMSA-UHFFFAOYSA-N"
+ },
+ "coverage": {
+  "mapped_internal": 18,
+  "total_internal": 20,
+  "mapped_canonical": 18,
+  "total_canonical": 76
+ },
+ "unmapped_count": 2,
+ "unmapped_sample": [
+  "HOCO",
+  "CH2OH"
+ ],
+ "mechanism_id": "respecth_methanol_rasmussen_2008",
+ "canonical_species_file": "../../species_canonical.json"
+}

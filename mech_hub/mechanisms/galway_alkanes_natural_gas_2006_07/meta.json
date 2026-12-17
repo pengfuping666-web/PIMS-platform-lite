@@ -1,0 +1,148 @@
+{
+ "mech_id": "galway_alkanes_natural_gas_2006_07",
+ "display_name": "Natural Gas (2006/07) [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Alkanes",
+ "year": 2006,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Alkanes/Natural_Gas_2006_07/c3_41_mech.dat",
+  "thermo": "Galway_Mechanisms/library/Alkanes/Natural_Gas_2006_07/c3_41_thermo.dat",
+  "transport": "Galway_Mechanisms/library/Alkanes/Natural_Gas_2006_07/c3_41_tran.dat",
+  "sha256": "3dd082cd57b90db44a8684dd2311093c4c3a8c4a0f80b659a64d046492a1eba1"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/c3_41_mech.dat",
+ "counts": {
+  "n_species": 118,
+  "n_reactions_chemkin": 665,
+  "n_reactions_cantera": 1246,
+  "n_species_cantera": 118
+ },
+ "elements": [
+  "c",
+  "h",
+  "n",
+  "o",
+  "ar",
+  "he"
+ ],
+ "fuels": [
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 45,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 28,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 60,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 51,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 48,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 35,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 35,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 38,
+    "rx_fuel_reactant": 35,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 109,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 94,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Alkanes",
+  "year": 2006,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 44,
+  "total_internal": 118,
+  "mapped_canonical": 40,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "35ab04ff9b9cae6898411f2c508a1a4b577bab861f5cca618da9d171f88d8e54",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

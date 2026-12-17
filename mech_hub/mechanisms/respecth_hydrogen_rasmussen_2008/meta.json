@@ -1,0 +1,79 @@
+{
+ "mech_id": "respecth_hydrogen_rasmussen_2008",
+ "display_name": "Rasmussen-2008 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "hydrogen",
+ "year": 2008,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Rasmussen2008_mech_H.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/hydrogen/chem_Rasmussen2008_mech_H.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Rasmussen2008_mech_H.tran",
+  "sha256": "5fb4e85ae478a4e507b3f1d5e2de4dd2db7b28df6b57eaf834635b6fef9e32d0"
+ },
+ "source_url": "/mechanisms/hydrogen/truncated/chem_Rasmussen2008_mech_H.inp",
+ "counts": {
+  "n_species": 10,
+  "n_reactions_chemkin": 30,
+  "n_reactions_cantera": 30,
+  "n_species_cantera": 10
+ },
+ "elements": [],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "hydrogen",
+  "year": 2008,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 10,
+  "total_internal": 10,
+  "mapped_canonical": 10,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "8531f90db1c4ed779ecc69facd74968e057e945b7f5abff26a7309ee7f97f652",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

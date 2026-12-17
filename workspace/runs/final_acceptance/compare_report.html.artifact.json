@@ -1,0 +1,15 @@
+{
+  "run_id": "final_acceptance",
+  "artifact_id": "compare_report",
+  "kind": "compare_report",
+  "rel_path": "compare_report.html",
+  "sha256": "66b71dd48d8f860d98f7253f0866e7174d5717cfdf0a2d52d1655eb1ffed8181",
+  "metadata": {
+    "n_curves": 0,
+    "estimated_curves": [],
+    "missing_license_curves": [],
+    "quantity": "mole_fraction",
+    "synthetic_demo": true,
+    "case_id": "demo_methane_realhub"
+  }
+}

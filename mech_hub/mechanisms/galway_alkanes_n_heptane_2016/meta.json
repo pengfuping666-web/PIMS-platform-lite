@@ -1,0 +1,204 @@
+{
+ "mech_id": "galway_alkanes_n_heptane_2016",
+ "display_name": "n-Heptane [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Alkanes",
+ "year": 2016,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Alkanes/n-Heptane_2016/nc7_16mech.dat.txt",
+  "thermo": "Galway_Mechanisms/library/Alkanes/n-Heptane_2016/nc7_16therm.dat.txt",
+  "transport": "Galway_Mechanisms/library/Alkanes/n-Heptane_2016/nc7_16tran.dat.txt",
+  "sha256": "9f6bc7101d34d7cea07e1cf90d05648e5f54f8cf8ae5de0176b0d7987d7e734e"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/n-heptane/nc7_16mech.dat.txt",
+ "counts": {
+  "n_species": 1268,
+  "n_reactions_chemkin": 5336,
+  "n_reactions_cantera": 5336,
+  "n_species_cantera": 1268
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "heptane",
+  "hexane",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "pentane",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 0,
+    "specific_count": 29
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 203,
+    "rx_fuel_reactant": 149,
+    "rx_fuel_product": 54,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 56,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 37,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 36,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 206,
+    "rx_fuel_reactant": 56,
+    "rx_fuel_product": 150,
+    "specific_count": 0
+   },
+   "heptane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 67,
+    "rx_fuel_reactant": 67,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 48,
+    "rx_fuel_reactant": 48,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 231,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 210,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 189,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 171,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 121,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 95,
+    "specific_count": 0
+   },
+   "pentane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 48,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 172,
+    "rx_fuel_reactant": 70,
+    "rx_fuel_product": 102,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 372,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 332,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Alkanes",
+  "year": 2016,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 62,
+  "total_internal": 1268,
+  "mapped_canonical": 51,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "fb5e9c3fb290dcea9d37b3a8940e9e0254a3a2abf7794a31c378c0f273ff205e",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

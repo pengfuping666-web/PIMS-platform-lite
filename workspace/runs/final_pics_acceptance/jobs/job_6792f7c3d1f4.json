@@ -1,0 +1,26 @@
+{
+  "job_id": "job_6792f7c3d1f4",
+  "run_id": "final_pics_acceptance",
+  "status": "succeeded",
+  "created_at": "2026-12-16T21:30:49.962807Z",
+  "updated_at": "2026-12-16T21:31:07.716621Z",
+  "progress": 1.0,
+  "result_refs": [
+    {
+      "run_id": "final_pics_acceptance",
+      "artifact_id": "sim_galway_butane_2010",
+      "kind": "sim_curves",
+      "rel_path": "tmp/galway_butane_2010.parquet",
+      "sha256": "dd78000360bb41324b3812d85d003d9faeef70a3c2f908afe48109b9f19cce2d",
+      "metadata": {
+        "mech_id": "galway_butane_2010",
+        "n_rows": 8,
+        "warnings": [],
+        "reactor_type": "PFR_0D_approx",
+        "isothermal": true,
+        "x_name": "T_K"
+      }
+    }
+  ],
+  "error": null
+}

@@ -1,0 +1,148 @@
+{
+ "mech_id": "llnl_organophosphorus_compounds_under_incineration_conditions",
+ "display_name": "under-incineration-conditions [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "organophosphorus-compounds",
+ "year": 0,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/organophosphorus-compounds/under-incineration-conditions/mecph_v2b.txt",
+  "thermo": "LLNL_Mechanisms/library/organophosphorus-compounds/under-incineration-conditions/orgphos_thermo_v5.txt",
+  "transport": null,
+  "sha256": "48194ffc53193af2e708bca41e10f90f07a934d17f8846395d00d3e06913d081"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/2020-10/mecph_v2b.txt",
+ "counts": {
+  "n_species": 158,
+  "n_reactions_chemkin": 775,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [
+  "h",
+  "c",
+  "o",
+  "n",
+  "f",
+  "p",
+  "ar"
+ ],
+ "fuels": [
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propanol",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 20,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 38,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 22,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 76,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 69,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 64,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 54,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 17,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 26,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 4,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 53,
+    "rx_fuel_reactant": 31,
+    "rx_fuel_product": 22,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 114,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 104,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "organophosphorus-compounds",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 39,
+  "total_internal": 158,
+  "mapped_canonical": 35,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: *******************************************************************************\nNo thermo data found for species 'pofh[oh]'\n*******************************************************************************\nNo thermo data found for species 'pof[oh]'\n*******************************************************************************\nUnable to convert mechanism due to errors. Please check\nhttps://cantera.org/stable/userguide/ck2yaml-tutorial.html#debugging-common-errors-in-ck-files\nfor the correct Chemkin syntax.\n"
+ },
+ "duplicates": []
+}

@@ -1,0 +1,24 @@
+{
+  "job_id": "job_3b55c8da406d",
+  "run_id": "final_acceptance",
+  "status": "succeeded",
+  "created_at": "2026-12-16T16:48:42.645734Z",
+  "updated_at": "2026-12-16T16:48:51.850218Z",
+  "progress": 1.0,
+  "result_refs": [
+    {
+      "run_id": "final_acceptance",
+      "artifact_id": "sim_respecth_methane_konnov_2017",
+      "kind": "sim_curves",
+      "rel_path": "tmp/respecth_methane_konnov_2017.parquet",
+      "sha256": "c7b4764ffd325b84cbce4b6acdcd94912ccbb0a23cbe479253af3306689ed66b",
+      "metadata": {
+        "mech_id": "respecth_methane_konnov_2017",
+        "n_rows": 40,
+        "warnings": [],
+        "reactor_type": "PFR_0D_approx"
+      }
+    }
+  ],
+  "error": null
+}

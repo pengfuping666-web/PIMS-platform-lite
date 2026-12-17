@@ -1,0 +1,89 @@
+{
+  "metrics": {
+    "per_species": {
+      "canonical:VXNZUUAINFGPBY-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 4.6495949401621886e-14,
+        "mae": 2.2692012656942706e-18,
+        "r2": 1.0,
+        "mapping_type": "lumped_sum",
+        "pics_curve_id": []
+      }
+    },
+    "overall": {
+      "n_species": 1,
+      "log_rmse": 4.6495949401621886e-14,
+      "mae": 2.2692012656942706e-18,
+      "r2": 1.0
+    },
+    "n_species": 1
+  },
+  "warnings": [
+    "PICS licence metadata missing: ['PICS_0097_104c7c6a_01', 'PICS_0098_2a25a905_01', 'PICS_0100_1714bcd9_01']"
+  ],
+  "provenance": [
+    {
+      "curve_id": "PICS_0097_104c7c6a_01",
+      "dataset": "PICS_reference_table",
+      "species_key": "C4H8",
+      "species_name": "1-Butene",
+      "formula": "C4H8",
+      "canonical_identity": null,
+      "identity_status": "pending",
+      "process_type": "photoionisation",
+      "channel": "total",
+      "mz_value": null,
+      "absolute_or_relative": "absolute",
+      "estimated_flag": false,
+      "energy_min_eV": 9.588255531224194,
+      "energy_max_eV": 11.817885663510594,
+      "uncertainty_class": null,
+      "reference": "H. Koizumi, J. Chem. Phys. 1991, 95 (8), 5846-5852.",
+      "license": null,
+      "point_count": 128,
+      "source_uri": "PICS参照表.xlsx#row=911"
+    },
+    {
+      "curve_id": "PICS_0098_2a25a905_01",
+      "dataset": "PICS_reference_table",
+      "species_key": "C4H8-2",
+      "species_name": "cis-2-Butene",
+      "formula": "C4H8-2",
+      "canonical_identity": null,
+      "identity_status": "pending",
+      "process_type": "photoionisation",
+      "channel": "total",
+      "mz_value": null,
+      "absolute_or_relative": "absolute",
+      "estimated_flag": false,
+      "energy_min_eV": 9.248473958493715,
+      "energy_max_eV": 11.820528301134129,
+      "uncertainty_class": null,
+      "reference": "H. Koizumi, J. Chem. Phys. 1991, 95 (8), 5846-5852.",
+      "license": null,
+      "point_count": 166,
+      "source_uri": "PICS参照表.xlsx#row=925"
+    },
+    {
+      "curve_id": "PICS_0100_1714bcd9_01",
+      "dataset": "PICS_reference_table",
+      "species_key": "iC4H8",
+      "species_name": "Isobutene",
+      "formula": "iC4H8",
+      "canonical_identity": null,
+      "identity_status": "pending",
+      "process_type": "photoionisation",
+      "channel": "total",
+      "mz_value": null,
+      "absolute_or_relative": "absolute",
+      "estimated_flag": false,
+      "energy_min_eV": 9.24732729422538,
+      "energy_max_eV": 11.777568042573863,
+      "uncertainty_class": null,
+      "reference": "H. Koizumi, J. Chem. Phys. 1991, 95 (8), 5846-5852.",
+      "license": null,
+      "point_count": 173,
+      "source_uri": "PICS参照表.xlsx#row=948"
+    }
+  ]
+}

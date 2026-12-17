@@ -1,0 +1,15 @@
+{
+  "run_id": "final_pics_acceptance",
+  "artifact_id": "compare_aligned",
+  "kind": "compare_aligned",
+  "rel_path": "compare_aligned.parquet",
+  "sha256": "fb37aee166b2b492f5c5284714d1bbcf1f4a4a45db0736c6a4cc075c177208c8",
+  "metadata": {
+    "quantity": "mole_fraction",
+    "normalization": null,
+    "n_points": 4,
+    "mech_ids": [
+      "galway_butane_2010"
+    ]
+  }
+}

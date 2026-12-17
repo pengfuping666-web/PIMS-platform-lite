@@ -1,0 +1,82 @@
+{
+ "canonical_to_internal": {
+  "XKRFYHLGVUSROY-UHFFFAOYSA-N": [
+   "AR"
+  ],
+  "YZCKVEUIGOORGS-UHFFFAOYSA-N": [
+   "H"
+  ],
+  "UFHFLCQGNIYNRP-UHFFFAOYSA-N": [
+   "H2"
+  ],
+  "XLYOFNOQVPJJNP-UHFFFAOYSA-N": [
+   "H2O"
+  ],
+  "MHAJPDPJQMAIIY-UHFFFAOYSA-N": [
+   "H2O2"
+  ],
+  "SWQJXJOGLNCZEY-UHFFFAOYSA-N": [
+   "HE"
+  ],
+  "OUUQCZGPVNCOIJ-UHFFFAOYSA-N": [
+   "HO2"
+  ],
+  "IJGRMHOSHXDMSA-UHFFFAOYSA-N": [
+   "N2"
+  ],
+  "GQPLMRYTRLFLPF-UHFFFAOYSA-N": [
+   "N2O"
+  ],
+  "QGZKDVFQNNGYKY-UHFFFAOYSA-N": [
+   "NH3"
+  ],
+  "ODUCDPQEXGNKDN-UHFFFAOYSA-N": [
+   "NO"
+  ],
+  "JCXJVPUVTGWSNB-UHFFFAOYSA-N": [
+   "NO2"
+  ],
+  "QVGXLLKOCUKJST-UHFFFAOYSA-N": [
+   "O"
+  ],
+  "MYMOFIZGZYHOMD-UHFFFAOYSA-N": [
+   "O2"
+  ],
+  "TUJKJAMUKRIRHC-UHFFFAOYSA-N": [
+   "OH"
+  ]
+ },
+ "internal_to_canonical": {
+  "AR": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+  "H": "YZCKVEUIGOORGS-UHFFFAOYSA-N",
+  "H2": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+  "H2O": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+  "H2O2": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+  "HE": "SWQJXJOGLNCZEY-UHFFFAOYSA-N",
+  "HO2": "OUUQCZGPVNCOIJ-UHFFFAOYSA-N",
+  "N2": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+  "N2O": "GQPLMRYTRLFLPF-UHFFFAOYSA-N",
+  "NH3": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+  "NO": "ODUCDPQEXGNKDN-UHFFFAOYSA-N",
+  "NO2": "JCXJVPUVTGWSNB-UHFFFAOYSA-N",
+  "O": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+  "O2": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+  "OH": "TUJKJAMUKRIRHC-UHFFFAOYSA-N"
+ },
+ "coverage": {
+  "mapped_internal": 15,
+  "total_internal": 20,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "unmapped_count": 5,
+ "unmapped_sample": [
+  "HNO",
+  "N",
+  "N2H",
+  "NH",
+  "NH2"
+ ],
+ "mechanism_id": "respecth_h2_o2_nox_sandiego_2014",
+ "canonical_species_file": "../../species_canonical.json"
+}

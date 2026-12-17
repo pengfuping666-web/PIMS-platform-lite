@@ -1,0 +1,219 @@
+{
+ "mech_id": "llnl_alkanes_2_methyl_alkanes_and_n_alkanes_c7c122methylalkanesc",
+ "display_name": "2-methyl-alkanes-and-n-alkanes (c7c122methylalkanesc8c12nalkanesv11mechcnfinp) [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "alkanes",
+ "year": 0,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/alkanes/2-methyl-alkanes-and-n-alkanes/c7_c12_2methylalkanes_c8_c12_nalkanes_v1.1_mech_CnF_inp.txt",
+  "thermo": "LLNL_Mechanisms/library/alkanes/2-methyl-alkanes-and-n-alkanes/c7_c20_2methylalkanes_c8_c16_nalkanes_v1_therm_CnF_dat.txt",
+  "transport": "LLNL_Mechanisms/library/alkanes/2-methyl-alkanes-and-n-alkanes/c7_c20_2methylkanes_c8_c16_nalkanes_v1_1_tran_CnF_dat.txt",
+  "sha256": "10ac6d9f27c4b9945c4d0cc20c5530e6b162979df2c6697e6d28f8a43635f21e"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/c7_c12_2methylalkanes_c8_c12_nalkanes_v1.1_mech_CnF_inp.txt",
+ "counts": {
+  "n_species": 2755,
+  "n_reactions_chemkin": 11173,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [
+  "c",
+  "h",
+  "n",
+  "o",
+  "ar",
+  "he"
+ ],
+ "fuels": [
+  "butane",
+  "butene",
+  "decane",
+  "dme",
+  "dodecane",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "heptane",
+  "hexane",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "octane",
+  "pentane",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 0,
+    "specific_count": 24
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 329,
+    "rx_fuel_reactant": 77,
+    "rx_fuel_product": 252,
+    "specific_count": 0
+   },
+   "decane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 65,
+    "rx_fuel_reactant": 55,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "dodecane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 78,
+    "rx_fuel_reactant": 66,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 129,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 111,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 30,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 378,
+    "rx_fuel_reactant": 25,
+    "rx_fuel_product": 353,
+    "specific_count": 0
+   },
+   "heptane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 73,
+    "rx_fuel_reactant": 73,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 51,
+    "rx_fuel_reactant": 51,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 352,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 335,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 292,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 275,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 193,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 172,
+    "specific_count": 0
+   },
+   "octane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 52,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "pentane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 320,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 280,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 455,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 432,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "alkanes",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 59,
+  "total_internal": 2755,
+  "mapped_canonical": 51,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: coefficients given\nin species thermo entry.\n*******************************************************************************\nError while reading thermo entry in c7_c20_2methylalkanes_c8_c16_nalkanes_v1_therm_CnF_dat.txt starting on line 17500:\n\"\"\"\nna2so4(v)          81092na  2o   4s   1     s  0300.00   1000.00  1000.00      1\n 0.02590382e+03 0.00000000e+00 0.00000000e+00 0.00000000e+00 0.00000000e+00    2\n-0.01780169e+07-0.01366284e+04 0.05917499e+02 0.04507074e+00-0.05672574e-03    3\n 0.04596655e-06-0.01432523e-09-0.01702840e+07-0.02701654e+03                   4\n\"\"\"\nOnly one temperature range defined but two distinct sets of coefficients given\nin species thermo entry.\n*******************************************************************************\nNo thermo data found for species 'c5h81ooh4-5o2'\n*******************************************************************************\nNo thermo data found for species 'c5h81ooh5-4o2'\n*******************************************************************************\nUnable to convert mechanism due to errors. Please check\nhttps://cantera.org/stable/userguide/ck2yaml-tutorial.html#debugging-common-errors-in-ck-files\nfor the correct Ch"
+ },
+ "duplicates": []
+}

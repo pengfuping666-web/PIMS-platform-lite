@@ -1,0 +1,93 @@
+{
+ "mech_id": "respecth_ammonia_wang_2023",
+ "display_name": "Wang-2023 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2023,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Wang2023_carbonfree.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_Wang2023_carbonfree.thermo.inp",
+  "transport": null,
+  "sha256": "96e426706551e6bf459ce9f1b75af94e25e516aeca7e929219c9b9a65250d409"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_Wang2023_carbonfree.inp",
+ "counts": {
+  "n_species": 32,
+  "n_reactions_chemkin": 164,
+  "n_reactions_cantera": 164,
+  "n_species_cantera": 32
+ },
+ "elements": [
+  "AR",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 9,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 22,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 22,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2023,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 32,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "32a17125524a50640d10782c2945f706af6c1ba1d9f9b02c79ca02e529ee10ea",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

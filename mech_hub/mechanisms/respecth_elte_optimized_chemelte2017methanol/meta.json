@@ -1,0 +1,108 @@
+{
+ "mech_id": "respecth_elte_optimized_chemelte2017methanol",
+ "display_name": "chemelte2017methanol [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ELTE-optimized",
+ "year": 2017,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ELTE/MEtOH/chem_ELTE2017_methanol.inp",
+  "thermo": null,
+  "transport": "ReSpecTh_Mechanisms/library/ELTE/MEtOH/chem_ELTE2017_methanol.tran",
+  "sha256": "28274794d62b07e11937b1a4c4ea7a5a802c3ca7be3fe3e2c9780c3f553ea406"
+ },
+ "source_url": "",
+ "counts": {
+  "n_species": 24,
+  "n_reactions_chemkin": 102,
+  "n_reactions_cantera": 102,
+  "n_species_cantera": 22
+ },
+ "elements": [],
+ "fuels": [
+  "ethane",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 1,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 14,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 10,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 19,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "ELTE-optimized",
+  "year": 2017,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 20,
+  "total_internal": 24,
+  "mapped_canonical": 20,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "795d3f31a2470a79623deb99b59faefaa6834e7445ef117cb3e5bde18624bf1d",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_ELTE2017_methanol.inp",
+   "name": "ELTE-2017",
+   "source": "ReSpecTh",
+   "n_species": 24
+  }
+ ]
+}

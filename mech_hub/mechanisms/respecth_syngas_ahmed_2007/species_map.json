@@ -1,0 +1,72 @@
+{
+ "canonical_to_internal": {
+  "YZCKVEUIGOORGS-UHFFFAOYSA-N": [
+   "H"
+  ],
+  "QVGXLLKOCUKJST-UHFFFAOYSA-N": [
+   "O"
+  ],
+  "TUJKJAMUKRIRHC-UHFFFAOYSA-N": [
+   "OH"
+  ],
+  "OUUQCZGPVNCOIJ-UHFFFAOYSA-N": [
+   "HO2"
+  ],
+  "MHAJPDPJQMAIIY-UHFFFAOYSA-N": [
+   "H2O2"
+  ],
+  "CFHIDWOYWUOIHU-UHFFFAOYSA-N": [
+   "HCO"
+  ],
+  "WSFSSNUMVMOOMR-UHFFFAOYSA-N": [
+   "CH2O"
+  ],
+  "UGFAIRIUMAVXCW-UHFFFAOYSA-N": [
+   "CO"
+  ],
+  "CURLTUGMZLYLDI-UHFFFAOYSA-N": [
+   "CO2"
+  ],
+  "UFHFLCQGNIYNRP-UHFFFAOYSA-N": [
+   "H2"
+  ],
+  "XLYOFNOQVPJJNP-UHFFFAOYSA-N": [
+   "H2O"
+  ],
+  "MYMOFIZGZYHOMD-UHFFFAOYSA-N": [
+   "O2"
+  ],
+  "XKRFYHLGVUSROY-UHFFFAOYSA-N": [
+   "AR"
+  ],
+  "IJGRMHOSHXDMSA-UHFFFAOYSA-N": [
+   "N2"
+  ]
+ },
+ "internal_to_canonical": {
+  "H": "YZCKVEUIGOORGS-UHFFFAOYSA-N",
+  "O": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+  "OH": "TUJKJAMUKRIRHC-UHFFFAOYSA-N",
+  "HO2": "OUUQCZGPVNCOIJ-UHFFFAOYSA-N",
+  "H2O2": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+  "HCO": "CFHIDWOYWUOIHU-UHFFFAOYSA-N",
+  "CH2O": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+  "CO": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+  "CO2": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+  "H2": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+  "H2O": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+  "O2": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+  "AR": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+  "N2": "IJGRMHOSHXDMSA-UHFFFAOYSA-N"
+ },
+ "coverage": {
+  "mapped_internal": 14,
+  "total_internal": 14,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "unmapped_count": 0,
+ "unmapped_sample": [],
+ "mechanism_id": "respecth_syngas_ahmed_2007",
+ "canonical_species_file": "../../species_canonical.json"
+}

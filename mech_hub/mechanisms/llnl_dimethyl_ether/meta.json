@@ -1,0 +1,130 @@
+{
+ "mech_id": "llnl_dimethyl_ether",
+ "display_name": "dimethyl-ether [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "dimethyl-ether",
+ "year": 0,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/dimethyl-ether/dme_24_mech.txt",
+  "thermo": "LLNL_Mechanisms/library/dimethyl-ether/dme_24_therm.txt",
+  "transport": "LLNL_Mechanisms/library/dimethyl-ether/dme_24_tran_dat.txt",
+  "sha256": "ed78a777e965efb17e80d2e81f87c7ce245ec5611681858b5284b817bff7a6bc"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/dme_24_mech.txt",
+ "counts": {
+  "n_species": 79,
+  "n_reactions_chemkin": 351,
+  "n_reactions_cantera": 660,
+  "n_species_cantera": 79
+ },
+ "elements": [
+  "h",
+  "c",
+  "o",
+  "n"
+ ],
+ "fuels": [
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 17,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 38,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 33,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 22,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 25,
+    "rx_fuel_reactant": 14,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 72,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 63,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "dimethyl-ether",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 32,
+  "total_internal": 79,
+  "mapped_canonical": 32,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "9aa805d8f42acd460339721e1c5721598e396676ca7759407bce913f08ac5396",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

@@ -1,0 +1,156 @@
+{
+ "mech_id": "llnl_aromatic_and_pah_formation_c1c4_mechanism_with_pah_formatio",
+ "display_name": "c1c4-mechanism-with-pah-formation [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "aromatic-and-pah-formation",
+ "year": 0,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/aromatic-and-pah-formation/c1c4-mechanism-with-pah-formation/nbutane_mech.txt",
+  "thermo": "LLNL_Mechanisms/library/aromatic-and-pah-formation/c1c4-mechanism-with-pah-formation/nbutane_thermo.txt",
+  "transport": "LLNL_Mechanisms/library/aromatic-and-pah-formation/c1c4-mechanism-with-pah-formation/nbutane_transport.txt",
+  "sha256": "9130ea4f3b5f3c7e80beeb62d971c54d50dd55c1bb4b6447bf3da6844f18a431"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/2020-10/nbutane_mech.txt",
+ "counts": {
+  "n_species": 155,
+  "n_reactions_chemkin": 689,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "ethane",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas",
+  "toluene"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 0,
+    "specific_count": 1
+   },
+   "butene": {
+    "n_fuel_species": 2,
+    "rx_fuel": 21,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 31,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 19,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 107,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 99,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 27,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 37,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 177,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 165,
+    "specific_count": 0
+   },
+   "toluene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "aromatic-and-pah-formation",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 38,
+  "total_internal": 155,
+  "mapped_canonical": 36,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: Traceback (most recent call last):\n  File \"/home/scientist/.venv/bin/ck2yaml\", line 8, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/home/scientist/.venv/lib/python3.12/site-packages/cantera/ck2yaml.py\", line 2290, in main\n    parser, surfaces = Parser.convert_mech(input_file, thermo_file,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/scientist/.venv/lib/python3.12/site-packages/cantera/ck2yaml.py\", line 2161, in convert_mech\n    parser.load_data_file(input_file, parser.load_chemkin_file, \"input\")\n  File \"/home/scientist/.venv/lib/python3.12/site-packages/cantera/ck2yaml.py\", line 1550, in load_data_file\n    load_method(path, **kwargs)\n  File \"/home/scientist/.venv/lib/python3.12/site-packages/cantera/ck2yaml.py\", line 1634, in load_chemkin_file\n    self.parse_nasa7_section(lines[lines[:,1] == \"THERMO\"])\n  File \"/home/scientist/.venv/lib/python3.12/site-packages/cantera/ck2yaml.py\", line 947, in parse_nasa7_section\n    TintDefault = float(lines[1, 2].split()[1])\n                        ~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n"
+ },
+ "duplicates": []
+}

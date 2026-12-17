@@ -1,0 +1,192 @@
+{
+  "run_id": "final_acceptance",
+  "artifact_id": "sim_curves",
+  "kind": "sim_curves",
+  "rel_path": "sim_curves.parquet",
+  "sha256": "f4ddf0ad431d2df7ef4bd6a1649128c9f7fdd9b0f9b4fd1afe69926194326fcc",
+  "metadata": {
+    "mech_ids": [
+      "respecth_methane_konnov_2017"
+    ],
+    "n_rows": 40,
+    "warnings": [],
+    "case": {
+      "case_id": "demo_methane_realhub",
+      "description": "Synthetic, simulation-derived methane oxidation demo on the real mechanism hub. The CSV is explicitly labelled synthetic and is not a measured experiment.",
+      "regime": null,
+      "reactants": [
+        {
+          "name": "methane",
+          "smiles": null,
+          "inchikey": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+          "raw_mech_name": "CH4",
+          "pics_species_key": null,
+          "mole_fraction": 0.05,
+          "role": "fuel"
+        },
+        {
+          "name": "oxygen",
+          "smiles": null,
+          "inchikey": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+          "raw_mech_name": "O2",
+          "pics_species_key": null,
+          "mole_fraction": 0.1,
+          "role": "oxidizer"
+        },
+        {
+          "name": "nitrogen",
+          "smiles": null,
+          "inchikey": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+          "raw_mech_name": "N2",
+          "pics_species_key": null,
+          "mole_fraction": 0.85,
+          "role": "bath_gas"
+        }
+      ],
+      "targets": [
+        {
+          "name": "CH4",
+          "smiles": null,
+          "inchikey": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+          "raw_mech_name": "CH4",
+          "pics_species_key": null,
+          "label": "CH4",
+          "weight": 1.0
+        },
+        {
+          "name": "O2",
+          "smiles": null,
+          "inchikey": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+          "raw_mech_name": "O2",
+          "pics_species_key": null,
+          "label": "O2",
+          "weight": 1.0
+        },
+        {
+          "name": "CO",
+          "smiles": null,
+          "inchikey": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+          "raw_mech_name": "CO",
+          "pics_species_key": null,
+          "label": "CO",
+          "weight": 1.0
+        },
+        {
+          "name": "CO2",
+          "smiles": null,
+          "inchikey": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+          "raw_mech_name": "CO2",
+          "pics_species_key": null,
+          "label": "CO2",
+          "weight": 1.0
+        },
+        {
+          "name": "H2O",
+          "smiles": null,
+          "inchikey": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+          "raw_mech_name": "H2O",
+          "pics_species_key": null,
+          "label": "H2O",
+          "weight": 1.0
+        },
+        {
+          "name": "H2",
+          "smiles": null,
+          "inchikey": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+          "raw_mech_name": "H2",
+          "pics_species_key": null,
+          "label": "H2",
+          "weight": 1.0
+        },
+        {
+          "name": "C2H4",
+          "smiles": null,
+          "inchikey": "VGGSQFUCUMXWEO-UHFFFAOYSA-N",
+          "raw_mech_name": "C2H4",
+          "pics_species_key": null,
+          "label": "C2H4",
+          "weight": 1.0
+        },
+        {
+          "name": "C2H6",
+          "smiles": null,
+          "inchikey": "OTMSDBZUPAUEDD-UHFFFAOYSA-N",
+          "raw_mech_name": "C2H6",
+          "pics_species_key": null,
+          "label": "C2H6",
+          "weight": 1.0
+        },
+        {
+          "name": "C3H8",
+          "smiles": null,
+          "inchikey": "ATUOYWHBWRKTHZ-UHFFFAOYSA-N",
+          "raw_mech_name": "C3H8",
+          "pics_species_key": null,
+          "label": "C3H8",
+          "weight": 1.0
+        },
+        {
+          "name": "CH2O",
+          "smiles": null,
+          "inchikey": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+          "raw_mech_name": "CH2O",
+          "pics_species_key": null,
+          "label": "CH2O",
+          "weight": 1.0
+        }
+      ],
+      "reactor": {
+        "type": "PFR_0D_approx",
+        "residence_time_s": 2.0,
+        "mass_flow_kg_s": null,
+        "area_m2": null,
+        "length_m": null,
+        "isothermal": true,
+        "output_mode": "outlet"
+      },
+      "temperature_K": [
+        900.0,
+        1000.0,
+        1100.0,
+        1200.0
+      ],
+      "pressure_atm": 1.0,
+      "top_k": 1,
+      "max_species": 1500,
+      "allow_lumped": true,
+      "allow_unknown_metadata": true,
+      "mech_ids": [
+        "respecth_methane_konnov_2017"
+      ],
+      "experiment": {
+        "kind": "quantified_csv",
+        "csv_path": "examples/exp_data_demo.csv",
+        "quantity": "mole_fraction",
+        "x_column": "T_K",
+        "x_name": "T_K",
+        "species_columns": {
+          "canonical:VNWKTOKETHGBQD-UHFFFAOYSA-N": "CH4",
+          "canonical:MYMOFIZGZYHOMD-UHFFFAOYSA-N": "O2",
+          "canonical:UGFAIRIUMAVXCW-UHFFFAOYSA-N": "CO",
+          "canonical:CURLTUGMZLYLDI-UHFFFAOYSA-N": "CO2",
+          "canonical:XLYOFNOQVPJJNP-UHFFFAOYSA-N": "H2O",
+          "canonical:UFHFLCQGNIYNRP-UHFFFAOYSA-N": "H2",
+          "canonical:VGGSQFUCUMXWEO-UHFFFAOYSA-N": "C2H4",
+          "canonical:OTMSDBZUPAUEDD-UHFFFAOYSA-N": "C2H6",
+          "canonical:ATUOYWHBWRKTHZ-UHFFFAOYSA-N": "C3H8",
+          "canonical:WSFSSNUMVMOOMR-UHFFFAOYSA-N": "CH2O"
+        },
+        "selections": [],
+        "photon_energy_eV": null,
+        "energy_column": null,
+        "reference_species_key": null,
+        "reference_mole_fraction": null,
+        "normalization_mode": "relative_sum",
+        "normalize": true,
+        "pics_curve_ids": {}
+      },
+      "lumped_groups": []
+    },
+    "isothermal": true
+  }
+}

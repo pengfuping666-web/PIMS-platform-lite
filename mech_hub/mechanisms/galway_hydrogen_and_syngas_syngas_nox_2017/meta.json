@@ -1,0 +1,109 @@
+{
+ "mech_id": "galway_hydrogen_and_syngas_syngas_nox_2017",
+ "display_name": "Syngas/NOx (2017) [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Hydrogen and Syngas",
+ "year": 2017,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Hydrogen_and_Syngas/Syngas_NOx_2017/C0-C1_NOx.MECH",
+  "thermo": "Galway_Mechanisms/library/Hydrogen_and_Syngas/Syngas_NOx_2017/C0-C1_NOx.THERM",
+  "transport": "Galway_Mechanisms/library/Hydrogen_and_Syngas/Syngas_NOx_2017/C0-C1_NOx.TRAN",
+  "sha256": "6d49de8dbce5e9704be9c3fe88fef546e446cfc7afb18645245a4451b3442610"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/hydrogen-nox/C0-C1_NOx.MECH",
+ "counts": {
+  "n_species": 44,
+  "n_reactions_chemkin": 251,
+  "n_reactions_cantera": 251,
+  "n_species_cantera": 44
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "S",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "ammonia",
+  "ethane",
+  "hydrogen",
+  "methane",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 21,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 0,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 21,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 2,
+    "rx_fuel_reactant": 1,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 37,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 22,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Hydrogen and Syngas",
+  "year": 2017,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 20,
+  "total_internal": 44,
+  "mapped_canonical": 20,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "29cad5939cc258ea250161e8f6becd631411f49a4fa58106b0b667222e15ec19",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

@@ -1,0 +1,93 @@
+{
+ "mech_id": "respecth_ammonia_gotama_2022",
+ "display_name": "Gotama-2022 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2022,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Gotama2022_carbonfree.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_Gotama2022_carbonfree.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Gotama2022_carbonfree.tran",
+  "sha256": "63221a2ddce7f4b69bbe5d4e94557e97cad78976a3e1a86aa012381c0217da9f"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_Gotama2022_carbonfree.inp",
+ "counts": {
+  "n_species": 32,
+  "n_reactions_chemkin": 165,
+  "n_reactions_cantera": 165,
+  "n_species_cantera": 32
+ },
+ "elements": [
+  "AR",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 16,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 22,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 15,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 22,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 15,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2022,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 32,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "64a75e8923392e49d5a80670edc9fb7e13fdf64c2957a055b2898f384c576147",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

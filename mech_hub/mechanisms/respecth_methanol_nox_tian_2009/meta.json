@@ -1,0 +1,129 @@
+{
+ "mech_id": "respecth_methanol_nox_tian_2009",
+ "display_name": "Tian-2009 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methanol-nox",
+ "year": 2009,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_Tian-2009.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methanol-nox/chem_Tian-2009.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_Tian-2009.tran",
+  "sha256": "aa7dac1f8134fca5856527eb213a74ad97689b864a627d339ca82c66143c2f86"
+ },
+ "source_url": "/mechanisms/methanol-nox/chemkin/chem_Tian-2009.inp",
+ "counts": {
+  "n_species": 84,
+  "n_reactions_chemkin": 708,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [
+  "O",
+  "H",
+  "C",
+  "N",
+  "AR"
+ ],
+ "fuels": [
+  "ammonia",
+  "ethane",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 34,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 24,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 31,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 15,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 71,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 60,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 44,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 29,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 25,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 166,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 144,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methanol-nox",
+  "year": 2009,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 34,
+  "total_internal": 84,
+  "mapped_canonical": 34,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: *******************************************************************************\nError while reading entry in chem_Tian-2009.inp starting on line 1586:\n\"\"\"\nADA/BAS81  Adachi H Basco N James DGL IJCK 13:1251-1276\n\"\"\"\nSection starts with unrecognized keyword 'ADA/BAS81  Adachi H Basco N James DGL IJCK 13:1251-1276'\n*******************************************************************************\nNo thermo data found for species 'C'\n*******************************************************************************\nUnable to convert mechanism due to errors. Please check\nhttps://cantera.org/stable/userguide/ck2yaml-tutorial.html#debugging-common-errors-in-ck-files\nfor the correct Chemkin syntax.\n"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/reburning/mechanisms/chem_Tian2009.inp",
+   "name": "Tian-2009",
+   "source": "ReSpecTh",
+   "n_species": 84
+  }
+ ]
+}

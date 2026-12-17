@@ -1,0 +1,15 @@
+{
+  "run_id": "final_acceptance",
+  "artifact_id": "compare_aligned",
+  "kind": "compare_aligned",
+  "rel_path": "compare_aligned.parquet",
+  "sha256": "c1398ebf97fa4c9b115991a4f1fc0733f9e7397aec09677d65fb3fe2930a8f18",
+  "metadata": {
+    "quantity": "mole_fraction",
+    "normalization": null,
+    "n_points": 40,
+    "mech_ids": [
+      "respecth_methane_konnov_2017"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+ "canonical_to_internal": {
+  "YZCKVEUIGOORGS-UHFFFAOYSA-N": [
+   "H"
+  ],
+  "UFHFLCQGNIYNRP-UHFFFAOYSA-N": [
+   "H2"
+  ],
+  "QVGXLLKOCUKJST-UHFFFAOYSA-N": [
+   "O"
+  ],
+  "MYMOFIZGZYHOMD-UHFFFAOYSA-N": [
+   "O2"
+  ],
+  "XLYOFNOQVPJJNP-UHFFFAOYSA-N": [
+   "H2O"
+  ],
+  "TUJKJAMUKRIRHC-UHFFFAOYSA-N": [
+   "OH"
+  ],
+  "MHAJPDPJQMAIIY-UHFFFAOYSA-N": [
+   "H2O2"
+  ],
+  "OUUQCZGPVNCOIJ-UHFFFAOYSA-N": [
+   "HO2"
+  ],
+  "XKRFYHLGVUSROY-UHFFFAOYSA-N": [
+   "AR"
+  ],
+  "IJGRMHOSHXDMSA-UHFFFAOYSA-N": [
+   "N2"
+  ]
+ },
+ "internal_to_canonical": {
+  "H": "YZCKVEUIGOORGS-UHFFFAOYSA-N",
+  "H2": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+  "O": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+  "O2": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+  "H2O": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+  "OH": "TUJKJAMUKRIRHC-UHFFFAOYSA-N",
+  "H2O2": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+  "HO2": "OUUQCZGPVNCOIJ-UHFFFAOYSA-N",
+  "AR": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+  "N2": "IJGRMHOSHXDMSA-UHFFFAOYSA-N"
+ },
+ "coverage": {
+  "mapped_internal": 10,
+  "total_internal": 10,
+  "mapped_canonical": 10,
+  "total_canonical": 76
+ },
+ "unmapped_count": 0,
+ "unmapped_sample": [],
+ "mechanism_id": "respecth_hydrogen_konnov_2008",
+ "canonical_species_file": "../../species_canonical.json"
+}

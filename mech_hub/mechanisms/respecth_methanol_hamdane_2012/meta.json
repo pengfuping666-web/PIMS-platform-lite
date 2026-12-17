@@ -1,0 +1,93 @@
+{
+ "mech_id": "respecth_methanol_hamdane_2012",
+ "display_name": "Hamdane-2012 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methanol",
+ "year": 2012,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Hamdane2012_MeOH_mech.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methanol/chem_Hamdane2012_MeOH_mech.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Hamdane2012_MeOH_mech.tran",
+  "sha256": "eae8c8b0c0d7395e0a156175ac91e234a2608204375fe247d6cfc6d628a8dc45"
+ },
+ "source_url": "/mechanisms/methanol/Chemkin_files/chem_Hamdane2012_MeOH_mech.inp",
+ "counts": {
+  "n_species": 24,
+  "n_reactions_chemkin": 115,
+  "n_reactions_cantera": 115,
+  "n_species_cantera": 24
+ },
+ "elements": [],
+ "fuels": [
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 12,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 39,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 30,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methanol",
+  "year": 2012,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 22,
+  "total_internal": 24,
+  "mapped_canonical": 22,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "5e421d92088808e0d70c1e453c5df1d0d5522674eaa1afab12a6dc4da1706713",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

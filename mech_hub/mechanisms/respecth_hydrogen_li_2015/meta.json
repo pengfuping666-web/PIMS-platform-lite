@@ -1,0 +1,85 @@
+{
+ "mech_id": "respecth_hydrogen_li_2015",
+ "display_name": "Li-2015 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "hydrogen",
+ "year": 2015,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Li2015_H_mech.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/hydrogen/chem_Li2015_H_mech.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Li2015_H_mech.tran",
+  "sha256": "ac2be553b3e628b6ee86a0855cce744775da7c7aa53762717e4ec2af6adb12b2"
+ },
+ "source_url": "/mechanisms/hydrogen/truncated/chem_Li2015_H_mech.inp",
+ "counts": {
+  "n_species": 11,
+  "n_reactions_chemkin": 25,
+  "n_reactions_cantera": 25,
+  "n_species_cantera": 11
+ },
+ "elements": [
+  "O",
+  "H",
+  "N",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 7,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 7,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "hydrogen",
+  "year": 2015,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 11,
+  "total_internal": 11,
+  "mapped_canonical": 11,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "7f2f22dcd3bc8d42cf552788da2bb56bb8c26740feab36857e7395c8c5a8a513",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

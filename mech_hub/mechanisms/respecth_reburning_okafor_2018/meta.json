@@ -1,0 +1,131 @@
+{
+ "mech_id": "respecth_reburning_okafor_2018",
+ "display_name": "Okafor-2018  [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "reburning",
+ "year": 2018,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/reburning/mechanisms/chem_Okafor2018.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/reburning/chem_Okafor2018.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/reburning/mechanisms/chem_Okafor2018.tran",
+  "sha256": "c3e9e0c59ee6ff4352b4da26e08c16b30445b483dc3cf787adcfe9b165207c96"
+ },
+ "source_url": "/mechanisms/reburning/mechanisms/chem_Okafor2018.inp",
+ "counts": {
+  "n_species": 59,
+  "n_reactions_chemkin": 356,
+  "n_reactions_cantera": 356,
+  "n_species_cantera": 59
+ },
+ "elements": [
+  "O",
+  "H",
+  "C",
+  "N",
+  "AR"
+ ],
+ "fuels": [
+  "ammonia",
+  "ethane",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 7,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 14,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 48,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 38,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 12,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 101,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 84,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "reburning",
+  "year": 2018,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 36,
+  "total_internal": 59,
+  "mapped_canonical": 36,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "4e011131f2deccdeab9a8b05db5fcfcfbfb236954abd25178ae17aee459cf540",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

@@ -1,0 +1,115 @@
+{
+ "mech_id": "respecth_methanol_nox_eltepshrestha_2020",
+ "display_name": "ELTE+Shrestha [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methanol-nox",
+ "year": 2020,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_ELTE+Shrestha.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methanol-nox/chem_ELTE+Shrestha.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_ELTE+Shrestha.tran",
+  "sha256": "3201f18e8480e32b6ed8d849ffd8485f0cc2d45c0255f762a99dbd8db8653fd4"
+ },
+ "source_url": "/mechanisms/methanol-nox/chemkin/chem_ELTE+Shrestha.inp",
+ "counts": {
+  "n_species": 66,
+  "n_reactions_chemkin": 562,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [
+  "AR",
+  "C",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "ethane",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 36,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 27,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 3,
+    "rx_fuel_reactant": 1,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 39,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 20,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 15,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 99,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 84,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methanol-nox",
+  "year": 2020,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 26,
+  "total_internal": 66,
+  "mapped_canonical": 26,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError:               1.00E+14    0.0     0.000E+00 ! Glarborg 1999\n\"\"\"\nUnexpected token '+CH2-1' in reaction expression 'CH3NO2+CH2-1=CH3+CH2NO2'.\nMay be due to undeclared species 'CH2-1'.\n*******************************************************************************\nError while reading reaction in chem_ELTE+Shrestha.inp starting on line 1135:\n\"\"\"\n CH3NO2+C2H5=CH2NO2+C2H6                         3.00E+11    0.0     1.170E+04 ! Mathieu 2016\n\"\"\"\nUnexpected token '+C2H5' in reaction expression 'CH3NO2+C2H5=CH2NO2+C2H6'.\nMay be due to undeclared species 'C2H5'.\n*******************************************************************************\nError while reading reaction in chem_ELTE+Shrestha.inp starting on line 1146:\n\"\"\"\n CH2NO2+CH3=C2H5+NO2                             5.00E+13    0.0     0.000E+00 !          Zhang 2011\n\"\"\"\nUnexpected token 'C2H5+' in reaction expression 'CH2NO2+CH3=C2H5+NO2'.\nMay be due to undeclared species 'C2H5'.\n*******************************************************************************\nUnable to convert mechanism due to errors. Please check\nhttps://cantera.org/stable/userguide/ck2yaml-tutorial.html#debugging-common-errors-in-ck-files\nfor the correct Ch"
+ },
+ "duplicates": []
+}

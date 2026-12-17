@@ -1,0 +1,1 @@
+"""L2 shared tools: stateless helpers, Cantera wrappers, plotting and reporting."""

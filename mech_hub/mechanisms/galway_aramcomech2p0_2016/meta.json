@@ -1,0 +1,198 @@
+{
+ "mech_id": "galway_aramcomech2p0_2016",
+ "display_name": "AramcoMech 2.0 (2016) [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "AramcoMech",
+ "year": 2016,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/AramcoMech/AramcoMech2.0_2016/AramcoMech2.0.mech",
+  "thermo": "Galway_Mechanisms/library/AramcoMech/AramcoMech2.0_2016/ARAMCOMECH20.THERM",
+  "transport": "Galway_Mechanisms/library/AramcoMech/AramcoMech2.0_2016/AramcoMech2.0.tran",
+  "sha256": "300523af5b3f191a9d7fbb12585a203c284c516dc19f2f6927559e11d7c2eccd"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/aramcomech2/AramcoMech2.0.mech",
+ "counts": {
+  "n_species": 493,
+  "n_reactions_chemkin": 2716,
+  "n_reactions_cantera": 2716,
+  "n_species_cantera": 493
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 0,
+    "specific_count": 26
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 163,
+    "rx_fuel_reactant": 143,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 21,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 119,
+    "rx_fuel_reactant": 42,
+    "rx_fuel_product": 77,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 183,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 162,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 142,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 124,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 76,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 50,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 48,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 120,
+    "rx_fuel_reactant": 63,
+    "rx_fuel_product": 57,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 314,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 274,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "AramcoMech",
+  "year": 2016,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 58,
+  "total_internal": 493,
+  "mapped_canonical": 47,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "a708e17e290cd52eedb6eca15580712502bda18b8fa00a003f522d1000959acb",
+  "on_demand": false,
+  "error": null
+ },
+ "duplicates": [
+  {
+   "uid": "Galway_Mechanisms|Galway_Mechanisms/library/Alkenes/Butenes_1-Butene_2-Butene_Isobutene/AramcoMech2.0.mech",
+   "name": "1-Butene / 2-Butene / Isobutene",
+   "source": "Galway_Mechanisms",
+   "n_species": 493
+  },
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/ethylene/mechanisms/Aramco-2.0-2016.inp",
+   "name": "Aramco-2.0-2016",
+   "source": "ReSpecTh",
+   "n_species": 493
+  },
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech09_Aramco-II-2016.inp",
+   "name": "Aramco-II-2016",
+   "source": "ReSpecTh",
+   "n_species": 493
+  }
+ ]
+}

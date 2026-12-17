@@ -1,0 +1,93 @@
+{
+ "mech_id": "respecth_ammonia_zhou_2021",
+ "display_name": "Zhou-2021 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2021,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Zhou2021_carbonfree.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_Zhou2021_carbonfree.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Zhou2021_carbonfree.tran",
+  "sha256": "7594c331297b2851d3b6747b6199ca2ff73162b235db53149144c6b9f121a97a"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_Zhou2021_carbonfree.inp",
+ "counts": {
+  "n_species": 32,
+  "n_reactions_chemkin": 187,
+  "n_reactions_cantera": 187,
+  "n_species_cantera": 32
+ },
+ "elements": [
+  "AR",
+  "C",
+  "H",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2021,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 14,
+  "total_internal": 32,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "73d6e8b73200323546b25bf71b2162c408b5bf2492db31abadf1ca299c17e2bf",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

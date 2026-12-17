@@ -1,0 +1,189 @@
+{
+ "mech_id": "galway_furans_furan_2_methyllfuran_and_2_5_dimethylfuran",
+ "display_name": "Furan, 2-Methyllfuran and 2,5-Dimethylfuran [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Furans",
+ "year": 0,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Furans/Furan_2MF_25DMF/nuig_alkylfurans_mech.dat.txt",
+  "thermo": "Galway_Mechanisms/library/Furans/Furan_2MF_25DMF/nuig_alkylfurans_therm.dat.txt",
+  "transport": "Galway_Mechanisms/library/Furans/Furan_2MF_25DMF/nuig_alkylfurans_tran.dat.txt",
+  "sha256": "0407f4c5fb4faa5ea657e9ace62e59406f9dcd989d0348712ba1ec4b37738b34"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/furans/nuig_alkylfurans_mech.dat.txt",
+ "counts": {
+  "n_species": 567,
+  "n_reactions_chemkin": 2889,
+  "n_reactions_cantera": 2889,
+  "n_species_cantera": 567
+ },
+ "elements": [
+  "c",
+  "h",
+  "n",
+  "o",
+  "ar",
+  "he",
+  "f"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas",
+  "toluene"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 36,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 28,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 45,
+    "rx_fuel_product": 2,
+    "specific_count": 22
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 103,
+    "rx_fuel_reactant": 85,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 43,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 25,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 103,
+    "rx_fuel_reactant": 38,
+    "rx_fuel_product": 65,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 195,
+    "rx_fuel_reactant": 20,
+    "rx_fuel_product": 175,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 155,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 138,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 57,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 35,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 42,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 105,
+    "rx_fuel_reactant": 45,
+    "rx_fuel_product": 60,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 367,
+    "rx_fuel_reactant": 42,
+    "rx_fuel_product": 325,
+    "specific_count": 0
+   },
+   "toluene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 41,
+    "rx_fuel_reactant": 31,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Furans",
+  "year": 0,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 58,
+  "total_internal": 567,
+  "mapped_canonical": 47,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "bf259f6e05fa582aa3a75a946f3c816efefc24615cc84e27bf339fca74483a41",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

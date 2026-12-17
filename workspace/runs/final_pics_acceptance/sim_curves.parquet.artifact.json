@@ -1,0 +1,132 @@
+{
+  "run_id": "final_pics_acceptance",
+  "artifact_id": "sim_curves",
+  "kind": "sim_curves",
+  "rel_path": "sim_curves.parquet",
+  "sha256": "9283b027be3bd28e3c921387dd8769afbc8b9ba0acec636155d712334a51ae8f",
+  "metadata": {
+    "mech_ids": [
+      "galway_butane_2010"
+    ],
+    "n_rows": 4,
+    "warnings": [],
+    "case": {
+      "case_id": "demo_butane_pics_lumped",
+      "description": "Synthetic raw-signal demo using real PICS curves for C4H8 isomers and a real butane mechanism. Signals are simulation-derived and are not measurements.",
+      "regime": null,
+      "reactants": [
+        {
+          "name": "n-butane",
+          "smiles": null,
+          "inchikey": "IJDNQMDRQITEOD-UHFFFAOYSA-N",
+          "raw_mech_name": "C4H10",
+          "pics_species_key": null,
+          "mole_fraction": 0.005,
+          "role": "fuel"
+        },
+        {
+          "name": "oxygen",
+          "smiles": null,
+          "inchikey": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+          "raw_mech_name": "O2",
+          "pics_species_key": null,
+          "mole_fraction": 0.0325,
+          "role": "oxidizer"
+        },
+        {
+          "name": "argon",
+          "smiles": null,
+          "inchikey": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+          "raw_mech_name": "AR",
+          "pics_species_key": null,
+          "mole_fraction": 0.9625,
+          "role": "bath_gas"
+        }
+      ],
+      "targets": [
+        {
+          "name": "C4H8",
+          "smiles": null,
+          "inchikey": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C4H8 [lumped]",
+          "weight": 1.0
+        }
+      ],
+      "reactor": {
+        "type": "PFR_0D_approx",
+        "residence_time_s": 2.0,
+        "mass_flow_kg_s": null,
+        "area_m2": null,
+        "length_m": null,
+        "isothermal": true,
+        "output_mode": "outlet"
+      },
+      "temperature_K": [
+        800.0,
+        850.0,
+        900.0,
+        950.0
+      ],
+      "pressure_atm": 1.0,
+      "top_k": 1,
+      "max_species": 1500,
+      "allow_lumped": true,
+      "allow_unknown_metadata": true,
+      "mech_ids": [
+        "galway_butane_2010"
+      ],
+      "experiment": {
+        "kind": "raw_signals",
+        "csv_path": "examples/exp_data_demo_pics.csv",
+        "quantity": "mole_fraction",
+        "x_column": "T_K",
+        "x_name": "T_K",
+        "species_columns": {},
+        "selections": [
+          {
+            "species_key": "C4H8",
+            "curve_id": "PICS_0097_104c7c6a_01",
+            "signal_column": "sig_C4H8",
+            "calibration_factor": 1.0,
+            "species_label": "C4H8"
+          },
+          {
+            "species_key": "C4H8-2",
+            "curve_id": "PICS_0098_2a25a905_01",
+            "signal_column": "sig_C4H8_2",
+            "calibration_factor": 1.0,
+            "species_label": "C4H8-2"
+          },
+          {
+            "species_key": "iC4H8",
+            "curve_id": "PICS_0100_1714bcd9_01",
+            "signal_column": "sig_iC4H8",
+            "calibration_factor": 1.0,
+            "species_label": "iC4H8"
+          }
+        ],
+        "photon_energy_eV": 11.5,
+        "energy_column": null,
+        "reference_species_key": null,
+        "reference_mole_fraction": null,
+        "normalization_mode": "none",
+        "normalize": false,
+        "pics_curve_ids": {}
+      },
+      "lumped_groups": [
+        {
+          "group_label": "C4H8",
+          "sim_species_id": "canonical:VXNZUUAINFGPBY-UHFFFAOYSA-N",
+          "exp_species_ids": [
+            "pics:C4H8",
+            "pics:C4H8-2",
+            "pics:iC4H8"
+          ]
+        }
+      ]
+    },
+    "isothermal": true
+  }
+}

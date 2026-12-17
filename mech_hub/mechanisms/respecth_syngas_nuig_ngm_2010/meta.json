@@ -1,0 +1,95 @@
+{
+ "mech_id": "respecth_syngas_nuig_ngm_2010",
+ "display_name": "NUIG-NGM-2010 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "syngas",
+ "year": 2010,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/syngas/truncated/chem_NUIG-NGM-2010_wetCO_nc5_49.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/syngas/chem_NUIG-NGM-2010_wetCO_nc5_49.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/syngas/truncated/chem_NUIG-NGM-2010_wetCO_nc5_49.tran",
+  "sha256": "855c4dbcd228325279141ff7b11048ba55a895e2d003e30ff280f9596994b0a7"
+ },
+ "source_url": "/mechanisms/syngas/truncated/chem_NUIG-NGM-2010_wetCO_nc5_49.inp",
+ "counts": {
+  "n_species": 17,
+  "n_reactions_chemkin": 41,
+  "n_reactions_cantera": 75,
+  "n_species_cantera": 17
+ },
+ "elements": [],
+ "fuels": [
+  "ethane",
+  "hydrogen",
+  "methane",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 0,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 0,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 9,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "syngas",
+  "year": 2010,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 17,
+  "total_internal": 17,
+  "mapped_canonical": 17,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "b9680464f55eb4b8b4a78bfebb078e71d534fc9ed502ff418590209476120935",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

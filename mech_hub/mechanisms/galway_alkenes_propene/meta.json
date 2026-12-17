@@ -1,0 +1,188 @@
+{
+ "mech_id": "galway_alkenes_propene",
+ "display_name": "Propene [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Alkenes",
+ "year": 0,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Alkenes/Propene/56.53_release.chem.txt",
+  "thermo": "Galway_Mechanisms/library/Alkenes/Propene/56.53_release.therm.txt",
+  "transport": "Galway_Mechanisms/library/Alkenes/Propene/56.53_release.tran.txt",
+  "sha256": "1c5a1e9bfd39d8f36c515f9b555af06ecfffd859e915f9721585fb398a90a076"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/alkenes/56.53_release.chem.txt",
+ "counts": {
+  "n_species": 315,
+  "n_reactions_chemkin": 1832,
+  "n_reactions_cantera": 1832,
+  "n_species_cantera": 315
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas",
+  "toluene"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 15,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 45,
+    "rx_fuel_product": 2,
+    "specific_count": 22
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 103,
+    "rx_fuel_reactant": 85,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 35,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 17,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 90,
+    "rx_fuel_reactant": 33,
+    "rx_fuel_product": 57,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 138,
+    "rx_fuel_reactant": 20,
+    "rx_fuel_product": 118,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 95,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 78,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 52,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 30,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 42,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 91,
+    "rx_fuel_reactant": 59,
+    "rx_fuel_product": 32,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 247,
+    "rx_fuel_reactant": 38,
+    "rx_fuel_product": 209,
+    "specific_count": 0
+   },
+   "toluene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 0,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Alkenes",
+  "year": 0,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 57,
+  "total_internal": 315,
+  "mapped_canonical": 47,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "304e0415dc30902cf6a1e1cb2b6f87895c3aa3a2c9e0543bd5b22525d0c2b620",
+  "on_demand": false,
+  "error": null,
+  "repair": "transport-omitted"
+ },
+ "duplicates": []
+}

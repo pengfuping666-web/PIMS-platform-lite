@@ -1,0 +1,141 @@
+{
+ "mech_id": "respecth_methanol_christensen_2016",
+ "display_name": "Christensen-2016 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methanol",
+ "year": 2016,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Christensen2016_mech.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methanol/chem_Christensen2016_mech.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Christensen2016_mech.tran",
+  "sha256": "266e91f1a671de87ed8b4aa818adc456969c084b6510ef689621ba3c34b35143"
+ },
+ "source_url": "/mechanisms/methanol/Chemkin_files/chem_Christensen2016_mech.inp",
+ "counts": {
+  "n_species": 98,
+  "n_reactions_chemkin": 1098,
+  "n_reactions_cantera": 1098,
+  "n_species_cantera": 98
+ },
+ "elements": [],
+ "fuels": [
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 26,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 38,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 9,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 96,
+    "rx_fuel_reactant": 30,
+    "rx_fuel_product": 66,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 95,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 85,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 67,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 54,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 62,
+    "rx_fuel_reactant": 32,
+    "rx_fuel_product": 30,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 57,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 78,
+    "rx_fuel_reactant": 37,
+    "rx_fuel_product": 41,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 218,
+    "rx_fuel_reactant": 20,
+    "rx_fuel_product": 198,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methanol",
+  "year": 2016,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 39,
+  "total_internal": 98,
+  "mapped_canonical": 38,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "804405e6c8c85c61849168c46e4ca13d70f58f312923d5c69f64e41365b1822a",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

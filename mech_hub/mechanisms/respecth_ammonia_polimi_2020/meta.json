@@ -1,0 +1,94 @@
+{
+ "mech_id": "respecth_ammonia_polimi_2020",
+ "display_name": "POLIMI-2020 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2020,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_POLIMI2020_carbonfree.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_POLIMI2020_carbonfree.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_POLIMI2020_carbonfree.tran",
+  "sha256": "976cefdadfefd1f8bf49cc3f5798d4b18404820f99aa487b07264edc57d78f74"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_POLIMI2020_carbonfree.inp",
+ "counts": {
+  "n_species": 31,
+  "n_reactions_chemkin": 203,
+  "n_reactions_cantera": 203,
+  "n_species_cantera": 31
+ },
+ "elements": [
+  "AR",
+  "C",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 21,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 15,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2020,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 31,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "d4f5c28e4b047ca4f02b0e94dd8f33558f16a11cace69c1ce09d11bc2ec0aae3",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

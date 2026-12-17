@@ -1,0 +1,15 @@
+{
+  "run_id": "final_real_butane",
+  "artifact_id": "compare_aligned",
+  "kind": "compare_aligned",
+  "rel_path": "compare_aligned.parquet",
+  "sha256": "963ee1f7c79bca21d22b0dea76c7906f9ae6f327d464edad138cd08e25cf5837",
+  "metadata": {
+    "quantity": "relative_ion_signal",
+    "normalization": "per_source_species_max",
+    "n_points": 154,
+    "mech_ids": [
+      "galway_butane_2010"
+    ]
+  }
+}

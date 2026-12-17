@@ -1,0 +1,86 @@
+{
+ "mech_id": "respecth_hydrogen_li_2007_chemli2007mechhbathgasarhe",
+ "display_name": "Li-2007 (chemli2007mechhbathgasarhe) [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "hydrogen",
+ "year": 2007,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Li2007_mech_H_bathgas_ArHe.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/hydrogen/chem_Li2007_mech_H_bathgas_ArHe.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Li2007_mech_H.tran",
+  "sha256": "0cc882610fb3fba997886286623d7b6936f65a68bb2952d3868745adb2006676"
+ },
+ "source_url": "/mechanisms/hydrogen/truncated/chem_Li2007_mech_H_bathgas_ArHe.inp",
+ "counts": {
+  "n_species": 11,
+  "n_reactions_chemkin": 25,
+  "n_reactions_cantera": 25,
+  "n_species_cantera": 11
+ },
+ "elements": [],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 7,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 7,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "hydrogen",
+  "year": 2007,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 11,
+  "total_internal": 11,
+  "mapped_canonical": 11,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "b89e2b51735726be2ead328867ef900ec88c902f1c822844f9499c6955e0dcb8",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Li2007_mech_H_bathgas_N2.inp",
+   "name": "Li-2007 (chemli2007mechhbathgasn2)",
+   "source": "ReSpecTh",
+   "n_species": 11
+  }
+ ]
+}

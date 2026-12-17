@@ -1,0 +1,99 @@
+{
+ "mech_id": "respecth_ammonia_mevel_2009",
+ "display_name": "Mevel-2009 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2009,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Mevel-2009.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_Mevel-2009.thermo.inp",
+  "transport": null,
+  "sha256": "76e54c2ce0249875e04fc4c2116c68ef3fbd9d248007ab986f99f7c7524716e0"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_Mevel-2009.inp",
+ "counts": {
+  "n_species": 32,
+  "n_reactions_chemkin": 203,
+  "n_reactions_cantera": 203,
+  "n_species_cantera": 32
+ },
+ "elements": [
+  "H",
+  "O",
+  "N",
+  "AR"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 25,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 25,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2009,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 14,
+  "total_internal": 32,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "33ee8cbb19650c4ebc4fbe98a3764f561f0fceff315091f00463444f46954706",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_Mevel-2009.inp",
+   "name": "Mevel-2009",
+   "source": "ReSpecTh",
+   "n_species": 32
+  }
+ ]
+}

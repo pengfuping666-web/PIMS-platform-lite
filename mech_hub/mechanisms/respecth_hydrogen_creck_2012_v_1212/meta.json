@@ -1,0 +1,79 @@
+{
+ "mech_id": "respecth_hydrogen_creck_2012_v_1212",
+ "display_name": "CRECK-2012 (v 1212) [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "hydrogen",
+ "year": 2012,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_CRECK2012_mech_H_v1212.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/hydrogen/chem_CRECK2012_mech_H_v1212.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_CRECK2012_mech_H_v1212.tran",
+  "sha256": "da21e896c375f09798cd31e0fbceb7950a7cf8681872446fa06e4d4932fc02aa"
+ },
+ "source_url": "/mechanisms/hydrogen/truncated/chem_CRECK2012_mech_H_v1212.inp",
+ "counts": {
+  "n_species": 11,
+  "n_reactions_chemkin": 21,
+  "n_reactions_cantera": 21,
+  "n_species_cantera": 11
+ },
+ "elements": [],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 5,
+    "rx_fuel_reactant": 2,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 5,
+    "rx_fuel_reactant": 2,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "hydrogen",
+  "year": 2012,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 11,
+  "total_internal": 11,
+  "mapped_canonical": 11,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "afbb51f0937fb1f1c777d2d756989c26d72b43d34aa3875922efcaac8fcf4895",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

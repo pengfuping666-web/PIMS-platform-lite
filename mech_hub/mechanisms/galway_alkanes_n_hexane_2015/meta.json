@@ -1,0 +1,196 @@
+{
+ "mech_id": "galway_alkanes_n_hexane_2015",
+ "display_name": "n-Hexane [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Alkanes",
+ "year": 2015,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Alkanes/n-Hexane_2015/c6mech15_32.dat.txt",
+  "thermo": "Galway_Mechanisms/library/Alkanes/n-Hexane_2015/c6therm15_32.dat.txt",
+  "transport": "Galway_Mechanisms/library/Alkanes/n-Hexane_2015/c6tran15_32.dat.txt",
+  "sha256": "700f324d8f84d09350d30c669fed664c3e51ca580c2865ae743664d38d64b7c2"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/n-hexane/c6mech15_32.dat.txt",
+ "counts": {
+  "n_species": 1120,
+  "n_reactions_chemkin": 4808,
+  "n_reactions_cantera": 4808,
+  "n_species_cantera": 1120
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hexane",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "pentane",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 0,
+    "specific_count": 30
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 264,
+    "rx_fuel_reactant": 167,
+    "rx_fuel_product": 97,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 57,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 38,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 195,
+    "rx_fuel_reactant": 57,
+    "rx_fuel_product": 138,
+    "specific_count": 0
+   },
+   "hexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 48,
+    "rx_fuel_reactant": 48,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 214,
+    "rx_fuel_reactant": 20,
+    "rx_fuel_product": 194,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 171,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 154,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 104,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 82,
+    "specific_count": 0
+   },
+   "pentane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 42,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 161,
+    "rx_fuel_reactant": 75,
+    "rx_fuel_product": 86,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 348,
+    "rx_fuel_reactant": 39,
+    "rx_fuel_product": 309,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Alkanes",
+  "year": 2015,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 61,
+  "total_internal": 1120,
+  "mapped_canonical": 50,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "9d9e17e81958d7c7baba91a6425edb0cea7a2b2133e00f3ab5730537976cd752",
+  "on_demand": false,
+  "error": null,
+  "repair": "transport-omitted"
+ },
+ "duplicates": []
+}

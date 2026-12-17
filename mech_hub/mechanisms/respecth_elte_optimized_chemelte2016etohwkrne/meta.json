@@ -1,0 +1,140 @@
+{
+ "mech_id": "respecth_elte_optimized_chemelte2016etohwkrne",
+ "display_name": "chemelte2016etohwkrne [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ELTE-optimized",
+ "year": 2016,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ELTE/EtOH/chem_ELTE2016_EtOH_wKrNe.inp",
+  "thermo": null,
+  "transport": "ReSpecTh_Mechanisms/library/ELTE/EtOH/chem_ELTE2016_EtOH.tran",
+  "sha256": "e2c5659121ea429ffc6e39b91e30fb291eeb0546074a380206714d5a7858fcb3"
+ },
+ "source_url": "",
+ "counts": {
+  "n_species": 49,
+  "n_reactions_chemkin": 251,
+  "n_reactions_cantera": 251,
+  "n_species_cantera": 47
+ },
+ "elements": [],
+ "fuels": [
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 7,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 17,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 21,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 35,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 32,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 16,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 12,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 12,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 72,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 63,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "ELTE-optimized",
+  "year": 2016,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 31,
+  "total_internal": 49,
+  "mapped_canonical": 31,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "5374d01021bc6b3437257443278f95dd44314f86fec6cb9556affe60906de95d",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/ethanol/mechanisms/chem_ELTE2016_EtOH_wKrNe.inp",
+   "name": "ELTE-2016",
+   "source": "ReSpecTh",
+   "n_species": 49
+  }
+ ]
+}

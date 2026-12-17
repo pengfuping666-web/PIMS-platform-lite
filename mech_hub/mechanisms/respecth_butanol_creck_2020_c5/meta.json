@@ -1,0 +1,189 @@
+{
+ "mech_id": "respecth_butanol_creck_2020_c5",
+ "display_name": "CRECK 2020 C5 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "butanol",
+ "year": 2020,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/butanol/Chemkin_files/CRECK2020C5_red.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/butanol/CRECK2020C5_red.thermo.inp",
+  "transport": null,
+  "sha256": "e16a1e90f3466ed03fa6f96a242fe5f2d6313c1b40d5794fb46806e252b4455e"
+ },
+ "source_url": "/mechanisms/butanol/Chemkin_files/CRECK2020C5_red.inp",
+ "counts": {
+  "n_species": 210,
+  "n_reactions_chemkin": 5626,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [
+  "AR",
+  "C",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "butane",
+  "butanol",
+  "butene",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "pentane",
+  "propane",
+  "propanol",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 74,
+    "rx_fuel_reactant": 73,
+    "rx_fuel_product": 1,
+    "specific_count": 5
+   },
+   "butanol": {
+    "n_fuel_species": 2,
+    "rx_fuel": 182,
+    "rx_fuel_reactant": 178,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 640,
+    "rx_fuel_reactant": 209,
+    "rx_fuel_product": 431,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 163,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 129,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 323,
+    "rx_fuel_reactant": 65,
+    "rx_fuel_product": 258,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 210,
+    "rx_fuel_reactant": 20,
+    "rx_fuel_product": 190,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 73,
+    "rx_fuel_reactant": 73,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 176,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 153,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 315,
+    "rx_fuel_reactant": 59,
+    "rx_fuel_product": 256,
+    "specific_count": 0
+   },
+   "pentane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 36,
+    "rx_fuel_reactant": 36,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 307,
+    "rx_fuel_reactant": 67,
+    "rx_fuel_product": 240,
+    "specific_count": 0
+   },
+   "propanol": {
+    "n_fuel_species": 2,
+    "rx_fuel": 254,
+    "rx_fuel_reactant": 247,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 572,
+    "rx_fuel_reactant": 145,
+    "rx_fuel_product": 427,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 814,
+    "rx_fuel_reactant": 33,
+    "rx_fuel_product": 781,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "butanol",
+  "year": 2020,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 57,
+  "total_internal": 210,
+  "mapped_canonical": 49,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: 00000E+012 +0.0000000E+000 +0.0000000E+000   !\\AUTHOR: !\\REF:OHV KATHROTIA ET AL. COMB & FLAME 2010 !\\COMMENT:\n\"\"\"\nUnexpected token '+C' in reaction expression 'C2H+O<=>CO+CHV'.\nMay be due to undeclared species 'C'.\n*******************************************************************************\nError while reading thermo entry in CRECK2020C5_red.thermo.inp starting on line 767:\n\"\"\"\nOHV                     C   0H   1O   1    0G    300      0        0           1\n 2.85376040E+00 1.02994334E-03-2.32666477E-07 1.93750704E-11-3.15759847E-16    2\n 5.03225473E+04 5.76240468E+00 3.41896226E+00 3.19255801E-04-3.08292717E-07    3\n 3.64407494E-10-1.00195479E-13 5.00756946E+04 2.51917016E+00 0.00000000E+00    4\n\"\"\"\nOnly one temperature range defined but two distinct sets of coefficients given\nin species thermo entry.\n*******************************************************************************\nNo thermo data found for species 'CHEX'\n*******************************************************************************\nUnable to convert mechanism due to errors. Please check\nhttps://cantera.org/stable/userguide/ck2yaml-tutorial.html#debugging-common-errors-in-ck-files\nfor the correct Ch"
+ },
+ "duplicates": []
+}

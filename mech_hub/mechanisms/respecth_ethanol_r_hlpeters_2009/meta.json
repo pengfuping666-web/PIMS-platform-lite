@@ -1,0 +1,111 @@
+{
+ "mech_id": "respecth_ethanol_r_hlpeters_2009",
+ "display_name": "RöhlPeters-2009 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ethanol",
+ "year": 2009,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ethanol/mechanisms/chem_RohlPeters2009_reduced_EtOH_mech.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ethanol/chem_RohlPeters2009_reduced_EtOH_mech.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ethanol/mechanisms/chem_RohlPeters2009_reduced_EtOH_mech.tran",
+  "sha256": "7dce70b4b9bc186d20ef40a1440ad6f56022b2507e9ccba0c3e66b0a08b66a97"
+ },
+ "source_url": "/mechanisms/ethanol/mechanisms/chem_RohlPeters2009_reduced_EtOH_mech.inp",
+ "counts": {
+  "n_species": 38,
+  "n_reactions_chemkin": 228,
+  "n_reactions_cantera": 228,
+  "n_species_cantera": 38
+ },
+ "elements": [],
+ "fuels": [
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 34,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 28,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 68,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 56,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "ethanol",
+  "year": 2009,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 26,
+  "total_internal": 38,
+  "mapped_canonical": 26,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "f0734451b3438742103e06fe4c7370f12851c9114d4d20c872c69ddfcbbd1296",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

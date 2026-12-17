@@ -1,0 +1,80 @@
+meta:
+  case_id: butane_flow_2021
+  regime: oxidation
+  description: n-butane oxidation in an atmospheric flow reactor; synchrotron VUV
+    TOF-MS
+reactants:
+- name: n-butane
+  canonical_id: IJDNQMDRQITEOD-UHFFFAOYSA-N
+  smiles: CCCC
+  mole_fraction: 0.005
+  role: fuel
+- name: oxygen
+  canonical_id: MYMOFIZGZYHOMD-UHFFFAOYSA-N
+  smiles: O=O
+  mole_fraction: 0.0325
+  role: oxidizer
+- name: argon
+  canonical_id: XKRFYHLGVUSROY-UHFFFAOYSA-N
+  smiles: '[Ar]'
+  mole_fraction: 0.9625
+  role: bath_gas
+reactor:
+  type: PFR_0D
+  pressure_atm: 1.0
+  residence_time_s: 2.0
+  temperature_K:
+    mode: sweep
+    values:
+    - 773.15
+    - 798.15
+    - 823.15
+    - 848.15
+    - 873.15
+    - 898.15
+    - 923.15
+    - 948.15
+    - 973.15
+    - 998.15
+    - 1023.15
+experiment:
+  data_csv: experiment.csv
+  x_column: temperature_C
+  targets:
+  - csv_col: C4H10
+    canonical_id: IJDNQMDRQITEOD-UHFFFAOYSA-N
+  - csv_col: O2
+    canonical_id: MYMOFIZGZYHOMD-UHFFFAOYSA-N
+  - csv_col: C4H8
+    canonical_id: VXNZUUAINFGPBY-UHFFFAOYSA-N
+  - csv_col: C3H6
+    canonical_id: QQONPFPTGQHPMA-UHFFFAOYSA-N
+  - csv_col: C2H4
+    canonical_id: VGGSQFUCUMXWEO-UHFFFAOYSA-N
+  - csv_col: HCHO
+    canonical_id: WSFSSNUMVMOOMR-UHFFFAOYSA-N
+  - csv_col: C2H2
+    canonical_id: HSFWRNGVRCDJHI-UHFFFAOYSA-N
+  - csv_col: CH4
+    canonical_id: VNWKTOKETHGBQD-UHFFFAOYSA-N
+  - csv_col: C4H6
+    canonical_id: KAKZBPTYRLMSJV-UHFFFAOYSA-N
+  - csv_col: C3H4
+    canonical_id: MWWATHDPGQKSAR-UHFFFAOYSA-N
+  - csv_col: CH3OH
+    canonical_id: OKKJLVBELUTLKV-UHFFFAOYSA-N
+  - csv_col: C2H5OH
+    canonical_id: LFQSCWFLJHTTHZ-UHFFFAOYSA-N
+  - csv_col: C2H3OH/CH3CHO
+    canonical_id: IKHGUXGNUITLKF-UHFFFAOYSA-N
+  - csv_col: C2H5CHO/CH3COCH3
+    canonical_id: name:C3H6O
+selection:
+  fuel: IJDNQMDRQITEOD-UHFFFAOYSA-N
+  fuel_key: butane
+  target: speciation
+  T_range_K:
+  - 773.15
+  - 1023.15
+  top_k: 3
+  max_species: null

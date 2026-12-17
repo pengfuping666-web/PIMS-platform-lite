@@ -1,0 +1,100 @@
+{
+ "mech_id": "respecth_elte_optimized_chemeltenh32026carbonfree",
+ "display_name": "chemeltenh32026carbonfree [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ELTE-optimized",
+ "year": 2026,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ELTE/NH3/chem_ELTE-NH3-2026_carbonfree.inp",
+  "thermo": null,
+  "transport": "ReSpecTh_Mechanisms/library/ELTE/NH3/chem_ELTE-NH3-2026_carbonfree.tran",
+  "sha256": "077237c04a35fbed7c60a249fef9a503a5ea3f91d1dcd5b12d0fc944215e1c4e"
+ },
+ "source_url": "",
+ "counts": {
+  "n_species": 39,
+  "n_reactions_chemkin": 306,
+  "n_reactions_cantera": 308,
+  "n_species_cantera": 39
+ },
+ "elements": [
+  "AR",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 29,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 29,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ELTE-optimized",
+  "year": 2026,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 39,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "dcc490a5857db82146b583acd16fe330590e7f242c808eebfcf4b092dda923d9",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_ELTE-NH3-2026_carbonfree.inp",
+   "name": "ELTE-NH3-2026",
+   "source": "ReSpecTh",
+   "n_species": 39
+  }
+ ]
+}

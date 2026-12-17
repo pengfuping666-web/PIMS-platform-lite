@@ -1,0 +1,112 @@
+{
+ "mech_id": "respecth_ammonia_kaust_2024_chemkaust2024arhecarbonfree",
+ "display_name": "KAUST-2024 (chemkaust2024arhecarbonfree) [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2024,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_KAUST-2024_ArHe_carbonfree.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_KAUST-2024_ArHe_carbonfree.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_KAUST-2024_ArHe_carbonfree.tran",
+  "sha256": "264ea008fcab720c23b6a73182bbeabe37f1793b59f6fbf8f126abd3ff795df8"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_KAUST-2024_ArHe_carbonfree.inp",
+ "counts": {
+  "n_species": 32,
+  "n_reactions_chemkin": 243,
+  "n_reactions_cantera": 243,
+  "n_species_cantera": 32
+ },
+ "elements": [
+  "AR",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 17,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 31,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 25,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 31,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 25,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2024,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 32,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "4ad255225e1b03b84b240af50e6d345a624d60e66b89f61d93bd74b3018b2878",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_KAUST-2024_N2_carbonfree.inp",
+   "name": "KAUST-2024 (chemkaust2024n2carbonfree)",
+   "source": "ReSpecTh",
+   "n_species": 32
+  },
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_KAUST2023_ArHe_carbonfree.inp",
+   "name": "KAUST-2023 (chemkaust2023arhecarbonfree)",
+   "source": "ReSpecTh",
+   "n_species": 32
+  },
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_KAUST2023_N2_carbonfree.inp",
+   "name": "KAUST-2023 (chemkaust2023n2carbonfree)",
+   "source": "ReSpecTh",
+   "n_species": 32
+  }
+ ]
+}

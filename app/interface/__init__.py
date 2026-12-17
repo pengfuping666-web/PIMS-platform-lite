@@ -1,0 +1,1 @@
+"""L4 thin interaction layer (CLI, NiceGUI, MCP stub)."""

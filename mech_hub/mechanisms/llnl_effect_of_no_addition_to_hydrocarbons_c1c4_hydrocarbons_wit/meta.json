@@ -1,0 +1,146 @@
+{
+ "mech_id": "llnl_effect_of_no_addition_to_hydrocarbons_c1c4_hydrocarbons_wit",
+ "display_name": "c1c4-hydrocarbons-with-no-addition [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "effect-of-no-addition-to-hydrocarbons",
+ "year": 0,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/effect-of-no-addition-to-hydrocarbons/c1c4-hydrocarbons-with-no-addition/nox_mech.txt",
+  "thermo": "LLNL_Mechanisms/library/effect-of-no-addition-to-hydrocarbons/c1c4-hydrocarbons-with-no-addition/nox_therm.txt",
+  "transport": null,
+  "sha256": "9d06423dd751f80a85d565fc6b5175742d4f7ae807714564c24004f5691a70ab"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/2021-10/nox_mech.txt",
+ "counts": {
+  "n_species": 126,
+  "n_reactions_chemkin": 638,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [
+  "h",
+  "o",
+  "c",
+  "n",
+  "ar"
+ ],
+ "fuels": [
+  "ammonia",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 3,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 10,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 74,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 67,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 35,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 29,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 10,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 34,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 158,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 141,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "effect-of-no-addition-to-hydrocarbons",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 42,
+  "total_internal": 126,
+  "mapped_canonical": 41,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: Traceback (most recent call last):\n  File \"/home/scientist/.venv/bin/ck2yaml\", line 8, in <module>\n    sys.exit(main())\n             ^^^^^^\n  File \"/home/scientist/.venv/lib/python3.12/site-packages/cantera/ck2yaml.py\", line 2290, in main\n    parser, surfaces = Parser.convert_mech(input_file, thermo_file,\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/scientist/.venv/lib/python3.12/site-packages/cantera/ck2yaml.py\", line 2161, in convert_mech\n    parser.load_data_file(input_file, parser.load_chemkin_file, \"input\")\n  File \"/home/scientist/.venv/lib/python3.12/site-packages/cantera/ck2yaml.py\", line 1550, in load_data_file\n    load_method(path, **kwargs)\n  File \"/home/scientist/.venv/lib/python3.12/site-packages/cantera/ck2yaml.py\", line 1634, in load_chemkin_file\n    self.parse_nasa7_section(lines[lines[:,1] == \"THERMO\"])\n  File \"/home/scientist/.venv/lib/python3.12/site-packages/cantera/ck2yaml.py\", line 947, in parse_nasa7_section\n    TintDefault = float(lines[1, 2].split()[1])\n                        ~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n"
+ },
+ "duplicates": []
+}

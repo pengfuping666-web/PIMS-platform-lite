@@ -1,0 +1,12 @@
+{
+  "run_id": "final_pics_acceptance",
+  "artifact_id": "compare_plot",
+  "kind": "compare_plot",
+  "rel_path": "compare_plot.json",
+  "sha256": "61567273ec8b31db58fbbabe251b29273c6319fc4c8958a8306132b4b9100142",
+  "metadata": {
+    "n_points": 4,
+    "quantity": "mole_fraction",
+    "log_y": false
+  }
+}

@@ -1,0 +1,91 @@
+{
+ "mech_id": "respecth_elte_optimized_chemelte2016h2co",
+ "display_name": "chemelte2016h2co [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ELTE-optimized",
+ "year": 2016,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ELTE/H2CO/chem_ELTE2016_H2_CO.inp",
+  "thermo": null,
+  "transport": "ReSpecTh_Mechanisms/library/ELTE/H2CO/chem_ELTE2016_H2_CO.tran",
+  "sha256": "f3bca88e6542e16dd6187a33ce4290d5148a1b805b39f2a2f6871d1ba18e87d4"
+ },
+ "source_url": "",
+ "counts": {
+  "n_species": 15,
+  "n_reactions_chemkin": 44,
+  "n_reactions_cantera": 44,
+  "n_species_cantera": 15
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 17,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 9,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "ELTE-optimized",
+  "year": 2016,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 14,
+  "total_internal": 15,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "817926c8d404abfe3fa719af8435c0673f77a3a443210179b413c105ed866df3",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/syngas/truncated/chem_ELTE2016_H2_CO.inp",
+   "name": "ELTE-2016",
+   "source": "ReSpecTh",
+   "n_species": 15
+  }
+ ]
+}

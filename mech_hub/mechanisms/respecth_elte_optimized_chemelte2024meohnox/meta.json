@@ -1,0 +1,137 @@
+{
+ "mech_id": "respecth_elte_optimized_chemelte2024meohnox",
+ "display_name": "chemelte2024meohnox [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ELTE-optimized",
+ "year": 2024,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ELTE/MeOH-NOx/chem_ELTE-2024_MeOH_NOx.inp",
+  "thermo": null,
+  "transport": "ReSpecTh_Mechanisms/library/ELTE/MeOH-NOx/chem_ELTE-2024_MeOH_NOx.tran",
+  "sha256": "9c4aec632110bc61c4df2aa9081e41ea66db9a8bcddc73fd109a4200b62c5bf0"
+ },
+ "source_url": "",
+ "counts": {
+  "n_species": 72,
+  "n_reactions_chemkin": 537,
+  "n_reactions_cantera": 537,
+  "n_species_cantera": 70
+ },
+ "elements": [
+  "AR",
+  "C",
+  "H",
+  "HE",
+  "KR",
+  "N",
+  "NE",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "ethane",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 36,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 31,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 1,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 56,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 47,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 31,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 26,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 13,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 102,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 85,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "ELTE-optimized",
+  "year": 2024,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 26,
+  "total_internal": 72,
+  "mapped_canonical": 26,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "aa3625b9103762b073a5b0e2aa4cb3bff77edb59c48c88fc9d5351e33b350f6e",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_ELTE-2024_MeOH.inp",
+   "name": "ELTE-2024",
+   "source": "ReSpecTh",
+   "n_species": 72
+  },
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_ELTE+Glarborg.inp",
+   "name": "ELTE+Glarborg",
+   "source": "ReSpecTh",
+   "n_species": 70
+  },
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_Olm+Glarborg_NOx.inp",
+   "name": "Olm+Glarborg",
+   "source": "ReSpecTh",
+   "n_species": 70
+  }
+ ]
+}

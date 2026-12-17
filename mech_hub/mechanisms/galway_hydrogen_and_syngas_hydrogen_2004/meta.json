@@ -1,0 +1,83 @@
+{
+ "mech_id": "galway_hydrogen_and_syngas_hydrogen_2004",
+ "display_name": "Hydrogen (2004) [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Hydrogen and Syngas",
+ "year": 2004,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Hydrogen_and_Syngas/Hydrogen_2004/H2_reaction_v1a.dat",
+  "thermo": "Galway_Mechanisms/library/Hydrogen_and_Syngas/Hydrogen_2004/H2_thermo_v1a.dat",
+  "transport": "Galway_Mechanisms/library/Hydrogen_and_Syngas/Hydrogen_2004/H2_transport_v1a.dat",
+  "sha256": "83aee2cd4a7ad893b4b83b6ba581af430e6a62d27c3ad8c931fc248f505957bd"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/hydrogen/H2_reaction_v1a.dat",
+ "counts": {
+  "n_species": 10,
+  "n_reactions_chemkin": 21,
+  "n_reactions_cantera": 40,
+  "n_species_cantera": 10
+ },
+ "elements": [
+  "H",
+  "C",
+  "O",
+  "N",
+  "AR"
+ ],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 5,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 5,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Hydrogen and Syngas",
+  "year": 2004,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 10,
+  "total_internal": 10,
+  "mapped_canonical": 10,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "40d16d670f600de7c2a9d8ac8641b25149fdf7c9c990d5ccf5aa5fcfc0b04b9f",
+  "on_demand": false,
+  "error": null,
+  "repair": "transport-omitted"
+ },
+ "duplicates": []
+}

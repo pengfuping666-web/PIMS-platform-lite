@@ -1,0 +1,124 @@
+{
+ "mech_id": "respecth_reburning_li_2020",
+ "display_name": "Li-2020 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "reburning",
+ "year": 2020,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/reburning/mechanisms/chem_Li-2020.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/reburning/chem_Li-2020.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/reburning/mechanisms/chem_Li-2020.tran",
+  "sha256": "c82158ec629a6b15e3dd9a7bf03fce5a7f3807baa4811fe5578db556683ec2d5"
+ },
+ "source_url": "/mechanisms/reburning/mechanisms/chem_Li-2020.inp",
+ "counts": {
+  "n_species": 150,
+  "n_reactions_chemkin": 1408,
+  "n_reactions_cantera": 1408,
+  "n_species_cantera": 150
+ },
+ "elements": [
+  "O",
+  "H",
+  "C",
+  "N",
+  "HE",
+  "AR"
+ ],
+ "fuels": [
+  "ammonia",
+  "ethane",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 58,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 50,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 66,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 40,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 147,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 132,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 81,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 63,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 39,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 311,
+    "rx_fuel_reactant": 31,
+    "rx_fuel_product": 280,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "reburning",
+  "year": 2020,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 35,
+  "total_internal": 150,
+  "mapped_canonical": 35,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "687760088666163d5780c94b507ed3725caa2b79c5c0604ebb0f49a6f31b68fe",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

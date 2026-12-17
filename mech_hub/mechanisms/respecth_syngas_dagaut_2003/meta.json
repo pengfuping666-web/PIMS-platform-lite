@@ -1,0 +1,79 @@
+{
+ "mech_id": "respecth_syngas_dagaut_2003",
+ "display_name": "Dagaut-2003 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "syngas",
+ "year": 2003,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/syngas/truncated/chem_Dagaut2003_mech_wetCO.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/syngas/chem_Dagaut2003_mech_wetCO.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/syngas/truncated/chem_Dagaut2003_mech_wetCO.tran",
+  "sha256": "c1af0a59f9056c60418c9fba88c09908e328ae168b2e51ae09d517470e542eda"
+ },
+ "source_url": "/mechanisms/syngas/truncated/chem_Dagaut2003_mech_wetCO.inp",
+ "counts": {
+  "n_species": 13,
+  "n_reactions_chemkin": 34,
+  "n_reactions_cantera": 34,
+  "n_species_cantera": 13
+ },
+ "elements": [],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 17,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "syngas",
+  "year": 2003,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 13,
+  "total_internal": 13,
+  "mapped_canonical": 13,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "1d88968f6d58a02b8fcf467b05579c24f168a81f87b710303ade77432001ef5f",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

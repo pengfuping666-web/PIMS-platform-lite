@@ -1,0 +1,106 @@
+case_id: butane_flow_2021_real
+description: 'REAL n-butane oxidation experiment (500-750 °C, atmospheric flow reactor,
+  synchrotron VUV TOF-MS). The ordinate is a relative ion signal, not an absolute
+  mole fraction; comparison uses per-species maximum normalization and reports trend
+  metrics only. Source: mech_hub/cases/butane_flow_2021/experiment.csv, derived from
+  the supplied 温度曲线/9.8-500 raw spectra.'
+reactants:
+- name: n-butane
+  inchikey: IJDNQMDRQITEOD-UHFFFAOYSA-N
+  raw_mech_name: C4H10
+  mole_fraction: 0.005
+  role: fuel
+- name: oxygen
+  inchikey: MYMOFIZGZYHOMD-UHFFFAOYSA-N
+  raw_mech_name: O2
+  mole_fraction: 0.0325
+  role: oxidizer
+- name: argon
+  inchikey: XKRFYHLGVUSROY-UHFFFAOYSA-N
+  raw_mech_name: AR
+  mole_fraction: 0.9625
+  role: bath_gas
+targets:
+- name: C4H10
+  inchikey: IJDNQMDRQITEOD-UHFFFAOYSA-N
+  label: C4H10
+- name: O2
+  inchikey: MYMOFIZGZYHOMD-UHFFFAOYSA-N
+  label: O2
+- name: C4H8
+  inchikey: VXNZUUAINFGPBY-UHFFFAOYSA-N
+  label: C4H8
+- name: C3H6
+  inchikey: QQONPFPTGQHPMA-UHFFFAOYSA-N
+  label: C3H6
+- name: C2H4
+  inchikey: VGGSQFUCUMXWEO-UHFFFAOYSA-N
+  label: C2H4
+- name: HCHO
+  inchikey: WSFSSNUMVMOOMR-UHFFFAOYSA-N
+  label: HCHO
+- name: C2H2
+  inchikey: HSFWRNGVRCDJHI-UHFFFAOYSA-N
+  label: C2H2
+- name: C4H6
+  inchikey: KAKZBPTYRLMSJV-UHFFFAOYSA-N
+  label: C4H6
+- name: C3H4
+  inchikey: MWWATHDPGQKSAR-UHFFFAOYSA-N
+  label: C3H4
+- name: CH3OH
+  inchikey: OKKJLVBELUTLKV-UHFFFAOYSA-N
+  label: CH3OH
+- name: C2H5OH
+  inchikey: LFQSCWFLJHTTHZ-UHFFFAOYSA-N
+  label: C2H5OH
+- name: C2H3OH/CH3CHO
+  inchikey: IKHGUXGNUITLKF-UHFFFAOYSA-N
+  label: C2H3OH/CH3CHO
+- name: C2H6
+  inchikey: OTMSDBZUPAUEDD-UHFFFAOYSA-N
+  label: C2H6
+- name: C3H8
+  inchikey: ATUOYWHBWRKTHZ-UHFFFAOYSA-N
+  label: C3H8
+reactor:
+  type: PFR_0D_approx
+  residence_time_s: 2.0
+  isothermal: true
+temperature_K:
+- 773.15
+- 798.15
+- 823.15
+- 848.15
+- 873.15
+- 898.15
+- 923.15
+- 948.15
+- 973.15
+- 998.15
+- 1023.15
+pressure_atm: 1.0
+top_k: 1
+mech_ids:
+- galway_butane_2010
+experiment:
+  kind: quantified_csv
+  csv_path: examples/exp_data_butane_real.csv
+  quantity: relative_ion_signal
+  x_column: T_K
+  x_name: T_K
+  species_columns:
+    canonical:IJDNQMDRQITEOD-UHFFFAOYSA-N: C4H10
+    canonical:MYMOFIZGZYHOMD-UHFFFAOYSA-N: O2
+    canonical:VXNZUUAINFGPBY-UHFFFAOYSA-N: C4H8
+    canonical:QQONPFPTGQHPMA-UHFFFAOYSA-N: C3H6
+    canonical:VGGSQFUCUMXWEO-UHFFFAOYSA-N: C2H4
+    canonical:WSFSSNUMVMOOMR-UHFFFAOYSA-N: HCHO
+    canonical:HSFWRNGVRCDJHI-UHFFFAOYSA-N: C2H2
+    canonical:KAKZBPTYRLMSJV-UHFFFAOYSA-N: C4H6
+    canonical:MWWATHDPGQKSAR-UHFFFAOYSA-N: C3H4
+    canonical:OKKJLVBELUTLKV-UHFFFAOYSA-N: CH3OH
+    canonical:LFQSCWFLJHTTHZ-UHFFFAOYSA-N: C2H5OH
+    canonical:IKHGUXGNUITLKF-UHFFFAOYSA-N: C2H3OH_CH3CHO
+    canonical:OTMSDBZUPAUEDD-UHFFFAOYSA-N: C2H6
+    canonical:ATUOYWHBWRKTHZ-UHFFFAOYSA-N: C3H8

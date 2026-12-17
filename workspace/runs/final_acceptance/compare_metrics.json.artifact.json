@@ -1,0 +1,15 @@
+{
+  "run_id": "final_acceptance",
+  "artifact_id": "compare_metrics",
+  "kind": "compare_metrics",
+  "rel_path": "compare_metrics.json",
+  "sha256": "b7fbdef1a15a117b2cbc7e810a8576d3548c18426f573b279e6ec2a69ac6cb42",
+  "metadata": {
+    "n_species": 10,
+    "ranking": [
+      "respecth_methane_konnov_2017"
+    ],
+    "quantity": "mole_fraction",
+    "synthetic_demo": true
+  }
+}

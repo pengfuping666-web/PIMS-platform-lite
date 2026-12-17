@@ -1,0 +1,92 @@
+{
+ "mech_id": "respecth_h2_o2_nox_konnov_2009_chemkonnov2009onlyhno",
+ "display_name": "Konnov-2009 (chemkonnov2009onlyhno) [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "h2-o2-nox",
+ "year": 2009,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_Konnov-2009_only_HNO.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/h2-o2-nox/chem_Konnov-2009.thermo.inp",
+  "transport": null,
+  "sha256": "65a747de02fb09470661bec648baa7d3bc23911ebcca0ff46f533cff3192e551"
+ },
+ "source_url": "/mechanisms/h2-o2-nox/carbonfree/chem_Konnov-2009_only_HNO.inp",
+ "counts": {
+  "n_species": 31,
+  "n_reactions_chemkin": 241,
+  "n_reactions_cantera": 241,
+  "n_species_cantera": 31
+ },
+ "elements": [
+  "AR",
+  "H",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 22,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 31,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 25,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 31,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 25,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "h2-o2-nox",
+  "year": 2009,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 14,
+  "total_internal": 31,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "f6f99423d4db417e91b93fbd2e72b58982fbf21da7c0f1ecb22f579013607a46",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

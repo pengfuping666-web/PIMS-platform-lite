@@ -1,0 +1,85 @@
+{
+ "mech_id": "respecth_hydrogen_starik_2009",
+ "display_name": "Starik-2009 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "hydrogen",
+ "year": 2009,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Starik2009_mech_H.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/hydrogen/chem_Starik2009_mech_H.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Starik2009_mech_H.tran",
+  "sha256": "7794ce053b85d34a283ffe6a7379adec1c82899deff6095137e5da4c2efe3a74"
+ },
+ "source_url": "/mechanisms/hydrogen/truncated/chem_Starik2009_mech_H.inp",
+ "counts": {
+  "n_species": 12,
+  "n_reactions_chemkin": 26,
+  "n_reactions_cantera": 47,
+  "n_species_cantera": 12
+ },
+ "elements": [
+  "H",
+  "O",
+  "N",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 6,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 6,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "hydrogen",
+  "year": 2009,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 11,
+  "total_internal": 12,
+  "mapped_canonical": 11,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "1cfa9df17b6eb5087d15b4792a8e232806d82cb51588bdc0d92e69a942abd147",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

@@ -1,0 +1,140 @@
+{
+ "mech_id": "respecth_ethanol_sandiego_2014_v_2014_10_04",
+ "display_name": "SanDiego-2014 (v 2014-10-04) [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ethanol",
+ "year": 2014,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ethanol/mechanisms/chem_SanDiego2014-10-04_mech_corr.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ethanol/chem_SanDiego2014-10-04_mech_corr.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ethanol/mechanisms/chem_SanDiego2014-10-04_mech_corr.tran",
+  "sha256": "5463c62939adcb246a13d7c2143316182c4afe9cc49fe260be541ed4acecdad6"
+ },
+ "source_url": "/mechanisms/ethanol/mechanisms/chem_SanDiego2014-10-04_mech_corr.inp",
+ "counts": {
+  "n_species": 50,
+  "n_reactions_chemkin": 247,
+  "n_reactions_cantera": 247,
+  "n_species_cantera": 50
+ },
+ "elements": [],
+ "fuels": [
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 7,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 17,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 22,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 13,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 2,
+    "rx_fuel_product": 31,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 14,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 9,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 12,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 13,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 68,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 61,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "ethanol",
+  "year": 2014,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 31,
+  "total_internal": 50,
+  "mapped_canonical": 31,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "057b3b272cdce12399f5b6b00145fce56f41f6f27892a5ec352b8453c7879396",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech06_SanDiego-2014.inp",
+   "name": "SanDiego-2014",
+   "source": "ReSpecTh",
+   "n_species": 50
+  }
+ ]
+}

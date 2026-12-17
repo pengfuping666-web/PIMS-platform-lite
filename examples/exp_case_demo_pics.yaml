@@ -1,0 +1,64 @@
+case_id: demo_butane_pics_lumped
+description: Synthetic raw-signal demo using real PICS curves for C4H8 isomers and
+  a real butane mechanism. Signals are simulation-derived and are not measurements.
+reactants:
+- name: n-butane
+  inchikey: IJDNQMDRQITEOD-UHFFFAOYSA-N
+  raw_mech_name: C4H10
+  mole_fraction: 0.005
+  role: fuel
+- name: oxygen
+  inchikey: MYMOFIZGZYHOMD-UHFFFAOYSA-N
+  raw_mech_name: O2
+  mole_fraction: 0.0325
+  role: oxidizer
+- name: argon
+  inchikey: XKRFYHLGVUSROY-UHFFFAOYSA-N
+  raw_mech_name: AR
+  mole_fraction: 0.9625
+  role: bath_gas
+targets:
+- name: C4H8
+  inchikey: VXNZUUAINFGPBY-UHFFFAOYSA-N
+  label: C4H8 [lumped]
+reactor:
+  type: PFR_0D_approx
+  residence_time_s: 2.0
+  isothermal: true
+temperature_K:
+- 800.0
+- 850.0
+- 900.0
+- 950.0
+pressure_atm: 1.0
+top_k: 1
+mech_ids:
+- galway_butane_2010
+experiment:
+  kind: raw_signals
+  csv_path: examples/exp_data_demo_pics.csv
+  x_column: T_K
+  x_name: T_K
+  photon_energy_eV: 11.5
+  normalization_mode: none
+  normalize: false
+  selections:
+  - species_key: C4H8
+    curve_id: PICS_0097_104c7c6a_01
+    signal_column: sig_C4H8
+    species_label: C4H8
+  - species_key: C4H8-2
+    curve_id: PICS_0098_2a25a905_01
+    signal_column: sig_C4H8_2
+    species_label: C4H8-2
+  - species_key: iC4H8
+    curve_id: PICS_0100_1714bcd9_01
+    signal_column: sig_iC4H8
+    species_label: iC4H8
+lumped_groups:
+- group_label: C4H8
+  sim_species_id: canonical:VXNZUUAINFGPBY-UHFFFAOYSA-N
+  exp_species_ids:
+  - pics:C4H8
+  - pics:C4H8-2
+  - pics:iC4H8

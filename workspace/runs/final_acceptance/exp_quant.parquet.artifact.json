@@ -1,0 +1,20 @@
+{
+  "run_id": "final_acceptance",
+  "artifact_id": "exp_quant",
+  "kind": "exp_quant",
+  "rel_path": "exp_quant.parquet",
+  "sha256": "738d18b4ab06991dcc65e790dfcd5e678386625b968f5da63a4fe7ca82b82829",
+  "metadata": {
+    "case_id": "demo_methane_realhub",
+    "source_id": "exp_demo_methane_realhub",
+    "quantity": "mole_fraction",
+    "provenance_note": "Synthetic, simulation-derived methane oxidation demo on the real mechanism hub. The CSV is explicitly labelled synthetic and is not a measured experiment.",
+    "n_rows": 40,
+    "synthetic_demo": true,
+    "normalization": "none",
+    "warnings": [
+      "experiment CSV is marked SYNTHETIC DEMO DATA",
+      "no pics_curve_id recorded for 10 species"
+    ]
+  }
+}

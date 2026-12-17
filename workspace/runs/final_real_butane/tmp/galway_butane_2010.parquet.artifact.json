@@ -1,0 +1,15 @@
+{
+  "run_id": "final_real_butane",
+  "artifact_id": "sim_galway_butane_2010",
+  "kind": "sim_curves",
+  "rel_path": "tmp/galway_butane_2010.parquet",
+  "sha256": "56d0d1be3990b908c968ba14f0194fd404fcd8d14da5568810d23533b56017a5",
+  "metadata": {
+    "mech_id": "galway_butane_2010",
+    "n_rows": 154,
+    "warnings": [],
+    "reactor_type": "PFR_0D_approx",
+    "isothermal": true,
+    "x_name": "T_K"
+  }
+}

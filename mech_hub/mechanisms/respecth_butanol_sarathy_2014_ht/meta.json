@@ -1,0 +1,198 @@
+{
+ "mech_id": "respecth_butanol_sarathy_2014_ht",
+ "display_name": "Sarathy 2014 HT [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "butanol",
+ "year": 2014,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/butanol/Chemkin_files/Sarathy2014HT.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/butanol/Sarathy2014HT.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/butanol/Chemkin_files/Sarathy2014HT.tran",
+  "sha256": "05be3fddd362f9d8016cfa2fe76cd34991f8b4688f0b48565520571ffa883e4e"
+ },
+ "source_url": "/mechanisms/butanol/Chemkin_files/Sarathy2014HT.inp",
+ "counts": {
+  "n_species": 354,
+  "n_reactions_chemkin": 2462,
+  "n_reactions_cantera": 2625,
+  "n_species_cantera": 354
+ },
+ "elements": [
+  "c",
+  "h",
+  "n",
+  "o",
+  "ar",
+  "he"
+ ],
+ "fuels": [
+  "butane",
+  "butanol",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "pentane",
+  "propane",
+  "propanol",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 45,
+    "rx_fuel_product": 2,
+    "specific_count": 32
+   },
+   "butanol": {
+    "n_fuel_species": 4,
+    "rx_fuel": 211,
+    "rx_fuel_reactant": 207,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 125,
+    "rx_fuel_reactant": 90,
+    "rx_fuel_product": 35,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 69,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 51,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 95,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 61,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 174,
+    "rx_fuel_reactant": 20,
+    "rx_fuel_product": 154,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 147,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 130,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 138,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 116,
+    "specific_count": 0
+   },
+   "pentane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 41,
+    "rx_fuel_reactant": 41,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 42,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propanol": {
+    "n_fuel_species": 2,
+    "rx_fuel": 79,
+    "rx_fuel_reactant": 79,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 94,
+    "rx_fuel_reactant": 51,
+    "rx_fuel_product": 43,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 265,
+    "rx_fuel_reactant": 37,
+    "rx_fuel_product": 228,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "highT"
+  ],
+  "category": "butanol",
+  "year": 2014,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 56,
+  "total_internal": 354,
+  "mapped_canonical": 46,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "28aff383f8e56549cd82dc9ad480063d0082d44c070672d12b81b8465f685474",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

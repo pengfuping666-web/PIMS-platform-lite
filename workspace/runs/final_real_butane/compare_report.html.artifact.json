@@ -1,0 +1,15 @@
+{
+  "run_id": "final_real_butane",
+  "artifact_id": "compare_report",
+  "kind": "compare_report",
+  "rel_path": "compare_report.html",
+  "sha256": "f78f2ce08850e216d20c34ddd34f196f679301855f42406a2455465cb4686abc",
+  "metadata": {
+    "n_curves": 0,
+    "estimated_curves": [],
+    "missing_license_curves": [],
+    "quantity": "relative_ion_signal",
+    "synthetic_demo": false,
+    "case_id": "butane_flow_2021_real"
+  }
+}

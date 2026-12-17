@@ -1,0 +1,279 @@
+{
+  "metrics": {
+    "per_mechanism": {
+      "respecth_methane_konnov_2017": {
+        "per_species": {
+          "canonical:ATUOYWHBWRKTHZ-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 0.300724197015897,
+            "mae": 2.5457793260519706e-07,
+            "r2": 0.25100314341254326,
+            "spearman": 0.7999999999999999,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "respecth_methane_konnov_2017"
+          },
+          "canonical:CURLTUGMZLYLDI-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 0.3981057358353631,
+            "mae": 0.0009480156525946555,
+            "r2": 0.9958460143621344,
+            "spearman": 0.7999999999999999,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "respecth_methane_konnov_2017"
+          },
+          "canonical:MYMOFIZGZYHOMD-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 1.2056677183596125,
+            "mae": 0.003990109867926133,
+            "r2": 0.9904058061033033,
+            "spearman": 0.7999999999999999,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "respecth_methane_konnov_2017"
+          },
+          "canonical:OTMSDBZUPAUEDD-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 0.07667994620968253,
+            "mae": 4.620502319015746e-05,
+            "r2": 0.8818534307312106,
+            "spearman": 1.0,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "respecth_methane_konnov_2017"
+          },
+          "canonical:UFHFLCQGNIYNRP-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 1.0166478774824554,
+            "mae": 0.001225350782967117,
+            "r2": -1.3546716275796227,
+            "spearman": 0.7999999999999999,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "respecth_methane_konnov_2017"
+          },
+          "canonical:UGFAIRIUMAVXCW-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 1.4559208224262064,
+            "mae": 0.0033763583123859985,
+            "r2": -1.243842326298632,
+            "spearman": 0.7999999999999999,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "respecth_methane_konnov_2017"
+          },
+          "canonical:VGGSQFUCUMXWEO-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 0.28898965182141934,
+            "mae": 0.00014716733991175515,
+            "r2": 0.27862014752250785,
+            "spearman": 0.7999999999999999,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "respecth_methane_konnov_2017"
+          },
+          "canonical:VNWKTOKETHGBQD-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 0.04695158253255742,
+            "mae": 0.002940958784714553,
+            "r2": 0.9544351431167326,
+            "spearman": 0.7999999999999999,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "respecth_methane_konnov_2017"
+          },
+          "canonical:WSFSSNUMVMOOMR-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 0.35835709961422646,
+            "mae": 1.2550990720619167e-06,
+            "r2": 0.9999631585606501,
+            "spearman": 1.0,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "respecth_methane_konnov_2017"
+          },
+          "canonical:XLYOFNOQVPJJNP-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 0.20410471703068353,
+            "mae": 0.0035899154107579844,
+            "r2": 0.9866699277671446,
+            "spearman": 0.7999999999999999,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "respecth_methane_konnov_2017"
+          }
+        },
+        "overall": {
+          "n_species": 10,
+          "log_rmse": 0.5352149348328104,
+          "mae": 0.0016265590851453023,
+          "r2": 0.3740282817697972,
+          "spearman": 0.8400000000000001
+        }
+      }
+    },
+    "ranking": [
+      "respecth_methane_konnov_2017"
+    ],
+    "per_species": {
+      "canonical:ATUOYWHBWRKTHZ-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 0.300724197015897,
+        "mae": 2.5457793260519706e-07,
+        "r2": 0.25100314341254326,
+        "spearman": 0.7999999999999999,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "respecth_methane_konnov_2017"
+      },
+      "canonical:CURLTUGMZLYLDI-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 0.3981057358353631,
+        "mae": 0.0009480156525946555,
+        "r2": 0.9958460143621344,
+        "spearman": 0.7999999999999999,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "respecth_methane_konnov_2017"
+      },
+      "canonical:MYMOFIZGZYHOMD-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 1.2056677183596125,
+        "mae": 0.003990109867926133,
+        "r2": 0.9904058061033033,
+        "spearman": 0.7999999999999999,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "respecth_methane_konnov_2017"
+      },
+      "canonical:OTMSDBZUPAUEDD-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 0.07667994620968253,
+        "mae": 4.620502319015746e-05,
+        "r2": 0.8818534307312106,
+        "spearman": 1.0,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "respecth_methane_konnov_2017"
+      },
+      "canonical:UFHFLCQGNIYNRP-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 1.0166478774824554,
+        "mae": 0.001225350782967117,
+        "r2": -1.3546716275796227,
+        "spearman": 0.7999999999999999,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "respecth_methane_konnov_2017"
+      },
+      "canonical:UGFAIRIUMAVXCW-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 1.4559208224262064,
+        "mae": 0.0033763583123859985,
+        "r2": -1.243842326298632,
+        "spearman": 0.7999999999999999,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "respecth_methane_konnov_2017"
+      },
+      "canonical:VGGSQFUCUMXWEO-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 0.28898965182141934,
+        "mae": 0.00014716733991175515,
+        "r2": 0.27862014752250785,
+        "spearman": 0.7999999999999999,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "respecth_methane_konnov_2017"
+      },
+      "canonical:VNWKTOKETHGBQD-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 0.04695158253255742,
+        "mae": 0.002940958784714553,
+        "r2": 0.9544351431167326,
+        "spearman": 0.7999999999999999,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "respecth_methane_konnov_2017"
+      },
+      "canonical:WSFSSNUMVMOOMR-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 0.35835709961422646,
+        "mae": 1.2550990720619167e-06,
+        "r2": 0.9999631585606501,
+        "spearman": 1.0,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "respecth_methane_konnov_2017"
+      },
+      "canonical:XLYOFNOQVPJJNP-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 0.20410471703068353,
+        "mae": 0.0035899154107579844,
+        "r2": 0.9866699277671446,
+        "spearman": 0.7999999999999999,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "respecth_methane_konnov_2017"
+      }
+    },
+    "overall": {
+      "n_species": 10,
+      "log_rmse": 0.5352149348328104,
+      "mae": 0.0016265590851453023,
+      "r2": 0.3740282817697972,
+      "spearman": 0.8400000000000001,
+      "best_mechanism": "respecth_methane_konnov_2017"
+    },
+    "n_species": 10,
+    "detection_floor": null,
+    "quantity": "mole_fraction",
+    "normalization": null
+  },
+  "warnings": [
+    "experiment artifact is marked SYNTHETIC DEMO DATA",
+    "experiment artifact has no pics_curve_id; PICS provenance table is empty"
+  ],
+  "provenance": []
+}

@@ -1,0 +1,84 @@
+{
+ "mech_id": "respecth_hydrogen_gri3_0_1999",
+ "display_name": "GRI3.0-1999 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "hydrogen",
+ "year": 1999,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_GRI3.0-1999_mech_H.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/hydrogen/chem_GRI3.0-1999_mech_H.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_GRI3.0-1999_mech_H.tran",
+  "sha256": "90cc6feefcbcc8ccadbb9b9581d9a8f38bc26d926aabb486ef02b1474782007d"
+ },
+ "source_url": "/mechanisms/hydrogen/truncated/chem_GRI3.0-1999_mech_H.inp",
+ "counts": {
+  "n_species": 10,
+  "n_reactions_chemkin": 29,
+  "n_reactions_cantera": 29,
+  "n_species_cantera": 10
+ },
+ "elements": [
+  "O",
+  "H",
+  "N",
+  "AR"
+ ],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 7,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 7,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "hydrogen",
+  "year": 1999,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 10,
+  "total_internal": 10,
+  "mapped_canonical": 10,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "077509a61ef8a65d62ab896adf13183962608ce5d20c3108bafe899ed34e347e",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

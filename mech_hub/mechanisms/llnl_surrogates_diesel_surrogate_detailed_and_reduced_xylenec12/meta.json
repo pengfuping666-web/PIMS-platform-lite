@@ -1,0 +1,238 @@
+{
+ "mech_id": "llnl_surrogates_diesel_surrogate_detailed_and_reduced_xylenec12",
+ "display_name": "diesel-surrogate-detailed-and-reduced (xylenec12) [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "surrogates",
+ "year": 0,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/surrogates/diesel-surrogate-detailed-and-reduced/Xylene+C12.mech.txt",
+  "thermo": "LLNL_Mechanisms/library/surrogates/diesel-surrogate-detailed-and-reduced/diesel_surrogate_therm.dat.txt",
+  "transport": "LLNL_Mechanisms/library/surrogates/diesel-surrogate-detailed-and-reduced/diesel_surrogate_transport.dat.txt",
+  "sha256": "c0eb82ede7f8a54871b6296d5d340fbcb3bf88d5f328bc9e27f1f9ceab4e28b3"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/Xylene%2BC12.mech.txt",
+ "counts": {
+  "n_species": 2885,
+  "n_reactions_chemkin": 11754,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "decane",
+  "dme",
+  "dodecane",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "heptane",
+  "hexane",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "octane",
+  "pentane",
+  "propane",
+  "propene",
+  "syngas",
+  "toluene"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 44,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 29,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 0,
+    "specific_count": 24
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 331,
+    "rx_fuel_reactant": 79,
+    "rx_fuel_product": 252,
+    "specific_count": 0
+   },
+   "decane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 65,
+    "rx_fuel_reactant": 55,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "dodecane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 78,
+    "rx_fuel_reactant": 66,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 131,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 113,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 30,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 387,
+    "rx_fuel_reactant": 27,
+    "rx_fuel_product": 360,
+    "specific_count": 0
+   },
+   "heptane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 73,
+    "rx_fuel_reactant": 73,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 51,
+    "rx_fuel_reactant": 51,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 392,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 373,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 315,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 298,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 195,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 174,
+    "specific_count": 0
+   },
+   "octane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 52,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "pentane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 325,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 281,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 530,
+    "rx_fuel_reactant": 30,
+    "rx_fuel_product": 500,
+    "specific_count": 0
+   },
+   "toluene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 37,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced",
+   "full"
+  ],
+  "category": "surrogates",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 61,
+  "total_internal": 2885,
+  "mapped_canonical": 53,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: 0  1000.00      1\n 0.02590382E+03 0.00000000E+00 0.00000000E+00 0.00000000E+00 0.00000000E+00    2\n-0.01780169E+07-0.01366284E+04 0.05917499E+02 0.04507074E+00-0.05672574E-03    3\n 0.04596655E-06-0.01432523E-09-0.01702840E+07-0.02701654E+03                   4\n\"\"\"\nOnly one temperature range defined but two distinct sets of coefficients given\nin species thermo entry.\n*******************************************************************************\nError while reading thermo entry in diesel_surrogate_therm.dat.txt starting on line 72585:\n\"\"\"\n13H26O10-12-2 6/5      C  13H  26O   1    0G   300.000  5000.000 1395.000    911\n 4.18418634E+01 5.99601709E-02-2.05880191E-05 3.20457839E-09-1.86253017E-13    2\n-5.94938636E+04-1.90251635E+02-6.53548139E+00 1.71865530E-01-1.19855343E-04    3\n 4.35014378E-08-6.51012897E-12-4.25351442E+04 7.00345990E+01                   4\n\"\"\"\nError parsing elemental composition for species '13H26O10-12-2'.\n*******************************************************************************\nUnable to convert mechanism due to errors. Please check\nhttps://cantera.org/stable/userguide/ck2yaml-tutorial.html#debugging-common-errors-in-ck-files\nfor the correct Ch"
+ },
+ "duplicates": []
+}

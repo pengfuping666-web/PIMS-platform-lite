@@ -1,0 +1,179 @@
+{
+ "mech_id": "respecth_methane_gdf_kin_2012",
+ "display_name": "GDF-Kin-2012 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methane",
+ "year": 2012,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech05-GDF-Kin-2012.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methane/mech05-GDF-Kin-2012.thermo.inp",
+  "transport": null,
+  "sha256": "75aa5c0dcfd856742e850d5b45cffdd1ba59e0f99038fd95d35a674936316c15"
+ },
+ "source_url": "/mechanisms/methane/Chemkin_files/mech05-GDF-Kin-2012.inp",
+ "counts": {
+  "n_species": 141,
+  "n_reactions_chemkin": 1144,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [
+  "C",
+  "H",
+  "HE",
+  "O",
+  "N",
+  "AR"
+ ],
+ "fuels": [
+  "ammonia",
+  "benzene",
+  "butane",
+  "ethane",
+  "ethylene",
+  "hexane",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "pentane",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 14,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 1,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 0,
+    "specific_count": 1
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 41,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 24,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 73,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 55,
+    "specific_count": 0
+   },
+   "hexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 20,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 100,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 92,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 63,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 50,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "pentane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 32,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 34,
+    "rx_fuel_reactant": 25,
+    "rx_fuel_product": 9,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 27,
+    "rx_fuel_product": 23,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 210,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 188,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methane",
+  "year": 2012,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 41,
+  "total_internal": 141,
+  "mapped_canonical": 41,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: *******************************************************************************\nNo thermo data found for species 'HE'\n*******************************************************************************\nUnable to convert mechanism due to errors. Please check\nhttps://cantera.org/stable/userguide/ck2yaml-tutorial.html#debugging-common-errors-in-ck-files\nfor the correct Chemkin syntax.\n"
+ },
+ "duplicates": []
+}

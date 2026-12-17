@@ -1,0 +1,143 @@
+{
+ "mech_id": "respecth_methane_glarborg_2018",
+ "display_name": "Glarborg-2018 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methane",
+ "year": 2018,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech13_Glarborg-2018.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methane/mech13_Glarborg-2018.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech13_Glarborg-2018.tran",
+  "sha256": "ef1a0729aa276001951055e9a4faf38989fac08c35ed40ff82450b913f167129"
+ },
+ "source_url": "/mechanisms/methane/Chemkin_files/mech13_Glarborg-2018.inp",
+ "counts": {
+  "n_species": 151,
+  "n_reactions_chemkin": 1397,
+  "n_reactions_cantera": 1393,
+  "n_species_cantera": 151
+ },
+ "elements": [
+  "O",
+  "H",
+  "C",
+  "N",
+  "HE",
+  "AR"
+ ],
+ "fuels": [
+  "ammonia",
+  "ethane",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 58,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 50,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 66,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 40,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 144,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 129,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 81,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 64,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 39,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 306,
+    "rx_fuel_reactant": 30,
+    "rx_fuel_product": 276,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methane",
+  "year": 2018,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 35,
+  "total_internal": 151,
+  "mapped_canonical": 35,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "847aec505086dfad968994eed06f5099b4e066cf8c60e6c71a50dafa983fed5c",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml+dropped-invalid-rate+duplicate-flag-removed",
+  "dropped_reactions": [
+   "C2H3 + CH2O <=> C2H4 + HCO",
+   "C2H3 + CH2O <=> C2H4 + HCO",
+   "HCCO + OH <=> CH2 + CO2",
+   "HCCO + OH <=> CH2 + CO2"
+  ]
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_Glarborg-2018.inp",
+   "name": "Glarborg-2018",
+   "source": "ReSpecTh",
+   "n_species": 151
+  },
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/reburning/mechanisms/chem_Glarborg-2018_corrected_July_2019.inp",
+   "name": "Glarborg-2018",
+   "source": "ReSpecTh",
+   "n_species": 151
+  }
+ ]
+}

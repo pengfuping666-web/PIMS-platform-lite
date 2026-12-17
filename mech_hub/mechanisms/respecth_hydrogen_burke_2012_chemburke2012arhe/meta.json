@@ -1,0 +1,86 @@
+{
+ "mech_id": "respecth_hydrogen_burke_2012_chemburke2012arhe",
+ "display_name": "Burke-2012 (chemburke2012arhe) [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "hydrogen",
+ "year": 2012,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Burke2012_ArHe.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/hydrogen/chem_Burke2012_ArHe.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Burke2012.tran",
+  "sha256": "e0efae043cc184f9b390a0a5a3979adc1883f0ab22fdaa26346a640450c6618b"
+ },
+ "source_url": "/mechanisms/hydrogen/truncated/chem_Burke2012_ArHe.inp",
+ "counts": {
+  "n_species": 11,
+  "n_reactions_chemkin": 27,
+  "n_reactions_cantera": 27,
+  "n_species_cantera": 11
+ },
+ "elements": [],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "hydrogen",
+  "year": 2012,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 11,
+  "total_internal": 11,
+  "mapped_canonical": 11,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "1e0557a6c1c78fa5304cdf5a5e86a5c8def0374ba58eb0742b50453d98d3e035",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Burke2012_N2.inp",
+   "name": "Burke-2012 (chemburke2012n2)",
+   "source": "ReSpecTh",
+   "n_species": 11
+  }
+ ]
+}

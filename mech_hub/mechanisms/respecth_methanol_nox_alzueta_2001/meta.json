@@ -1,0 +1,117 @@
+{
+ "mech_id": "respecth_methanol_nox_alzueta_2001",
+ "display_name": "Alzueta-2001 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methanol-nox",
+ "year": 2001,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_Alzueta2001_MeOH_mech.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methanol-nox/chem_Alzueta2001_MeOH_mech.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_Alzueta2001_MeOH_mech.tran",
+  "sha256": "56e1d5b0ac1fe653be4076314a6f22c58cf37e0e58e12a92077c9f2b26a38a4d"
+ },
+ "source_url": "/mechanisms/methanol-nox/chemkin/chem_Alzueta2001_MeOH_mech.inp",
+ "counts": {
+  "n_species": 65,
+  "n_reactions_chemkin": 464,
+  "n_reactions_cantera": 464,
+  "n_species_cantera": 65
+ },
+ "elements": [],
+ "fuels": [
+  "ammonia",
+  "ethane",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 12,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 14,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 25,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 45,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 38,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 22,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 111,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 94,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methanol-nox",
+  "year": 2001,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 34,
+  "total_internal": 65,
+  "mapped_canonical": 34,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "6be78b25c90bcfa08647388f7c0804b95b3554c0376750d226fc2f8d6694175e",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

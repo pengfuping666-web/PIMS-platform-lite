@@ -1,0 +1,187 @@
+{
+ "mech_id": "llnl_aromatic_and_pah_formation_toluene_ethyl_propyl_butyl_benze",
+ "display_name": "toluene-ethyl-propyl-butyl-benzene [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "aromatic-and-pah-formation",
+ "year": 0,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/aromatic-and-pah-formation/toluene-ethyl-propyl-butyl-benzene/Alkylaromatics.inp.txt",
+  "thermo": "LLNL_Mechanisms/library/aromatic-and-pah-formation/toluene-ethyl-propyl-butyl-benzene/Alkylaromatics.dat.txt",
+  "transport": "LLNL_Mechanisms/library/aromatic-and-pah-formation/toluene-ethyl-propyl-butyl-benzene/Alkylaromatics.tran.txt",
+  "sha256": "daa3b2a2ed3340e13d5fb23aa18a69fcba2a65a063296bba260b4eb5de3660ed"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/Alkylaromatics.inp.txt",
+ "counts": {
+  "n_species": 530,
+  "n_reactions_chemkin": 2808,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas",
+  "toluene"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 65,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 56,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 45,
+    "rx_fuel_product": 2,
+    "specific_count": 22
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 104,
+    "rx_fuel_reactant": 86,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 54,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 32,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 125,
+    "rx_fuel_reactant": 39,
+    "rx_fuel_product": 86,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 194,
+    "rx_fuel_reactant": 24,
+    "rx_fuel_product": 170,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 127,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 106,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 64,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 38,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 63,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 13,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 118,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 68,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 324,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 280,
+    "specific_count": 0
+   },
+   "toluene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 49,
+    "rx_fuel_reactant": 31,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "aromatic-and-pah-formation",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 57,
+  "total_internal": 530,
+  "mapped_canonical": 47,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: 458:\n\"\"\"\nC10H20QJHQE             C  10H  21O   4     G  0300.00   5000.00  1000.00      1\n 0.34605728E+02 0.51931810E-01-0.15951700E-04 0.23693092E-08-0.13905114E-12    2\n-0.52252824E+05-0.13455811E+03-0.35101023E+ 0.1490370200E+00-0.10659422E-03    3\n 0.30515071E-07 0.18942989E-12-0.42736656E+05 0.45666504E+02                   4\n\"\"\"\ncould not convert string to float: '-0.35101023e+ 0'\n*******************************************************************************\nError while reading thermo entry in Alkylaromatics.dat.txt starting on line 9462:\n\"\"\"\nC10H20QJIQE             C  10H  21O   4     G  0300.00   5000.00  1000.00      1\n 0.34605728E+02 0.51931810E-01-0.15951700E-04 0.23693092E-08-0.13905114E-12    2\n-0.52524539E+05-0.13455666E+03-0.36819410E+ 0.1491463300E+00-0.10683233E-03    3\n 0.30729982E-07 0.12051423E-12-0.43006418E+05 0.45741989E+02                   4\n\"\"\"\ncould not convert string to float: '-0.36819410e+ 0'\n*******************************************************************************\nUnable to convert mechanism due to errors. Please check\nhttps://cantera.org/stable/userguide/ck2yaml-tutorial.html#debugging-common-errors-in-ck-files\nfor the correct Ch"
+ },
+ "duplicates": []
+}

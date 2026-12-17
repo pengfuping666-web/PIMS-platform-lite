@@ -1,0 +1,132 @@
+{
+ "mech_id": "respecth_ethanol_zaragoza_2011",
+ "display_name": "Zaragoza-2011 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ethanol",
+ "year": 2011,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ethanol/mechanisms/chem_Zaragoza-2011_I3A_mech.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ethanol/chem_Zaragoza-2011_I3A_mech.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ethanol/mechanisms/chem_Zaragoza-2011_I3A_mech.tran",
+  "sha256": "9f70544be5974d3abeb08c1d33b2641e17600436fed5448a60895e98e3695a3b"
+ },
+ "source_url": "/mechanisms/ethanol/mechanisms/chem_Zaragoza-2011_I3A_mech.inp",
+ "counts": {
+  "n_species": 79,
+  "n_reactions_chemkin": 536,
+  "n_reactions_cantera": 536,
+  "n_species_cantera": 79
+ },
+ "elements": [],
+ "fuels": [
+  "ammonia",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 13,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 14,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 29,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 17,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 43,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 26,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 15,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 21,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 119,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 101,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "ethanol",
+  "year": 2011,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 37,
+  "total_internal": 79,
+  "mapped_canonical": 37,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "7a2e082e5471db167989b4683cc1f9882a3d292226c5bc807522013aac8ea63b",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/methanol-nox/chemkin/chem_Zaragoza2011_I3A_mech.inp",
+   "name": "Zaragoza-2011",
+   "source": "ReSpecTh",
+   "n_species": 79
+  }
+ ]
+}

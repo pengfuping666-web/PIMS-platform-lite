@@ -1,0 +1,156 @@
+{
+ "mech_id": "respecth_methane_konnov_2009",
+ "display_name": "Konnov-2009 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methane",
+ "year": 2009,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech04_Konnov-2009.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methane/mech04_Konnov-2009.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech04_Konnov-2009.tran",
+  "sha256": "d29c3880f318563defd1667517af9d60c23b4bc38fa0e916f7581071aecfe7ae"
+ },
+ "source_url": "/mechanisms/methane/Chemkin_files/mech04_Konnov-2009.inp",
+ "counts": {
+  "n_species": 129,
+  "n_reactions_chemkin": 1231,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [],
+ "fuels": [
+  "ammonia",
+  "benzene",
+  "butene",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 34,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 25,
+    "specific_count": 0
+   },
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "butene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 26,
+    "rx_fuel_reactant": 24,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 36,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 35,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 79,
+    "rx_fuel_reactant": 28,
+    "rx_fuel_product": 51,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 104,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 95,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 70,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 49,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 34,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 58,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 220,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 204,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methane",
+  "year": 2009,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 47,
+  "total_internal": 129,
+  "mapped_canonical": 46,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: *******************************************************************************\nError while reading section in mech04_Konnov-2009.inp starting on line 677:\n\"\"\"\nREACTIONS         BASE M=N2\n\"\"\"\nUnrecognized token 'BASE' on REACTIONS line\n*******************************************************************************\nError while reading section in mech04_Konnov-2009.inp starting on line 677:\n\"\"\"\nREACTIONS         BASE M=N2\n\"\"\"\nUnrecognized token 'M=N2' on REACTIONS line\n*******************************************************************************\nUnable to convert mechanism due to errors. Please check\nhttps://cantera.org/stable/userguide/ck2yaml-tutorial.html#debugging-common-errors-in-ck-files\nfor the correct Chemkin syntax.\n"
+ },
+ "duplicates": []
+}

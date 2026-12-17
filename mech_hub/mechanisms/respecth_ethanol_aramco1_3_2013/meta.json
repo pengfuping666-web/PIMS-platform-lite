@@ -1,0 +1,155 @@
+{
+ "mech_id": "respecth_ethanol_aramco1_3_2013",
+ "display_name": "Aramco1.3-2013 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ethanol",
+ "year": 2013,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ethanol/mechanisms/chem_Aramco1.3-2013_orig_mech.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ethanol/chem_Aramco1.3-2013_orig_mech.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ethanol/mechanisms/chem_Aramco1.3-2013_orig_mech.tran",
+  "sha256": "6b70200775f1c0ce6995f83ff5a6580a8fc0596732781b67939a98f7901325c6"
+ },
+ "source_url": "/mechanisms/ethanol/mechanisms/chem_Aramco1.3-2013_orig_mech.inp",
+ "counts": {
+  "n_species": 124,
+  "n_reactions_chemkin": 766,
+  "n_reactions_cantera": 766,
+  "n_species_cantera": 124
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 14,
+    "rx_fuel_product": 9,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 26,
+    "rx_fuel_reactant": 25,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 54,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 31,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 68,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 55,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 52,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 39,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 36,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 38,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 53,
+    "rx_fuel_reactant": 36,
+    "rx_fuel_product": 17,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 139,
+    "rx_fuel_reactant": 27,
+    "rx_fuel_product": 112,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "ethanol",
+  "year": 2013,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 45,
+  "total_internal": 124,
+  "mapped_canonical": 40,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "f9205f359fcad0edf23e8ef961da64c4cb4dc01cd3fb523c2b8cb26809491c34",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Aramco1.3-2013_orig_mech.inp",
+   "name": "Aramco1.3-2013",
+   "source": "ReSpecTh",
+   "n_species": 124
+  }
+ ]
+}

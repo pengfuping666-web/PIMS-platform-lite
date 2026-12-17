@@ -1,0 +1,12 @@
+{
+  "run_id": "final_real_butane",
+  "artifact_id": "compare_plot",
+  "kind": "compare_plot",
+  "rel_path": "compare_plot.json",
+  "sha256": "178e0aaa03832dd8bc3f5b5bbd8ccb673654edfab31ea6da5de8b8d0e09e153c",
+  "metadata": {
+    "n_points": 154,
+    "quantity": "relative_ion_signal",
+    "log_y": false
+  }
+}

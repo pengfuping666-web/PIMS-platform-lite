@@ -1,0 +1,99 @@
+{
+ "mech_id": "respecth_ammonia_abian_2015",
+ "display_name": "Abian-2015 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2015,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Abian-2015_only_HNO_withOHEX.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_Abian-2015_only_HNO_withOHEX.thermo.inp",
+  "transport": null,
+  "sha256": "fbbc141517e28117212a5d438af29c53b9c5bb99d8eaca6df98b3b876cc30bd8"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_Abian-2015_only_HNO_withOHEX.inp",
+ "counts": {
+  "n_species": 32,
+  "n_reactions_chemkin": 211,
+  "n_reactions_cantera": 211,
+  "n_species_cantera": 32
+ },
+ "elements": [
+  "O",
+  "H",
+  "N",
+  "AR"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 21,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2015,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 14,
+  "total_internal": 32,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "eac5b313807920440bb04382d7521338d697db356d17bc4507fcada9238d85f6",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_Abian-2015_only_HNO_withOHEX.inp",
+   "name": "Abian-2015",
+   "source": "ReSpecTh",
+   "n_species": 32
+  }
+ ]
+}

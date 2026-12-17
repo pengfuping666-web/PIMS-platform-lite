@@ -1,0 +1,235 @@
+{
+ "canonical_to_internal": {
+  "YZCKVEUIGOORGS-UHFFFAOYSA-N": [
+   "h"
+  ],
+  "UFHFLCQGNIYNRP-UHFFFAOYSA-N": [
+   "h2"
+  ],
+  "OKTJSMMVPCPJKN-UHFFFAOYSA-N": [
+   "c"
+  ],
+  "QVGXLLKOCUKJST-UHFFFAOYSA-N": [
+   "o"
+  ],
+  "VRLIPUYDFBXWCH-UHFFFAOYSA-N": [
+   "ch"
+  ],
+  "MYMOFIZGZYHOMD-UHFFFAOYSA-N": [
+   "o2"
+  ],
+  "OTMSDBZUPAUEDD-UHFFFAOYSA-N": [
+   "c2h6"
+  ],
+  "TUJKJAMUKRIRHC-UHFFFAOYSA-N": [
+   "oh"
+  ],
+  "QUPDWYMUPZLYJZ-UHFFFAOYSA-N": [
+   "c2h5"
+  ],
+  "XLYOFNOQVPJJNP-UHFFFAOYSA-N": [
+   "h2o"
+  ],
+  "VGGSQFUCUMXWEO-UHFFFAOYSA-N": [
+   "c2h4"
+  ],
+  "NBBJYMSMWIIQGU-UHFFFAOYSA-N": [
+   "c2h5cho"
+  ],
+  "ORGHESHFQPYLAO-UHFFFAOYSA-N": [
+   "c2h3"
+  ],
+  "OUUQCZGPVNCOIJ-UHFFFAOYSA-N": [
+   "ho2"
+  ],
+  "HSFWRNGVRCDJHI-UHFFFAOYSA-N": [
+   "c2h2"
+  ],
+  "LCGLNKUTAGEVQW-UHFFFAOYSA-N": [
+   "ch3och3"
+  ],
+  "MHAJPDPJQMAIIY-UHFFFAOYSA-N": [
+   "h2o2"
+  ],
+  "IKHGUXGNUITLKF-UHFFFAOYSA-N": [
+   "ch3cho"
+  ],
+  "UGFAIRIUMAVXCW-UHFFFAOYSA-N": [
+   "co"
+  ],
+  "CURLTUGMZLYLDI-UHFFFAOYSA-N": [
+   "co2"
+  ],
+  "WSFSSNUMVMOOMR-UHFFFAOYSA-N": [
+   "ch2o"
+  ],
+  "CFHIDWOYWUOIHU-UHFFFAOYSA-N": [
+   "hco"
+  ],
+  "LFQSCWFLJHTTHZ-UHFFFAOYSA-N": [
+   "c2h5oh"
+  ],
+  "ATUOYWHBWRKTHZ-UHFFFAOYSA-N": [
+   "c3h8"
+  ],
+  "OKKJLVBELUTLKV-UHFFFAOYSA-N": [
+   "ch3oh"
+  ],
+  "OCBFFGCSTGGPSQ-UHFFFAOYSA-N": [
+   "ic3h7",
+   "nc3h7"
+  ],
+  "GRVDJDISBSALJP-UHFFFAOYSA-N": [
+   "ch3o"
+  ],
+  "HHTDMQAIAIRPIW-UHFFFAOYSA-N": [
+   "c2h5o2"
+  ],
+  "QQONPFPTGQHPMA-UHFFFAOYSA-N": [
+   "c3h6"
+  ],
+  "RMRFFCXPLWYOOY-UHFFFAOYSA-N": [
+   "c3h5-a",
+   "c3h5-s",
+   "c3h5-t"
+  ],
+  "WTFNSXYULBQCQV-UHFFFAOYSA-N": [
+   "ch3o2"
+  ],
+  "VNWKTOKETHGBQD-UHFFFAOYSA-N": [
+   "ch4"
+  ],
+  "WCYWZMWISLQXQU-UHFFFAOYSA-N": [
+   "ch3"
+  ],
+  "CSCPPACGZOOCGX-UHFFFAOYSA-N": [
+   "ch3coch3"
+  ],
+  "MWWATHDPGQKSAR-UHFFFAOYSA-N": [
+   "c3h4-p",
+   "c3h4-a"
+  ],
+  "HZVOZRGWRWCICA-UHFFFAOYSA-N": [
+   "ch2"
+  ],
+  "name:CH2S": [
+   "ch2(s)"
+  ],
+  "SWQJXJOGLNCZEY-UHFFFAOYSA-N": [
+   "he"
+  ],
+  "XKRFYHLGVUSROY-UHFFFAOYSA-N": [
+   "ar"
+  ],
+  "IJGRMHOSHXDMSA-UHFFFAOYSA-N": [
+   "n2"
+  ]
+ },
+ "internal_to_canonical": {
+  "h": "YZCKVEUIGOORGS-UHFFFAOYSA-N",
+  "h2": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+  "c": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+  "o": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+  "ch": "VRLIPUYDFBXWCH-UHFFFAOYSA-N",
+  "o2": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+  "c2h6": "OTMSDBZUPAUEDD-UHFFFAOYSA-N",
+  "oh": "TUJKJAMUKRIRHC-UHFFFAOYSA-N",
+  "c2h5": "QUPDWYMUPZLYJZ-UHFFFAOYSA-N",
+  "h2o": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+  "c2h4": "VGGSQFUCUMXWEO-UHFFFAOYSA-N",
+  "c2h5cho": "NBBJYMSMWIIQGU-UHFFFAOYSA-N",
+  "c2h3": "ORGHESHFQPYLAO-UHFFFAOYSA-N",
+  "ho2": "OUUQCZGPVNCOIJ-UHFFFAOYSA-N",
+  "c2h2": "HSFWRNGVRCDJHI-UHFFFAOYSA-N",
+  "ch3och3": "LCGLNKUTAGEVQW-UHFFFAOYSA-N",
+  "h2o2": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+  "ch3cho": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+  "co": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+  "co2": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+  "ch2o": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+  "hco": "CFHIDWOYWUOIHU-UHFFFAOYSA-N",
+  "c2h5oh": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+  "c3h8": "ATUOYWHBWRKTHZ-UHFFFAOYSA-N",
+  "ch3oh": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+  "ic3h7": "OCBFFGCSTGGPSQ-UHFFFAOYSA-N",
+  "nc3h7": "OCBFFGCSTGGPSQ-UHFFFAOYSA-N",
+  "ch3o": "GRVDJDISBSALJP-UHFFFAOYSA-N",
+  "c2h5o2": "HHTDMQAIAIRPIW-UHFFFAOYSA-N",
+  "c3h6": "QQONPFPTGQHPMA-UHFFFAOYSA-N",
+  "c3h5-a": "RMRFFCXPLWYOOY-UHFFFAOYSA-N",
+  "ch3o2": "WTFNSXYULBQCQV-UHFFFAOYSA-N",
+  "c3h5-s": "RMRFFCXPLWYOOY-UHFFFAOYSA-N",
+  "ch4": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+  "c3h5-t": "RMRFFCXPLWYOOY-UHFFFAOYSA-N",
+  "ch3": "WCYWZMWISLQXQU-UHFFFAOYSA-N",
+  "ch3coch3": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+  "c3h4-p": "MWWATHDPGQKSAR-UHFFFAOYSA-N",
+  "ch2": "HZVOZRGWRWCICA-UHFFFAOYSA-N",
+  "c3h4-a": "MWWATHDPGQKSAR-UHFFFAOYSA-N",
+  "ch2(s)": "name:CH2S",
+  "he": "SWQJXJOGLNCZEY-UHFFFAOYSA-N",
+  "ar": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+  "n2": "IJGRMHOSHXDMSA-UHFFFAOYSA-N"
+ },
+ "coverage": {
+  "mapped_internal": 44,
+  "total_internal": 118,
+  "mapped_canonical": 40,
+  "total_canonical": 76
+ },
+ "unmapped_count": 74,
+ "unmapped_sample": [
+  "ch3coch2o2h",
+  "c3h2",
+  "ch3coch2o",
+  "c3h5o",
+  "c2h3cho",
+  "c3h6ooh1-2",
+  "c2h3co",
+  "c3h6ooh1-3",
+  "c3h6ooh2-1",
+  "c2h5co",
+  "c3h6ooh1-2o2",
+  "c3h6ooh1-3o2",
+  "c2h",
+  "ch3och2",
+  "c3h6ooh2-1o2",
+  "ch3och2o2",
+  "c3h6ooh2-2",
+  "ch3co",
+  "ch2och2o2h",
+  "nc3h7o2h",
+  "ch2cho",
+  "ch3och2o2h",
+  "ic3h7o2h",
+  "ch2co",
+  "ch3och2o",
+  "nc3h7o2",
+  "hcco",
+  "o2ch2och2o2h",
+  "ic3h7o2",
+  "ho2cho",
+  "hccoh",
+  "ho2ch2ocho",
+  "nc3h7o",
+  "o2cho",
+  "ch3co3h",
+  "och2ocho",
+  "ic3h7o",
+  "hocho",
+  "ch3co3",
+  "hoch2oco",
+  "c3h6o1-2",
+  "ocho",
+  "ch3co2",
+  "ch3ocho",
+  "c3h6o1-3",
+  "hoch2o2h",
+  "ch3oco",
+  "c3ket12",
+  "hoch2o2",
+  "c2h5o"
+ ],
+ "mechanism_id": "galway_alkanes_natural_gas_2006_07",
+ "canonical_species_file": "../../species_canonical.json"
+}

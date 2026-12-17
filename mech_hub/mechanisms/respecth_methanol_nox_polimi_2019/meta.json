@@ -1,0 +1,187 @@
+{
+ "mech_id": "respecth_methanol_nox_polimi_2019",
+ "display_name": "POLIMI-2019 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methanol-nox",
+ "year": 2019,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methanol-nox/chemkin/POLIMI-2019.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methanol-nox/POLIMI-2019.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methanol-nox/chemkin/POLIMI-2019.tran",
+  "sha256": "a0184dec46f7a042a0e6c5f3feb57b84bd2f1b9dd10ba42c99503d1418a0c804"
+ },
+ "source_url": "/mechanisms/methanol-nox/chemkin/POLIMI-2019.inp",
+ "counts": {
+  "n_species": 151,
+  "n_reactions_chemkin": 2335,
+  "n_reactions_cantera": 2335,
+  "n_species_cantera": 151
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "ammonia",
+  "benzene",
+  "butane",
+  "butene",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 74,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 48,
+    "specific_count": 0
+   },
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 117,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 100,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 32,
+    "rx_fuel_product": 0,
+    "specific_count": 2
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 241,
+    "rx_fuel_reactant": 125,
+    "rx_fuel_product": 116,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 67,
+    "rx_fuel_reactant": 30,
+    "rx_fuel_product": 37,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 38,
+    "rx_fuel_reactant": 35,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 152,
+    "rx_fuel_reactant": 61,
+    "rx_fuel_product": 91,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 137,
+    "rx_fuel_reactant": 14,
+    "rx_fuel_product": 123,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 25,
+    "rx_fuel_reactant": 25,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 85,
+    "rx_fuel_reactant": 14,
+    "rx_fuel_product": 71,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 120,
+    "rx_fuel_reactant": 53,
+    "rx_fuel_product": 67,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 106,
+    "rx_fuel_reactant": 55,
+    "rx_fuel_product": 51,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 221,
+    "rx_fuel_reactant": 96,
+    "rx_fuel_product": 125,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 431,
+    "rx_fuel_reactant": 27,
+    "rx_fuel_product": 404,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methanol-nox",
+  "year": 2019,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 62,
+  "total_internal": 151,
+  "mapped_canonical": 54,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "b0d607486c8ec76dcd71684e04080e9655be113a371e919e2b4e1d9e3c1dab56",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/reburning/mechanisms/chem_POLIMI-2019.inp",
+   "name": "POLIMI-2019",
+   "source": "ReSpecTh",
+   "n_species": 151
+  }
+ ]
+}

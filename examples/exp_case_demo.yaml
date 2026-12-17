@@ -1,0 +1,89 @@
+case_id: demo_methane_realhub
+description: Synthetic, simulation-derived methane oxidation demo on the real mechanism
+  hub. The CSV is explicitly labelled synthetic and is not a measured experiment.
+reactants:
+- name: methane
+  inchikey: VNWKTOKETHGBQD-UHFFFAOYSA-N
+  raw_mech_name: CH4
+  mole_fraction: 0.05
+  role: fuel
+- name: oxygen
+  inchikey: MYMOFIZGZYHOMD-UHFFFAOYSA-N
+  raw_mech_name: O2
+  mole_fraction: 0.1
+  role: oxidizer
+- name: nitrogen
+  inchikey: IJGRMHOSHXDMSA-UHFFFAOYSA-N
+  raw_mech_name: N2
+  mole_fraction: 0.85
+  role: bath_gas
+targets:
+- name: CH4
+  inchikey: VNWKTOKETHGBQD-UHFFFAOYSA-N
+  raw_mech_name: CH4
+  label: CH4
+- name: O2
+  inchikey: MYMOFIZGZYHOMD-UHFFFAOYSA-N
+  raw_mech_name: O2
+  label: O2
+- name: CO
+  inchikey: UGFAIRIUMAVXCW-UHFFFAOYSA-N
+  raw_mech_name: CO
+  label: CO
+- name: CO2
+  inchikey: CURLTUGMZLYLDI-UHFFFAOYSA-N
+  raw_mech_name: CO2
+  label: CO2
+- name: H2O
+  inchikey: XLYOFNOQVPJJNP-UHFFFAOYSA-N
+  raw_mech_name: H2O
+  label: H2O
+- name: H2
+  inchikey: UFHFLCQGNIYNRP-UHFFFAOYSA-N
+  raw_mech_name: H2
+  label: H2
+- name: C2H4
+  inchikey: VGGSQFUCUMXWEO-UHFFFAOYSA-N
+  raw_mech_name: C2H4
+  label: C2H4
+- name: C2H6
+  inchikey: OTMSDBZUPAUEDD-UHFFFAOYSA-N
+  raw_mech_name: C2H6
+  label: C2H6
+- name: C3H8
+  inchikey: ATUOYWHBWRKTHZ-UHFFFAOYSA-N
+  raw_mech_name: C3H8
+  label: C3H8
+- name: CH2O
+  inchikey: WSFSSNUMVMOOMR-UHFFFAOYSA-N
+  raw_mech_name: CH2O
+  label: CH2O
+reactor:
+  type: PFR_0D_approx
+  residence_time_s: 2.0
+  isothermal: true
+temperature_K:
+- 900.0
+- 1000.0
+- 1100.0
+- 1200.0
+pressure_atm: 1.0
+top_k: 1
+mech_ids:
+- respecth_methane_konnov_2017
+experiment:
+  kind: quantified_csv
+  csv_path: examples/exp_data_demo.csv
+  x_column: T_K
+  x_name: T_K
+  species_columns:
+    canonical:VNWKTOKETHGBQD-UHFFFAOYSA-N: CH4
+    canonical:MYMOFIZGZYHOMD-UHFFFAOYSA-N: O2
+    canonical:UGFAIRIUMAVXCW-UHFFFAOYSA-N: CO
+    canonical:CURLTUGMZLYLDI-UHFFFAOYSA-N: CO2
+    canonical:XLYOFNOQVPJJNP-UHFFFAOYSA-N: H2O
+    canonical:UFHFLCQGNIYNRP-UHFFFAOYSA-N: H2
+    canonical:VGGSQFUCUMXWEO-UHFFFAOYSA-N: C2H4
+    canonical:OTMSDBZUPAUEDD-UHFFFAOYSA-N: C2H6
+    canonical:ATUOYWHBWRKTHZ-UHFFFAOYSA-N: C3H8
+    canonical:WSFSSNUMVMOOMR-UHFFFAOYSA-N: CH2O

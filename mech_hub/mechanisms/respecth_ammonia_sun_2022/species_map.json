@@ -1,0 +1,98 @@
+{
+ "canonical_to_internal": {
+  "XKRFYHLGVUSROY-UHFFFAOYSA-N": [
+   "AR"
+  ],
+  "YZCKVEUIGOORGS-UHFFFAOYSA-N": [
+   "H"
+  ],
+  "UFHFLCQGNIYNRP-UHFFFAOYSA-N": [
+   "H2"
+  ],
+  "XLYOFNOQVPJJNP-UHFFFAOYSA-N": [
+   "H2O"
+  ],
+  "MHAJPDPJQMAIIY-UHFFFAOYSA-N": [
+   "H2O2"
+  ],
+  "SWQJXJOGLNCZEY-UHFFFAOYSA-N": [
+   "HE"
+  ],
+  "OUUQCZGPVNCOIJ-UHFFFAOYSA-N": [
+   "HO2"
+  ],
+  "IJGRMHOSHXDMSA-UHFFFAOYSA-N": [
+   "N2"
+  ],
+  "GQPLMRYTRLFLPF-UHFFFAOYSA-N": [
+   "N2O"
+  ],
+  "QGZKDVFQNNGYKY-UHFFFAOYSA-N": [
+   "NH3"
+  ],
+  "ODUCDPQEXGNKDN-UHFFFAOYSA-N": [
+   "NO"
+  ],
+  "JCXJVPUVTGWSNB-UHFFFAOYSA-N": [
+   "NO2"
+  ],
+  "QVGXLLKOCUKJST-UHFFFAOYSA-N": [
+   "O"
+  ],
+  "MYMOFIZGZYHOMD-UHFFFAOYSA-N": [
+   "O2"
+  ],
+  "TUJKJAMUKRIRHC-UHFFFAOYSA-N": [
+   "OH"
+  ]
+ },
+ "internal_to_canonical": {
+  "AR": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+  "H": "YZCKVEUIGOORGS-UHFFFAOYSA-N",
+  "H2": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+  "H2O": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+  "H2O2": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+  "HE": "SWQJXJOGLNCZEY-UHFFFAOYSA-N",
+  "HO2": "OUUQCZGPVNCOIJ-UHFFFAOYSA-N",
+  "N2": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+  "N2O": "GQPLMRYTRLFLPF-UHFFFAOYSA-N",
+  "NH3": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+  "NO": "ODUCDPQEXGNKDN-UHFFFAOYSA-N",
+  "NO2": "JCXJVPUVTGWSNB-UHFFFAOYSA-N",
+  "O": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+  "O2": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+  "OH": "TUJKJAMUKRIRHC-UHFFFAOYSA-N"
+ },
+ "coverage": {
+  "mapped_internal": 15,
+  "total_internal": 36,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "unmapped_count": 21,
+ "unmapped_sample": [
+  "H2NN",
+  "H2NO",
+  "HNO",
+  "HNO2",
+  "HNO3",
+  "HNOH",
+  "HON",
+  "HONO",
+  "HONO2",
+  "N",
+  "N2H2",
+  "N2H3",
+  "N2H4",
+  "N2O3",
+  "N2O4",
+  "NH",
+  "NH2",
+  "NH2OH",
+  "NNH",
+  "NO3",
+  "OHV"
+ ],
+ "mechanism_id": "respecth_ammonia_sun_2022",
+ "canonical_species_file": "../../species_canonical.json"
+}

@@ -1,0 +1,130 @@
+{
+ "mech_id": "llnl_alkyl_carbonates_dimethyl_carbonate",
+ "display_name": "dimethyl-carbonate [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "alkyl-carbonates",
+ "year": 0,
+ "format": "chemkin",
+ "paths": {
+  "mechanism": null,
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/alkyl-carbonates/dimethyl-carbonate/dmc_1i_dmm_24_mech.txt",
+  "thermo": "LLNL_Mechanisms/library/alkyl-carbonates/dimethyl-carbonate/dmc_1f_dmm_24_therm.txt",
+  "transport": "LLNL_Mechanisms/library/alkyl-carbonates/dimethyl-carbonate/dmc_2c_tran.txt",
+  "sha256": "66eb8a5e0c5a251dfa57da29b3c618051df2fecec066648077adc4141312939f"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/2020-10/dmc_1i_dmm_24_mech.txt",
+ "counts": {
+  "n_species": 102,
+  "n_reactions_chemkin": 443,
+  "n_reactions_cantera": null,
+  "n_species_cantera": null
+ },
+ "elements": [
+  "h",
+  "c",
+  "o",
+  "n",
+  "ar"
+ ],
+ "fuels": [
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 16,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 29,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 13,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 44,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 39,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 37,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 27,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 31,
+    "rx_fuel_reactant": 14,
+    "rx_fuel_product": 17,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 83,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 73,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "alkyl-carbonates",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 33,
+  "total_internal": 102,
+  "mapped_canonical": 33,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "failed",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": null,
+  "on_demand": true,
+  "error": "RuntimeError: *******************************************************************************\nError while reading reaction in dmc_1i_dmm_24_mech.txt starting on line 946:\n\"\"\"\nUse Afactor at 298K the same as cc(c)ccc.=>cc(c)c.ccc (Viskolcz et al JPC A 101 7119-7127 (1997) which ties up 3 rotors as in the case.\n\"\"\"\ncould not convert string to float: 'in'\n*******************************************************************************\nUnable to convert mechanism due to errors. Please check\nhttps://cantera.org/stable/userguide/ck2yaml-tutorial.html#debugging-common-errors-in-ck-files\nfor the correct Chemkin syntax.\n"
+ },
+ "duplicates": []
+}

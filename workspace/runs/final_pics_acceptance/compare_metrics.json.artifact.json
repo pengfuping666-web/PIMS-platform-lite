@@ -1,0 +1,15 @@
+{
+  "run_id": "final_pics_acceptance",
+  "artifact_id": "compare_metrics",
+  "kind": "compare_metrics",
+  "rel_path": "compare_metrics.json",
+  "sha256": "7d7b49df4d1eb1314402b3d77e9742385ee6580b69ccea7098bd988c5c06ad2f",
+  "metadata": {
+    "n_species": 1,
+    "ranking": [
+      "galway_butane_2010"
+    ],
+    "quantity": "mole_fraction",
+    "synthetic_demo": true
+  }
+}

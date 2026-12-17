@@ -1,0 +1,93 @@
+{
+ "mech_id": "respecth_methanol_rasmussen_2008",
+ "display_name": "Rasmussen-2008 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methanol",
+ "year": 2008,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Rasmussen2008_MeOH_mech_mod_woNOx.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methanol/chem_Rasmussen2008_MeOH_mech_mod_woNOx.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Rasmussen2008_MeOH_mech_mod_woNOx.tran",
+  "sha256": "73300ea503e9c57f769beff8969fc545751a7431d769b62872d688f065a3fb6d"
+ },
+ "source_url": "/mechanisms/methanol/Chemkin_files/chem_Rasmussen2008_MeOH_mech_mod_woNOx.inp",
+ "counts": {
+  "n_species": 20,
+  "n_reactions_chemkin": 108,
+  "n_reactions_cantera": 108,
+  "n_species_cantera": 20
+ },
+ "elements": [],
+ "fuels": [
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 13,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 11,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 21,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methanol",
+  "year": 2008,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 18,
+  "total_internal": 20,
+  "mapped_canonical": 18,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "d84d5723b177c8ca41616e52a3985a1c25877990d93c606a74d25bf7e4d1feaa",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

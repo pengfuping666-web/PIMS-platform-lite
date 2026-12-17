@@ -1,0 +1,187 @@
+{
+ "mech_id": "galway_alcohols_bio_butanol_2010",
+ "display_name": "Bio-butanol [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Alcohols",
+ "year": 2010,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Alcohols/Bio-butanol_2010/c4oh_49mech.dat",
+  "thermo": "Galway_Mechanisms/library/Alcohols/Bio-butanol_2010/c4oh_49_therm.dat",
+  "transport": "Galway_Mechanisms/library/Alcohols/Bio-butanol_2010/nbuoh_tran.dat",
+  "sha256": "f5173269df64c2e138712d40d0441dc258b29a957da25402a9b622dea56d472d"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/alcohols/c4oh_49mech.dat",
+ "counts": {
+  "n_species": 243,
+  "n_reactions_chemkin": 1446,
+  "n_reactions_cantera": 2688,
+  "n_species_cantera": 243
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "butane",
+  "butanol",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 0,
+    "specific_count": 30
+   },
+   "butanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 56,
+    "rx_fuel_reactant": 56,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 105,
+    "rx_fuel_reactant": 77,
+    "rx_fuel_product": 28,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 22,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 30,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 66,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 44,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 101,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 85,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 86,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 69,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 62,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 41,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 70,
+    "rx_fuel_reactant": 37,
+    "rx_fuel_product": 33,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 160,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 138,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Alcohols",
+  "year": 2010,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 54,
+  "total_internal": 243,
+  "mapped_canonical": 45,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "5d1269c464c690ba729ff6a3a41b80f376a1439b76db8a195c494fd96733026e",
+  "on_demand": false,
+  "error": null,
+  "repair": "transport-omitted"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/butanol/Chemkin_files/Black2010.inp",
+   "name": "Black 2010",
+   "source": "ReSpecTh",
+   "n_species": 243
+  }
+ ]
+}

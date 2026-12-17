@@ -1,0 +1,100 @@
+{
+ "mech_id": "respecth_ammonia_okafor_2018",
+ "display_name": "Okafor-2018 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2018,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Okafor2018_carbonfree.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_Okafor2018_carbonfree.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Okafor2018_carbonfree.tran",
+  "sha256": "b0338529a1599f7c79d43cde9ef099fa65a64122303b71b08426bdf9e7173fbb"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_Okafor2018_carbonfree.inp",
+ "counts": {
+  "n_species": 25,
+  "n_reactions_chemkin": 101,
+  "n_reactions_cantera": 101,
+  "n_species_cantera": 25
+ },
+ "elements": [
+  "AR",
+  "C",
+  "H",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 14,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 14,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2018,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 14,
+  "total_internal": 25,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "4eb49b144882adb5f3893a422c66090dd8e0cf3068b7a819c2af4d94ac42fbdd",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_Okafor-2018_only_HNO.inp",
+   "name": "Okafor-2018",
+   "source": "ReSpecTh",
+   "n_species": 25
+  }
+ ]
+}

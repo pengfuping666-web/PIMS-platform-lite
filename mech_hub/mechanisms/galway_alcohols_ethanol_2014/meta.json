@@ -1,0 +1,155 @@
+{
+ "mech_id": "galway_alcohols_ethanol_2014",
+ "display_name": "Ethanol 2014 [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Alcohols",
+ "year": 2014,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Alcohols/Ethanol_2014/56.55_c3_chem.inp",
+  "thermo": "Galway_Mechanisms/library/Alcohols/Ethanol_2014/56.55_therm.dat",
+  "transport": "Galway_Mechanisms/library/Alcohols/Ethanol_2014/56.55_tran.dat",
+  "sha256": "7418eff039058a19ef828a7884a6f7bdaaf07aded5ddc5b307cbd243bbcf9944"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/alcohols/56.55_c3_chem.inp",
+ "counts": {
+  "n_species": 113,
+  "n_reactions_chemkin": 710,
+  "n_reactions_cantera": 710,
+  "n_species_cantera": 113
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 21,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 9,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 26,
+    "rx_fuel_reactant": 25,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 56,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 33,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 67,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 56,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 39,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 34,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 34,
+    "rx_fuel_reactant": 30,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 52,
+    "rx_fuel_reactant": 38,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 137,
+    "rx_fuel_reactant": 24,
+    "rx_fuel_product": 113,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Alcohols",
+  "year": 2014,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 45,
+  "total_internal": 113,
+  "mapped_canonical": 40,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "a8f3bdd55f9c4482a7dbdff260c903e627e8716070a2e4a604a3372fe147d107",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/ethanol/mechanisms/chem_Mittal2014_56.55_EtOH_mech_cal.inp",
+   "name": "Mittal-2014",
+   "source": "ReSpecTh",
+   "n_species": 113
+  }
+ ]
+}

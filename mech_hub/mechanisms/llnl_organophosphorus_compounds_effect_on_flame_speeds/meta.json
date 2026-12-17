@@ -1,0 +1,148 @@
+{
+ "mech_id": "llnl_organophosphorus_compounds_effect_on_flame_speeds",
+ "display_name": "effect-on-flame-speeds [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "organophosphorus-compounds",
+ "year": 0,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/organophosphorus-compounds/effect-on-flame-speeds/organophos_v1t_mech.txt",
+  "thermo": "LLNL_Mechanisms/library/organophosphorus-compounds/effect-on-flame-speeds/organophos_c3_30c_therm.txt",
+  "transport": "LLNL_Mechanisms/library/organophosphorus-compounds/effect-on-flame-speeds/organophos_ic8_2e_tran_dat.txt",
+  "sha256": "580b656a4be3f353d19862b2f2da90930146fcc577582731d21b90bce3f46a88"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/organophos_v1t_mech.txt",
+ "counts": {
+  "n_species": 121,
+  "n_reactions_chemkin": 682,
+  "n_reactions_cantera": 1117,
+  "n_species_cantera": 121
+ },
+ "elements": [
+  "h",
+  "c",
+  "o",
+  "p",
+  "n",
+  "ar"
+ ],
+ "fuels": [
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 13,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 9,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 23,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 68,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 63,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 54,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 46,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 37,
+    "rx_fuel_reactant": 14,
+    "rx_fuel_product": 23,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 25,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 28,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 112,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 102,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "organophosphorus-compounds",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 39,
+  "total_internal": 121,
+  "mapped_canonical": 35,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "412d01b51090ed57376e8cc48bf80d78819dcd63f4d897c12a87a1ceee77582f",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

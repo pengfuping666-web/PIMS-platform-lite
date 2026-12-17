@@ -1,0 +1,179 @@
+{
+ "mech_id": "respecth_methane_caltech_2015",
+ "display_name": "Caltech-2015 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methane",
+ "year": 2015,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech08_Caltech-2015.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methane/mech08_Caltech-2015.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech08_Caltech-2015.tran",
+  "sha256": "90b3b793494256f4d105cd1641667116aee1a00e683a0c4627dd1f854b859a1d"
+ },
+ "source_url": "/mechanisms/methane/Chemkin_files/mech08_Caltech-2015.inp",
+ "counts": {
+  "n_species": 192,
+  "n_reactions_chemkin": 1156,
+  "n_reactions_cantera": 1156,
+  "n_species_cantera": 192
+ },
+ "elements": [
+  "N",
+  "H",
+  "O",
+  "C",
+  "AR"
+ ],
+ "fuels": [
+  "butene",
+  "cyclohexane",
+  "ethane",
+  "ethylene",
+  "heptane",
+  "hexane",
+  "hydrogen",
+  "isooctane",
+  "methane",
+  "methanol",
+  "methylcyclohexane",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "butene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 29,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 17,
+    "specific_count": 0
+   },
+   "cyclohexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 11,
+    "rx_fuel_reactant": 3,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 11,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 65,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 44,
+    "specific_count": 0
+   },
+   "heptane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 129,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 120,
+    "specific_count": 0
+   },
+   "isooctane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 10,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 64,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 57,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 13,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methylcyclohexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 16,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 9,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 13,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 20,
+    "rx_fuel_product": 27,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 268,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 249,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methane",
+  "year": 2015,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 38,
+  "total_internal": 192,
+  "mapped_canonical": 38,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "ff0358bc47c3722b9237a41d775f2899b3771a476d03ac467ca718b5b29da436",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

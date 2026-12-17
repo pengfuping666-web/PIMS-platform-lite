@@ -1,0 +1,109 @@
+{
+ "mech_id": "respecth_methane_leeds_2001",
+ "display_name": "Leeds-2001 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methane",
+ "year": 2001,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech02-Leeds-2001.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methane/mech02-Leeds-2001.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech02-Leeds-2001.tran",
+  "sha256": "ef084ba3b0a8bb31c5b22b9f462183fcd3f1b051389692a45045432ac69296b6"
+ },
+ "source_url": "/mechanisms/methane/Chemkin_files/mech02-Leeds-2001.inp",
+ "counts": {
+  "n_species": 37,
+  "n_reactions_chemkin": 175,
+  "n_reactions_cantera": 175,
+  "n_species_cantera": 37
+ },
+ "elements": [],
+ "fuels": [
+  "ethane",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 1,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 64,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 55,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methane",
+  "year": 2001,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 28,
+  "total_internal": 37,
+  "mapped_canonical": 28,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "d9ce2da13a3b8642d54e8cbd80032699f31e159fd162e11edbb2c61e9fc6beb8",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

@@ -1,0 +1,104 @@
+{
+ "mech_id": "respecth_elte_optimized_chemelte2020h2nox",
+ "display_name": "chemelte2020h2nox [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ELTE-optimized",
+ "year": 2020,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ELTE/H2-O2-NOx/chem_ELTE2020_H2_NOx.inp",
+  "thermo": null,
+  "transport": "ReSpecTh_Mechanisms/library/ELTE/H2-O2-NOx/chem_ELTE2020_H2_NOx.tran",
+  "sha256": "6373e86966e37b788e36ad4fd51fa0c8fa3a320b23e53d8bc544b45512a820fb"
+ },
+ "source_url": "",
+ "counts": {
+  "n_species": 34,
+  "n_reactions_chemkin": 214,
+  "n_reactions_cantera": 214,
+  "n_species_cantera": 34
+ },
+ "elements": [
+  "AR",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 22,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "ELTE-optimized",
+  "year": 2020,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 34,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "07c02df508733caa27710d9420239103e858651b13c71271452552fec81eaf42",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_ELTE2020_H2_NOx.inp",
+   "name": "ELTE-2020",
+   "source": "ReSpecTh",
+   "n_species": 34
+  },
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_ELTE2020_H2_NOx.inp",
+   "name": "ELTE-2020",
+   "source": "ReSpecTh",
+   "n_species": 34
+  }
+ ]
+}

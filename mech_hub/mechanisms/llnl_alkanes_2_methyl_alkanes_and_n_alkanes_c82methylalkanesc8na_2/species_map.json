@@ -1,0 +1,279 @@
+{
+ "canonical_to_internal": {
+  "YZCKVEUIGOORGS-UHFFFAOYSA-N": [
+   "h"
+  ],
+  "UFHFLCQGNIYNRP-UHFFFAOYSA-N": [
+   "h2"
+  ],
+  "QVGXLLKOCUKJST-UHFFFAOYSA-N": [
+   "o"
+  ],
+  "MYMOFIZGZYHOMD-UHFFFAOYSA-N": [
+   "o2"
+  ],
+  "TUJKJAMUKRIRHC-UHFFFAOYSA-N": [
+   "oh"
+  ],
+  "XLYOFNOQVPJJNP-UHFFFAOYSA-N": [
+   "h2o"
+  ],
+  "IJGRMHOSHXDMSA-UHFFFAOYSA-N": [
+   "n2"
+  ],
+  "OUUQCZGPVNCOIJ-UHFFFAOYSA-N": [
+   "ho2"
+  ],
+  "MHAJPDPJQMAIIY-UHFFFAOYSA-N": [
+   "h2o2"
+  ],
+  "XKRFYHLGVUSROY-UHFFFAOYSA-N": [
+   "ar"
+  ],
+  "UGFAIRIUMAVXCW-UHFFFAOYSA-N": [
+   "co"
+  ],
+  "CURLTUGMZLYLDI-UHFFFAOYSA-N": [
+   "co2"
+  ],
+  "WSFSSNUMVMOOMR-UHFFFAOYSA-N": [
+   "ch2o"
+  ],
+  "CFHIDWOYWUOIHU-UHFFFAOYSA-N": [
+   "hco"
+  ],
+  "OKKJLVBELUTLKV-UHFFFAOYSA-N": [
+   "ch3oh"
+  ],
+  "GRVDJDISBSALJP-UHFFFAOYSA-N": [
+   "ch3o"
+  ],
+  "WTFNSXYULBQCQV-UHFFFAOYSA-N": [
+   "ch3o2"
+  ],
+  "VNWKTOKETHGBQD-UHFFFAOYSA-N": [
+   "ch4"
+  ],
+  "WCYWZMWISLQXQU-UHFFFAOYSA-N": [
+   "ch3"
+  ],
+  "HZVOZRGWRWCICA-UHFFFAOYSA-N": [
+   "ch2"
+  ],
+  "name:CH2S": [
+   "ch2(s)"
+  ],
+  "OKTJSMMVPCPJKN-UHFFFAOYSA-N": [
+   "c"
+  ],
+  "VRLIPUYDFBXWCH-UHFFFAOYSA-N": [
+   "ch"
+  ],
+  "OTMSDBZUPAUEDD-UHFFFAOYSA-N": [
+   "c2h6"
+  ],
+  "QUPDWYMUPZLYJZ-UHFFFAOYSA-N": [
+   "c2h5"
+  ],
+  "VGGSQFUCUMXWEO-UHFFFAOYSA-N": [
+   "c2h4"
+  ],
+  "ORGHESHFQPYLAO-UHFFFAOYSA-N": [
+   "c2h3"
+  ],
+  "HSFWRNGVRCDJHI-UHFFFAOYSA-N": [
+   "c2h2"
+  ],
+  "IKHGUXGNUITLKF-UHFFFAOYSA-N": [
+   "ch3cho"
+  ],
+  "LFQSCWFLJHTTHZ-UHFFFAOYSA-N": [
+   "c2h5oh"
+  ],
+  "HHTDMQAIAIRPIW-UHFFFAOYSA-N": [
+   "c2h5o2"
+  ],
+  "CSCPPACGZOOCGX-UHFFFAOYSA-N": [
+   "ch3coch3"
+  ],
+  "NBBJYMSMWIIQGU-UHFFFAOYSA-N": [
+   "c2h5cho"
+  ],
+  "LCGLNKUTAGEVQW-UHFFFAOYSA-N": [
+   "ch3och3"
+  ],
+  "SWQJXJOGLNCZEY-UHFFFAOYSA-N": [
+   "he"
+  ],
+  "ATUOYWHBWRKTHZ-UHFFFAOYSA-N": [
+   "c3h8"
+  ],
+  "OCBFFGCSTGGPSQ-UHFFFAOYSA-N": [
+   "ic3h7",
+   "nc3h7"
+  ],
+  "QQONPFPTGQHPMA-UHFFFAOYSA-N": [
+   "c3h6"
+  ],
+  "RMRFFCXPLWYOOY-UHFFFAOYSA-N": [
+   "c3h5-a",
+   "c3h5-s",
+   "c3h5-t"
+  ],
+  "MWWATHDPGQKSAR-UHFFFAOYSA-N": [
+   "c3h4-p",
+   "c3h4-a"
+  ],
+  "IJDNQMDRQITEOD-UHFFFAOYSA-N": [
+   "c4h10"
+  ],
+  "VXNZUUAINFGPBY-UHFFFAOYSA-N": [
+   "c4h8-1",
+   "c4h8-2",
+   "ic4h8"
+  ],
+  "WPWHSFAFEBZWBB-UHFFFAOYSA-N": [
+   "sc4h9",
+   "ic4h9",
+   "tc4h9"
+  ],
+  "KAKZBPTYRLMSJV-UHFFFAOYSA-N": [
+   "c4h6"
+  ],
+  "NNPPMTNAJDCUHE-UHFFFAOYSA-N": [
+   "ic4h10"
+  ],
+  "OFBQJSOFQDEBGM-UHFFFAOYSA-N": [
+   "nc5h12"
+  ],
+  "VLKZOEOYAKHREP-UHFFFAOYSA-N": [
+   "nc6h14"
+  ],
+  "IMNFDUFMRHMDMM-UHFFFAOYSA-N": [
+   "nc7h16"
+  ],
+  "TVMXDCGIABBOFY-UHFFFAOYSA-N": [
+   "nc8h18"
+  ]
+ },
+ "internal_to_canonical": {
+  "h": "YZCKVEUIGOORGS-UHFFFAOYSA-N",
+  "h2": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+  "o": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+  "o2": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+  "oh": "TUJKJAMUKRIRHC-UHFFFAOYSA-N",
+  "h2o": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+  "n2": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+  "ho2": "OUUQCZGPVNCOIJ-UHFFFAOYSA-N",
+  "h2o2": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+  "ar": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+  "co": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+  "co2": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+  "ch2o": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+  "hco": "CFHIDWOYWUOIHU-UHFFFAOYSA-N",
+  "ch3oh": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+  "ch3o": "GRVDJDISBSALJP-UHFFFAOYSA-N",
+  "ch3o2": "WTFNSXYULBQCQV-UHFFFAOYSA-N",
+  "ch4": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+  "ch3": "WCYWZMWISLQXQU-UHFFFAOYSA-N",
+  "ch2": "HZVOZRGWRWCICA-UHFFFAOYSA-N",
+  "ch2(s)": "name:CH2S",
+  "c": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+  "ch": "VRLIPUYDFBXWCH-UHFFFAOYSA-N",
+  "c2h6": "OTMSDBZUPAUEDD-UHFFFAOYSA-N",
+  "c2h5": "QUPDWYMUPZLYJZ-UHFFFAOYSA-N",
+  "c2h4": "VGGSQFUCUMXWEO-UHFFFAOYSA-N",
+  "c2h3": "ORGHESHFQPYLAO-UHFFFAOYSA-N",
+  "c2h2": "HSFWRNGVRCDJHI-UHFFFAOYSA-N",
+  "ch3cho": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+  "c2h5oh": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+  "c2h5o2": "HHTDMQAIAIRPIW-UHFFFAOYSA-N",
+  "ch3coch3": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+  "c2h5cho": "NBBJYMSMWIIQGU-UHFFFAOYSA-N",
+  "ch3och3": "LCGLNKUTAGEVQW-UHFFFAOYSA-N",
+  "he": "SWQJXJOGLNCZEY-UHFFFAOYSA-N",
+  "c3h8": "ATUOYWHBWRKTHZ-UHFFFAOYSA-N",
+  "ic3h7": "OCBFFGCSTGGPSQ-UHFFFAOYSA-N",
+  "nc3h7": "OCBFFGCSTGGPSQ-UHFFFAOYSA-N",
+  "c3h6": "QQONPFPTGQHPMA-UHFFFAOYSA-N",
+  "c3h5-a": "RMRFFCXPLWYOOY-UHFFFAOYSA-N",
+  "c3h5-s": "RMRFFCXPLWYOOY-UHFFFAOYSA-N",
+  "c3h5-t": "RMRFFCXPLWYOOY-UHFFFAOYSA-N",
+  "c3h4-p": "MWWATHDPGQKSAR-UHFFFAOYSA-N",
+  "c3h4-a": "MWWATHDPGQKSAR-UHFFFAOYSA-N",
+  "c4h10": "IJDNQMDRQITEOD-UHFFFAOYSA-N",
+  "c4h8-1": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+  "c4h8-2": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+  "sc4h9": "WPWHSFAFEBZWBB-UHFFFAOYSA-N",
+  "c4h6": "KAKZBPTYRLMSJV-UHFFFAOYSA-N",
+  "ic4h10": "NNPPMTNAJDCUHE-UHFFFAOYSA-N",
+  "ic4h9": "WPWHSFAFEBZWBB-UHFFFAOYSA-N",
+  "tc4h9": "WPWHSFAFEBZWBB-UHFFFAOYSA-N",
+  "ic4h8": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+  "nc5h12": "OFBQJSOFQDEBGM-UHFFFAOYSA-N",
+  "nc6h14": "VLKZOEOYAKHREP-UHFFFAOYSA-N",
+  "nc7h16": "IMNFDUFMRHMDMM-UHFFFAOYSA-N",
+  "nc8h18": "TVMXDCGIABBOFY-UHFFFAOYSA-N"
+ },
+ "coverage": {
+  "mapped_internal": 57,
+  "total_internal": 1147,
+  "mapped_canonical": 49,
+  "total_canonical": 76
+ },
+ "unmapped_count": 1090,
+ "unmapped_sample": [
+  "oh*",
+  "ho2cho",
+  "o2cho",
+  "hocho",
+  "ocho",
+  "hoch2o2h",
+  "hoch2o2",
+  "och2o2h",
+  "hoch2o",
+  "ch2oh",
+  "ch3o2h",
+  "c2h",
+  "ch3co",
+  "ch2cho",
+  "ch2co",
+  "hcco",
+  "hccoh",
+  "ch3co3h",
+  "ch3co3",
+  "ch3co2",
+  "c2h5o",
+  "pc2h4oh",
+  "sc2h4oh",
+  "o2c2h4oh",
+  "c2h5o2h",
+  "c2h4o2h",
+  "c2h4o1-2",
+  "c2h3o1-2",
+  "ch3coch2",
+  "ch3coch2o2",
+  "ch3coch2o2h",
+  "ch3coch2o",
+  "c2h3cho",
+  "c2h3co",
+  "c2h5co",
+  "ch3och2",
+  "ch3och2o2",
+  "ch2och2o2h",
+  "ch3och2o2h",
+  "ch3och2o",
+  "o2ch2och2o2h",
+  "ho2ch2ocho",
+  "och2ocho",
+  "hoch2oco",
+  "ch3ocho",
+  "ch3oco",
+  "ch2ocho",
+  "c3h3",
+  "c3h2",
+  "c3h5o"
+ ],
+ "mechanism_id": "llnl_alkanes_2_methyl_alkanes_and_n_alkanes_c82methylalkanesc8na_2",
+ "canonical_species_file": "../../species_canonical.json"
+}

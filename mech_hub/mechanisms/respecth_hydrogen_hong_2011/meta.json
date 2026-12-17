@@ -1,0 +1,79 @@
+{
+ "mech_id": "respecth_hydrogen_hong_2011",
+ "display_name": "Hong-2011 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "hydrogen",
+ "year": 2011,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Hong2011.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/hydrogen/chem_Hong2011.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_Hong2011.tran",
+  "sha256": "a04a56cd537ae81e2c8c451ac199b9643563af131a8f4cecd1e51c4ed88688ec"
+ },
+ "source_url": "/mechanisms/hydrogen/truncated/chem_Hong2011.inp",
+ "counts": {
+  "n_species": 10,
+  "n_reactions_chemkin": 31,
+  "n_reactions_cantera": 31,
+  "n_species_cantera": 10
+ },
+ "elements": [],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "hydrogen",
+  "year": 2011,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 10,
+  "total_internal": 10,
+  "mapped_canonical": 10,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "6c34b001b4111c23b934b49107aff7f5c22633eed11375144c23dfd44d7d5b96",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

@@ -1,0 +1,236 @@
+{
+ "mech_id": "llnl_cycloalkanes_mch",
+ "display_name": "mch [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "cycloalkanes",
+ "year": 0,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/cycloalkanes/mch/mch_chx_v9l_mech.txt",
+  "thermo": "LLNL_Mechanisms/library/cycloalkanes/mch/mch_chx_v8b_therm.txt",
+  "transport": null,
+  "sha256": "5a5b55eaf40bd6df7a37641d5e384888b910c08c05a52eeeffcb81cdcd37e842"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/mch_chx_v9l_mech.txt",
+ "counts": {
+  "n_species": 1540,
+  "n_reactions_chemkin": 6498,
+  "n_reactions_cantera": 8648,
+  "n_species_cantera": 1540
+ },
+ "elements": [
+  "c",
+  "h",
+  "n",
+  "o",
+  "ar",
+  "he"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "cyclohexane",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "heptane",
+  "hexane",
+  "hydrogen",
+  "isobutane",
+  "isooctane",
+  "methane",
+  "methanol",
+  "methylcyclohexane",
+  "pentane",
+  "propane",
+  "propene",
+  "syngas",
+  "toluene"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 14,
+    "rx_fuel_product": 36,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 45,
+    "rx_fuel_product": 2,
+    "specific_count": 24
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 179,
+    "rx_fuel_reactant": 94,
+    "rx_fuel_product": 85,
+    "specific_count": 0
+   },
+   "cyclohexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 126,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 104,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 268,
+    "rx_fuel_reactant": 79,
+    "rx_fuel_product": 189,
+    "specific_count": 0
+   },
+   "heptane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 105,
+    "rx_fuel_reactant": 89,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "hexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 51,
+    "rx_fuel_reactant": 51,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 338,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 316,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 44,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "isooctane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 160,
+    "rx_fuel_reactant": 160,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 257,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 238,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 101,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 79,
+    "specific_count": 0
+   },
+   "methylcyclohexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 133,
+    "rx_fuel_reactant": 127,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "pentane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 42,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 186,
+    "rx_fuel_reactant": 57,
+    "rx_fuel_product": 129,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 485,
+    "rx_fuel_reactant": 41,
+    "rx_fuel_product": 444,
+    "specific_count": 0
+   },
+   "toluene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 86,
+    "rx_fuel_reactant": 54,
+    "rx_fuel_product": 32,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "cycloalkanes",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 63,
+  "total_internal": 1540,
+  "mapped_canonical": 53,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "2d35c151f8353cb5cde6d31614cd147509d0a65ce72967777b19a2640a7adc8d",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

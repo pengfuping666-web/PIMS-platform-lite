@@ -1,0 +1,93 @@
+{
+ "mech_id": "respecth_h2_o2_nox_polimi_2014",
+ "display_name": "POLIMI-2014 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "h2-o2-nox",
+ "year": 2014,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_POLIMI-2014_only_HNO.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/h2-o2-nox/chem_POLIMI-2014_only_HNO.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_POLIMI-2014.tran",
+  "sha256": "82337ad7ba3381ba78af60e4d82db991239523b8fc0e44aa6298bcb38f9ebc60"
+ },
+ "source_url": "/mechanisms/h2-o2-nox/carbonfree/chem_POLIMI-2014_only_HNO.inp",
+ "counts": {
+  "n_species": 29,
+  "n_reactions_chemkin": 155,
+  "n_reactions_cantera": 155,
+  "n_species_cantera": 29
+ },
+ "elements": [
+  "AR",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 17,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 20,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 20,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "h2-o2-nox",
+  "year": 2014,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 29,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "cf0c13a9e77abc0853b7f1576531f05fb46bee73752e22d3f4df03349c649a89",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

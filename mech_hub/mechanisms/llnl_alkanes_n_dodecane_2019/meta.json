@@ -1,0 +1,140 @@
+{
+ "mech_id": "llnl_alkanes_n_dodecane_2019",
+ "display_name": "n-dodecane [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "alkanes",
+ "year": 2019,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/alkanes/n-dodecane/NC12H26_Hybrid_2019-10-17_mech.txt",
+  "thermo": "LLNL_Mechanisms/library/alkanes/n-dodecane/NC12H26_Hybrid_2019-10-17_therm.txt",
+  "transport": null,
+  "sha256": "62b74c20946cec713e02e347ab03603e70fb20af18d8cd525c0ef7f1dba72d89"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/NC12H26_Hybrid_2019-10-17_mech.txt",
+ "counts": {
+  "n_species": 65,
+  "n_reactions_chemkin": 363,
+  "n_reactions_cantera": 363,
+  "n_species_cantera": 65
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "butene",
+  "dodecane",
+  "ethane",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "butene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   },
+   "dodecane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 14,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 37,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 19,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 26,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 25,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 31,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 72,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 60,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "alkanes",
+  "year": 2019,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 32,
+  "total_internal": 65,
+  "mapped_canonical": 31,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "4b4db39f12c6659e406636c8d97d669f5689caf15f5f2dd76454bcd2de240de4",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

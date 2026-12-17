@@ -1,0 +1,101 @@
+{
+ "mech_id": "respecth_ammonia_nakamura_2017",
+ "display_name": "Nakamura-2017 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2017,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Nakamura2017_carbonfree.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_Nakamura2017_carbonfree.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Nakamura2017_carbonfree.tran",
+  "sha256": "572b7514378cc6f28854a45d7ea8560903b9203f8ae68e7f6f32ac08ad46484f"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_Nakamura2017_carbonfree.inp",
+ "counts": {
+  "n_species": 34,
+  "n_reactions_chemkin": 229,
+  "n_reactions_cantera": 229,
+  "n_species_cantera": 34
+ },
+ "elements": [
+  "AR",
+  "C",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 22,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 19,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 19,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2017,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 34,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "ab371ffee45a4411c2ee362bd93590ba04b109045e5185a839bb4ff13e353bcf",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_Nakamura-2017_only_HNO.inp",
+   "name": "Nakamura-2017",
+   "source": "ReSpecTh",
+   "n_species": 34
+  }
+ ]
+}

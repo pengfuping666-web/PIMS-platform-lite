@@ -1,0 +1,180 @@
+{
+ "mech_id": "galway_alcohols_propanol_2009",
+ "display_name": "Propanol [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Alcohols",
+ "year": 2009,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Alcohols/Propanol_2009/c3oh_49.mech",
+  "thermo": "Galway_Mechanisms/library/Alcohols/Propanol_2009/c3oh_therm.dat",
+  "transport": null,
+  "sha256": "b6ba92175897514a60a392cb7507a768a9f5edcf1d2f546710787bc2442a47b4"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/alcohols/c3oh_49.mech",
+ "counts": {
+  "n_species": 237,
+  "n_reactions_chemkin": 1415,
+  "n_reactions_cantera": 2624,
+  "n_species_cantera": 237
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "butane",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "propane",
+  "propanol",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 0,
+    "specific_count": 22
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 103,
+    "rx_fuel_reactant": 77,
+    "rx_fuel_product": 26,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 39,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 21,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 30,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 66,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 44,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 101,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 85,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 84,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 67,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 60,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 39,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "propanol": {
+    "n_fuel_species": 2,
+    "rx_fuel": 71,
+    "rx_fuel_reactant": 71,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 73,
+    "rx_fuel_reactant": 37,
+    "rx_fuel_product": 36,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 160,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 138,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Alcohols",
+  "year": 2009,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 54,
+  "total_internal": 237,
+  "mapped_canonical": 45,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "3f68f13d77131a202aa52b1ffdfa7d99c16de031c5a1281587e8fb69a21ec3ec",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

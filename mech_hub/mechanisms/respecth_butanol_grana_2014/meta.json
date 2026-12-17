@@ -1,0 +1,230 @@
+{
+ "mech_id": "respecth_butanol_grana_2014",
+ "display_name": "Grana 2014 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "butanol",
+ "year": 2014,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/butanol/Chemkin_files/Grana-2014.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/butanol/Grana-2014.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/butanol/Chemkin_files/Grana-2014.tran",
+  "sha256": "55e222f52faa2772d298f2467bfe17b045700aab4daae0f786389be5ceedcf6d"
+ },
+ "source_url": "/mechanisms/butanol/Chemkin_files/Grana-2014.inp",
+ "counts": {
+  "n_species": 317,
+  "n_reactions_chemkin": 12353,
+  "n_reactions_cantera": 12353,
+  "n_species_cantera": 317
+ },
+ "elements": [
+  "C",
+  "H",
+  "CL",
+  "O",
+  "N",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butanol",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "heptane",
+  "hydrogen",
+  "isobutane",
+  "isooctane",
+  "methane",
+  "methanol",
+  "pentane",
+  "propane",
+  "propanol",
+  "propene",
+  "syngas",
+  "toluene"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 486,
+    "rx_fuel_reactant": 75,
+    "rx_fuel_product": 411,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 537,
+    "rx_fuel_reactant": 94,
+    "rx_fuel_product": 443,
+    "specific_count": 6
+   },
+   "butanol": {
+    "n_fuel_species": 2,
+    "rx_fuel": 296,
+    "rx_fuel_reactant": 290,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "butene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 395,
+    "rx_fuel_reactant": 56,
+    "rx_fuel_product": 339,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 49,
+    "rx_fuel_reactant": 48,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 275,
+    "rx_fuel_reactant": 48,
+    "rx_fuel_product": 227,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 195,
+    "rx_fuel_reactant": 145,
+    "rx_fuel_product": 50,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 925,
+    "rx_fuel_reactant": 82,
+    "rx_fuel_product": 843,
+    "specific_count": 0
+   },
+   "heptane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 48,
+    "rx_fuel_reactant": 48,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 591,
+    "rx_fuel_reactant": 35,
+    "rx_fuel_product": 556,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 536,
+    "rx_fuel_reactant": 94,
+    "rx_fuel_product": 442,
+    "specific_count": 0
+   },
+   "isooctane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 48,
+    "rx_fuel_reactant": 48,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 279,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 232,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 546,
+    "rx_fuel_reactant": 95,
+    "rx_fuel_product": 451,
+    "specific_count": 0
+   },
+   "pentane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 49,
+    "rx_fuel_reactant": 49,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 538,
+    "rx_fuel_reactant": 93,
+    "rx_fuel_product": 445,
+    "specific_count": 0
+   },
+   "propanol": {
+    "n_fuel_species": 2,
+    "rx_fuel": 346,
+    "rx_fuel_reactant": 338,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 1088,
+    "rx_fuel_reactant": 118,
+    "rx_fuel_product": 970,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 1481,
+    "rx_fuel_reactant": 49,
+    "rx_fuel_product": 1432,
+    "specific_count": 0
+   },
+   "toluene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 568,
+    "rx_fuel_reactant": 113,
+    "rx_fuel_product": 455,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "butanol",
+  "year": 2014,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 53,
+  "total_internal": 317,
+  "mapped_canonical": 52,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "8c658407b97c88b379e4786dec25ce200576161eade1ac9f63bfc03cd0a9df97",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml+transport-stripped",
+  "dropped_reactions": []
+ },
+ "duplicates": []
+}

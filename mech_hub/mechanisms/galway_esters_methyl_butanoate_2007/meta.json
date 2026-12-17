@@ -1,0 +1,156 @@
+{
+ "mech_id": "galway_esters_methyl_butanoate_2007",
+ "display_name": "Methyl Butanoate 2007 [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Esters",
+ "year": 2007,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Esters/Methyl_Butanoate_2007/MB_1.dat",
+  "thermo": "Galway_Mechanisms/library/Esters/Methyl_Butanoate_2007/MB_thermo.dat",
+  "transport": null,
+  "sha256": "4d81c4b55ba768dcf86971b6b9d0502f84290183e15235d343f9c595576dbe09"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/esters/MB_1.dat",
+ "counts": {
+  "n_species": 153,
+  "n_reactions_chemkin": 816,
+  "n_reactions_cantera": 1531,
+  "n_species_cantera": 153
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "methyl_butanoate",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 12,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 53,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 36,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 68,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 59,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 56,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 43,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 39,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 22,
+    "specific_count": 0
+   },
+   "methyl_butanoate": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 38,
+    "rx_fuel_reactant": 35,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 121,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 106,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Esters",
+  "year": 2007,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 45,
+  "total_internal": 153,
+  "mapped_canonical": 41,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "6c2d2e9e6b0ecf5884ed403de3f0d7a155605fd7bc6002761a2cbd2d9f0ac8ae",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

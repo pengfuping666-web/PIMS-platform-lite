@@ -1,0 +1,86 @@
+{
+ "mech_id": "respecth_syngas_davis_2005",
+ "display_name": "Davis-2005 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "syngas",
+ "year": 2005,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/syngas/truncated/chem_Davis2005_mech_wetCO.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/syngas/chem_Davis2005_mech_wetCO.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/syngas/truncated/chem_Davis2005_mech_wetCO.tran",
+  "sha256": "ad91e3facc9e0e13109ab109bcc2a75e114c672c97e32bbad58bea37cdc1b197"
+ },
+ "source_url": "/mechanisms/syngas/truncated/chem_Davis2005_mech_wetCO.inp",
+ "counts": {
+  "n_species": 14,
+  "n_reactions_chemkin": 38,
+  "n_reactions_cantera": 38,
+  "n_species_cantera": 14
+ },
+ "elements": [
+  "O",
+  "H",
+  "C",
+  "N",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "syngas",
+  "year": 2005,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 14,
+  "total_internal": 14,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "faa96573056978855abc678b4657276e617ce9ba27790eaadd70c56e94e7995d",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

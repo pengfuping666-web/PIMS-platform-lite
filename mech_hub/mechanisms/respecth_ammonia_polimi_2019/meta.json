@@ -1,0 +1,100 @@
+{
+ "mech_id": "respecth_ammonia_polimi_2019",
+ "display_name": "POLIMI-2019 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2019,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/POLIMI-2019_only_HNO.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/POLIMI-2019_only_HNO.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/POLIMI-2019.tran",
+  "sha256": "85711fb092b3d52b92948eaffbd5c021daa920d53b88d6928a0fe1797aed5241"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/POLIMI-2019_only_HNO.inp",
+ "counts": {
+  "n_species": 29,
+  "n_reactions_chemkin": 158,
+  "n_reactions_cantera": 158,
+  "n_species_cantera": 29
+ },
+ "elements": [
+  "AR",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2019,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 29,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "5d3f2f97025b481b69bc062de3aa9d49ccdb0656a0a2dcfdf4c19e4f2d44de6c",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/POLIMI-2019_only_HNO.inp",
+   "name": "POLIMI-2019",
+   "source": "ReSpecTh",
+   "n_species": 29
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "mech_id": "respecth_hydrogen_sandiego_2011_v_2011_11_22",
+ "display_name": "SanDiego-2011 (v 2011-11-22) [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "hydrogen",
+ "year": 2011,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_SanDiego20111122_mech_H.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/hydrogen/chem_SanDiego20111122_mech_H.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_SanDiego20111122_mech_H.tran",
+  "sha256": "1f2a3959522f1ed124f7fb4ae262952574f37abd3f6f0ca4e6b87331ad32ca9d"
+ },
+ "source_url": "/mechanisms/hydrogen/truncated/chem_SanDiego20111122_mech_H.inp",
+ "counts": {
+  "n_species": 11,
+  "n_reactions_chemkin": 21,
+  "n_reactions_cantera": 21,
+  "n_species_cantera": 11
+ },
+ "elements": [],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 5,
+    "rx_fuel_reactant": 2,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 5,
+    "rx_fuel_reactant": 2,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "hydrogen",
+  "year": 2011,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 11,
+  "total_internal": 11,
+  "mapped_canonical": 11,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "9d15b9f94e1b5a31908ae3443ca5f04c80d5e2c0298de1ada1d743c1845d2a4d",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/hydrogen/truncated/chem_SaxenaWilliams2006_mech_H.inp",
+   "name": "SaxenaWilliams-2006",
+   "source": "ReSpecTh",
+   "n_species": 11
+  }
+ ]
+}

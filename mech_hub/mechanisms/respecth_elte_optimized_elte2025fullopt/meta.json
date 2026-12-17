@@ -1,0 +1,183 @@
+{
+ "mech_id": "respecth_elte_optimized_elte2025fullopt",
+ "display_name": "elte2025fullopt [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ELTE-optimized",
+ "year": 2025,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ELTE/ethylene/ELTE-2025_FULL.OPT.inp",
+  "thermo": null,
+  "transport": "ReSpecTh_Mechanisms/library/ELTE/ethylene/ELTE-2025.tran",
+  "sha256": "849d5cb69ffe8572f87ae50ab5579c56e2735bd24a6fae97ea673522a8da20a7"
+ },
+ "source_url": "",
+ "counts": {
+  "n_species": 493,
+  "n_reactions_chemkin": 2716,
+  "n_reactions_cantera": 2716,
+  "n_species_cantera": 493
+ },
+ "elements": [
+  "AR",
+  "C",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 23,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 0,
+    "specific_count": 26
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 163,
+    "rx_fuel_reactant": 143,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 21,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 118,
+    "rx_fuel_reactant": 41,
+    "rx_fuel_product": 77,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 183,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 162,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 142,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 124,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 76,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 50,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 48,
+    "rx_fuel_reactant": 44,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 120,
+    "rx_fuel_reactant": 63,
+    "rx_fuel_product": 57,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 312,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 272,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "full",
+   "optimized"
+  ],
+  "category": "ELTE-optimized",
+  "year": 2025,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 58,
+  "total_internal": 493,
+  "mapped_canonical": 47,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "73403aa17ba208cb3d62609804ea80ceaad5a85695498072c78909ee0d437c53",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

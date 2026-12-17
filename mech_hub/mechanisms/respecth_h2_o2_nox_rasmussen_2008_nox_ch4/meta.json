@@ -1,0 +1,84 @@
+{
+ "mech_id": "respecth_h2_o2_nox_rasmussen_2008_nox_ch4",
+ "display_name": "Rasmussen-2008_NOx_CH4 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "h2-o2-nox",
+ "year": 2008,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_Rasmussen-2008_NOx_CH4_only_HNO.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/h2-o2-nox/chem_Rasmussen-2008_NOx_CH4_only_HNO.thermo.inp",
+  "transport": null,
+  "sha256": "95252c41f067a49bbad9e64aa936c2b5fd199c101a3c69471249762f1b2fd5d2"
+ },
+ "source_url": "/mechanisms/h2-o2-nox/carbonfree/chem_Rasmussen-2008_NOx_CH4_only_HNO.inp",
+ "counts": {
+  "n_species": 19,
+  "n_reactions_chemkin": 68,
+  "n_reactions_cantera": 68,
+  "n_species_cantera": 19
+ },
+ "elements": [
+  "AR",
+  "H",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 13,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 13,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "h2-o2-nox",
+  "year": 2008,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 12,
+  "total_internal": 19,
+  "mapped_canonical": 12,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "26df528795c7235f41b239809cd37b98b27a6d38780deda07a21c86d46d42ad7",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

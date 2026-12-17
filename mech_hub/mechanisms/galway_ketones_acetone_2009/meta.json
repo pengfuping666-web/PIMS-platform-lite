@@ -1,0 +1,132 @@
+{
+ "mech_id": "galway_ketones_acetone_2009",
+ "display_name": "Acetone [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Ketones",
+ "year": 2009,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Ketones/Acetone_2009/acetone_mech.dat",
+  "thermo": "Galway_Mechanisms/library/Ketones/Acetone_2009/acetone_thermo.dat",
+  "transport": null,
+  "sha256": "4e3038737a083a677b47ae0e9bb906b614d19239806d3d1d60fab3b23b6837af"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/ketones/acetone_mech.dat",
+ "counts": {
+  "n_species": 83,
+  "n_reactions_chemkin": 419,
+  "n_reactions_cantera": 773,
+  "n_species_cantera": 83
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 17,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 26,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 29,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 45,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 38,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 35,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 24,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 31,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 88,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 75,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Ketones",
+  "year": 2009,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 35,
+  "total_internal": 83,
+  "mapped_canonical": 35,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "57355d415f3a3a1d6f163cd934546748609b2a9d28284ee6173f9e4d3caa38a9",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

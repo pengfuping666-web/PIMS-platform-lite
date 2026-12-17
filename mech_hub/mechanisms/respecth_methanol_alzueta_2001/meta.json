@@ -1,0 +1,109 @@
+{
+ "mech_id": "respecth_methanol_alzueta_2001",
+ "display_name": "Alzueta-2001 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methanol",
+ "year": 2001,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Alzueta2001_MeOH_mech_noNOx.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methanol/chem_Alzueta2001_MeOH_mech_noNOx.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Alzueta2001_MeOH_mech_noNOx.tran",
+  "sha256": "8cdde3d635e6bebc2d4029ce781962e49e70e90bab849e71cbfdfb0f57bab671"
+ },
+ "source_url": "/mechanisms/methanol/Chemkin_files/chem_Alzueta2001_MeOH_mech_noNOx.inp",
+ "counts": {
+  "n_species": 41,
+  "n_reactions_chemkin": 254,
+  "n_reactions_cantera": 254,
+  "n_species_cantera": 41
+ },
+ "elements": [],
+ "fuels": [
+  "ethane",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 12,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 14,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 32,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 27,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 20,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 74,
+    "rx_fuel_reactant": 13,
+    "rx_fuel_product": 61,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methanol",
+  "year": 2001,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 28,
+  "total_internal": 41,
+  "mapped_canonical": 28,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "f5e8de6c82e314010c65e66fabb0a2de5432137274c9aba0388c5aea584cda68",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

@@ -1,0 +1,132 @@
+{
+ "mech_id": "respecth_methane_nuig1_1_2021",
+ "display_name": "NUIG1.1-2021 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methane",
+ "year": 2021,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech14_NUIG1.1-2021_red_v01.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methane/mech14_NUIG1.1-2021_red_v01.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methane/Chemkin_files/mech14_NUIG1.1-2021.tran",
+  "sha256": "8a0c7ab6c5a626c1369f9489f3b1f95b2f3f2bbc37d807efe2a21199b96c68a0"
+ },
+ "source_url": "/mechanisms/methane/Chemkin_files/mech14_NUIG1.1-2021_red_v01.inp",
+ "counts": {
+  "n_species": 96,
+  "n_reactions_chemkin": 650,
+  "n_reactions_cantera": 650,
+  "n_species_cantera": 96
+ },
+ "elements": [
+  "AR",
+  "C",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 21,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 25,
+    "rx_fuel_reactant": 25,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 43,
+    "rx_fuel_reactant": 27,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 64,
+    "rx_fuel_reactant": 14,
+    "rx_fuel_product": 50,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 42,
+    "rx_fuel_reactant": 14,
+    "rx_fuel_product": 28,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 38,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 19,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 151,
+    "rx_fuel_reactant": 28,
+    "rx_fuel_product": 123,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methane",
+  "year": 2021,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 34,
+  "total_internal": 96,
+  "mapped_canonical": 33,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "b3916a0065c70f45deb24405defb2d081eed925f4f5ba62211af1fc93afbbaaf",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

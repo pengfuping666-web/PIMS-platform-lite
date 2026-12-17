@@ -1,0 +1,157 @@
+{
+ "mech_id": "respecth_reburning_konnov_2009",
+ "display_name": "Konnov-2009 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "reburning",
+ "year": 2009,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/reburning/mechanisms/chem_Konnov-2009.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/reburning/chem_Konnov-2009.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/reburning/mechanisms/chem_Konnov-2009.tran",
+  "sha256": "e0a3b1db272ca52a062b1b00d5da6575b10fb7d69f245e3f1639c6a109da397d"
+ },
+ "source_url": "/mechanisms/reburning/mechanisms/chem_Konnov-2009.inp",
+ "counts": {
+  "n_species": 131,
+  "n_reactions_chemkin": 1254,
+  "n_reactions_cantera": 1254,
+  "n_species_cantera": 131
+ },
+ "elements": [],
+ "fuels": [
+  "ammonia",
+  "benzene",
+  "butene",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 34,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 25,
+    "specific_count": 0
+   },
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "butene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 26,
+    "rx_fuel_reactant": 24,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 36,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 35,
+    "rx_fuel_reactant": 29,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 79,
+    "rx_fuel_reactant": 28,
+    "rx_fuel_product": 51,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 106,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 95,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 72,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 49,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 34,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 58,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 226,
+    "rx_fuel_reactant": 20,
+    "rx_fuel_product": 206,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "reburning",
+  "year": 2009,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 47,
+  "total_internal": 131,
+  "mapped_canonical": 46,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "812658045335bed2449b3436825e299e403805bb94ad62cb322776392fcb53df",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

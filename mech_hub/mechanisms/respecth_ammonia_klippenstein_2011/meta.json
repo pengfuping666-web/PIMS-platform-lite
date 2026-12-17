@@ -1,0 +1,99 @@
+{
+ "mech_id": "respecth_ammonia_klippenstein_2011",
+ "display_name": "Klippenstein-2011 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2011,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_Klippenstein-2011_only_HNO.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_Klippenstein-2011_only_HNO.thermo.inp",
+  "transport": null,
+  "sha256": "5075f6f6c82d1db0df93ce63fb6031d454708abd103ff2e737c0b006a63ee7a8"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_Klippenstein-2011_only_HNO.inp",
+ "counts": {
+  "n_species": 32,
+  "n_reactions_chemkin": 201,
+  "n_reactions_cantera": 201,
+  "n_species_cantera": 32
+ },
+ "elements": [
+  "O",
+  "H",
+  "N",
+  "AR"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 21,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 16,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 27,
+    "rx_fuel_reactant": 7,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2011,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 14,
+  "total_internal": 32,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "a6293301424655c50c348e39313afcc8b718bf680d6e782f7b14bfa8f2e9b0c9",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_Klippenstein-2011_only_HNO.inp",
+   "name": "Klippenstein-2011",
+   "source": "ReSpecTh",
+   "n_species": 32
+  }
+ ]
+}

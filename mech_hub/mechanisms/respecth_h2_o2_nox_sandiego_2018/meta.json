@@ -1,0 +1,93 @@
+{
+ "mech_id": "respecth_h2_o2_nox_sandiego_2018",
+ "display_name": "SanDiego-2018 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "h2-o2-nox",
+ "year": 2018,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_SanDiego-2018.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/h2-o2-nox/chem_SanDiego-2018.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_SanDiego-2018.tran",
+  "sha256": "158ba9e410049e50f4576d28de4ed396cfe3ced0495803dd2dc3b41b915c2296"
+ },
+ "source_url": "/mechanisms/h2-o2-nox/carbonfree/chem_SanDiego-2018.inp",
+ "counts": {
+  "n_species": 21,
+  "n_reactions_chemkin": 40,
+  "n_reactions_cantera": 40,
+  "n_species_cantera": 21
+ },
+ "elements": [
+  "AR",
+  "H",
+  "HE",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 5,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 5,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 5,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "h2-o2-nox",
+  "year": 2018,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 21,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "140da6fdc3b62a2d8ea9a9884a1e1e01ffa5761560bf80014d796bafe3964ede",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

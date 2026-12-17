@@ -1,0 +1,102 @@
+{
+ "mech_id": "respecth_syngas_k_romn_s_2013",
+ "display_name": "Kéromnès-2013 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "syngas",
+ "year": 2013,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/syngas/truncated/chem_Keromnes2013_orig_mech_wetCO.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/syngas/chem_Keromnes2013_orig_mech_wetCO.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/syngas/truncated/chem_Keromnes2013_orig_mech_wetCO.tran",
+  "sha256": "7450a1c215c5c08570d10a14d2f8869c5b7a6d75b20b8f52eef7429a40e274de"
+ },
+ "source_url": "/mechanisms/syngas/truncated/chem_Keromnes2013_orig_mech_wetCO.inp",
+ "counts": {
+  "n_species": 17,
+  "n_reactions_chemkin": 49,
+  "n_reactions_cantera": 49,
+  "n_species_cantera": 17
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "ethane",
+  "hydrogen",
+  "methane",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 0,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 1,
+    "rx_fuel_reactant": 1,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "syngas",
+  "year": 2013,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 16,
+  "total_internal": 17,
+  "mapped_canonical": 16,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "46cc04f6bffd838aa8177085051d41294756698bb90c7fef49162d0a34088a53",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": []
+}

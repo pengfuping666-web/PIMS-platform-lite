@@ -1,0 +1,108 @@
+{
+ "mech_id": "respecth_methanol_li_2007_chemli2007meohmecharhe",
+ "display_name": "Li-2007 (chemli2007meohmecharhe) [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "methanol",
+ "year": 2007,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Li2007_MeOH_mech_ArHe.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/methanol/chem_Li2007_MeOH_mech_ArHe.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Li2007_MeOH_mech.tran",
+  "sha256": "3bc4ffef4756137f40f2a3204b72be9365466ab159ee67680d3ca9fd4a4f654b"
+ },
+ "source_url": "/mechanisms/methanol/Chemkin_files/chem_Li2007_MeOH_mech_ArHe.inp",
+ "counts": {
+  "n_species": 21,
+  "n_reactions_chemkin": 93,
+  "n_reactions_cantera": 93,
+  "n_species_cantera": 21
+ },
+ "elements": [],
+ "fuels": [
+  "ethane",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 1,
+    "rx_fuel_reactant": 0,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 18,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methanol",
+  "year": 2007,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 20,
+  "total_internal": 21,
+  "mapped_canonical": 20,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "7a4ec4403b2729696f3a685343e1c418bf9de06e42a5eb2e1f2449b64c7e6bda",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/methanol/Chemkin_files/chem_Li2007_MeOH_mech_N2.inp",
+   "name": "Li-2007 (chemli2007meohmechn2)",
+   "source": "ReSpecTh",
+   "n_species": 21
+  }
+ ]
+}

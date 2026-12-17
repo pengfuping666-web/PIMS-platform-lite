@@ -1,0 +1,86 @@
+{
+ "mech_id": "respecth_syngas_li_2007_chemli2007mechwetcobathgasarhecorr",
+ "display_name": "Li-2007 (chemli2007mechwetcobathgasarhecorr) [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "syngas",
+ "year": 2007,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/syngas/truncated/chem_Li2007_mech_wetCO_bathgas_ArHe_corr.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/syngas/chem_Li2007_mech_wetCO_bathgas_ArHe_corr.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/syngas/truncated/chem_Li2007_mech_wetCO.tran",
+  "sha256": "467c4ede17b08d208985406cf3d0a9a7f80b5d0a4c0caae3106eede1db4d9721"
+ },
+ "source_url": "/mechanisms/syngas/truncated/chem_Li2007_mech_wetCO_bathgas_ArHe_corr.inp",
+ "counts": {
+  "n_species": 15,
+  "n_reactions_chemkin": 45,
+  "n_reactions_cantera": 45,
+  "n_species_cantera": 15
+ },
+ "elements": [],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 11,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 20,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "reduced"
+  ],
+  "category": "syngas",
+  "year": 2007,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": false,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 15,
+  "total_internal": 15,
+  "mapped_canonical": 15,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "3873cd4019f2f81a49540604ea87e12a7bde59785c8726df8563b83689a9231c",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/syngas/truncated/chem_Li2007_mech_wetCO_bathgas_N2_corr.inp",
+   "name": "Li-2007 (chemli2007mechwetcobathgasn2corr)",
+   "source": "ReSpecTh",
+   "n_species": 15
+  }
+ ]
+}

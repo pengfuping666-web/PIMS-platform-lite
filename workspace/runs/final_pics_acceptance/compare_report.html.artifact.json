@@ -1,0 +1,19 @@
+{
+  "run_id": "final_pics_acceptance",
+  "artifact_id": "compare_report",
+  "kind": "compare_report",
+  "rel_path": "compare_report.html",
+  "sha256": "5f42016de55385638eafd3ac53de4770d33f91c78d5f5e0c02ae4758b3e76504",
+  "metadata": {
+    "n_curves": 3,
+    "estimated_curves": [],
+    "missing_license_curves": [
+      "PICS_0097_104c7c6a_01",
+      "PICS_0098_2a25a905_01",
+      "PICS_0100_1714bcd9_01"
+    ],
+    "quantity": "mole_fraction",
+    "synthetic_demo": true,
+    "case_id": "demo_butane_pics_lumped"
+  }
+}

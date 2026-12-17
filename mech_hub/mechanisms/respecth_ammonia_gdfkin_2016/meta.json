@@ -1,0 +1,100 @@
+{
+ "mech_id": "respecth_ammonia_gdfkin_2016",
+ "display_name": "GDFKin-2016 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "ammonia",
+ "year": 2016,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_GDFKin2016_carbonfree.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/ammonia/chem_GDFKin2016_carbonfree.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/ammonia/carbonfree/chem_GDFKin2016_carbonfree.tran",
+  "sha256": "4a1f84e74610d74c002e814ad1db8484a8fd102e27091835df6483ac7d9c0afa"
+ },
+ "source_url": "/mechanisms/ammonia/carbonfree/chem_GDFKin2016_carbonfree.inp",
+ "counts": {
+  "n_species": 22,
+  "n_reactions_chemkin": 124,
+  "n_reactions_cantera": 124,
+  "n_species_cantera": 22
+ },
+ "elements": [
+  "AR",
+  "C",
+  "H",
+  "N",
+  "O"
+ ],
+ "fuels": [
+  "ammonia",
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 13,
+    "rx_fuel_reactant": 6,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 17,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 13,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 1,
+    "rx_fuel": 17,
+    "rx_fuel_reactant": 4,
+    "rx_fuel_product": 13,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "carbonfree"
+  ],
+  "category": "ammonia",
+  "year": 2016,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 14,
+  "total_internal": 22,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "66fea41d39e0abbb4ef032f60f25bbab0bbf86af8c80943dec725821fcd3cd30",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml"
+ },
+ "duplicates": [
+  {
+   "uid": "ReSpecTh|ReSpecTh_Mechanisms/library/h2-o2-nox/carbonfree/chem_GDFKin3.0-2016_only_HNO.inp",
+   "name": "GDFKin3.0-2016",
+   "source": "ReSpecTh",
+   "n_species": 22
+  }
+ ]
+}

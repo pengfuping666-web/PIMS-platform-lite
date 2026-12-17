@@ -1,0 +1,195 @@
+{
+ "mech_id": "llnl_2_4_6_trinitro_toluene_tnt",
+ "display_name": "2-4-6-trinitro-toluene-tnt [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "2-4-6-trinitro-toluene-tnt",
+ "year": 0,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/2-4-6-trinitro-toluene-tnt/tnt_v1_mech.txt",
+  "thermo": "LLNL_Mechanisms/library/2-4-6-trinitro-toluene-tnt/tnt_v1_therm.txt",
+  "transport": null,
+  "sha256": "426ff73b51b0e0c02be74b4ac59d693576780949b4445df0b7eedbc318cd38f4"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/tnt_v1_mech.txt",
+ "counts": {
+  "n_species": 331,
+  "n_reactions_chemkin": 1679,
+  "n_reactions_cantera": 2687,
+  "n_species_cantera": 331
+ },
+ "elements": [
+  "h",
+  "c",
+  "o",
+  "n",
+  "ar"
+ ],
+ "fuels": [
+  "ammonia",
+  "benzene",
+  "butane",
+  "butene",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas",
+  "tnt",
+  "toluene"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 10,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 5,
+    "specific_count": 0
+   },
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 8,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 49,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 2,
+    "specific_count": 23
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 103,
+    "rx_fuel_reactant": 80,
+    "rx_fuel_product": 23,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 38,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 19,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 30,
+    "rx_fuel_reactant": 27,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 71,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 48,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 112,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 90,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 83,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 66,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 42,
+    "rx_fuel_reactant": 20,
+    "rx_fuel_product": 22,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 44,
+    "rx_fuel_reactant": 42,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 74,
+    "rx_fuel_reactant": 41,
+    "rx_fuel_product": 33,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 210,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 176,
+    "specific_count": 0
+   },
+   "tnt": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "toluene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 14,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "2-4-6-trinitro-toluene-tnt",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 60,
+  "total_internal": 331,
+  "mapped_canonical": 52,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "c891565266f09115da5c29e1774899cad624823d760b707409e23aaf6d9824c6",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

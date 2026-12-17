@@ -1,0 +1,239 @@
+{
+  "run_id": "final_real_butane",
+  "artifact_id": "sim_curves",
+  "kind": "sim_curves",
+  "rel_path": "sim_curves.parquet",
+  "sha256": "56d0d1be3990b908c968ba14f0194fd404fcd8d14da5568810d23533b56017a5",
+  "metadata": {
+    "mech_ids": [
+      "galway_butane_2010"
+    ],
+    "n_rows": 154,
+    "warnings": [],
+    "case": {
+      "case_id": "butane_flow_2021_real",
+      "description": "REAL n-butane oxidation experiment (500-750 °C, atmospheric flow reactor, synchrotron VUV TOF-MS). The ordinate is a relative ion signal, not an absolute mole fraction; comparison uses per-species maximum normalization and reports trend metrics only. Source: mech_hub/cases/butane_flow_2021/experiment.csv, derived from the supplied 温度曲线/9.8-500 raw spectra.",
+      "regime": null,
+      "reactants": [
+        {
+          "name": "n-butane",
+          "smiles": null,
+          "inchikey": "IJDNQMDRQITEOD-UHFFFAOYSA-N",
+          "raw_mech_name": "C4H10",
+          "pics_species_key": null,
+          "mole_fraction": 0.005,
+          "role": "fuel"
+        },
+        {
+          "name": "oxygen",
+          "smiles": null,
+          "inchikey": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+          "raw_mech_name": "O2",
+          "pics_species_key": null,
+          "mole_fraction": 0.0325,
+          "role": "oxidizer"
+        },
+        {
+          "name": "argon",
+          "smiles": null,
+          "inchikey": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+          "raw_mech_name": "AR",
+          "pics_species_key": null,
+          "mole_fraction": 0.9625,
+          "role": "bath_gas"
+        }
+      ],
+      "targets": [
+        {
+          "name": "C4H10",
+          "smiles": null,
+          "inchikey": "IJDNQMDRQITEOD-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C4H10",
+          "weight": 1.0
+        },
+        {
+          "name": "O2",
+          "smiles": null,
+          "inchikey": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "O2",
+          "weight": 1.0
+        },
+        {
+          "name": "C4H8",
+          "smiles": null,
+          "inchikey": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C4H8",
+          "weight": 1.0
+        },
+        {
+          "name": "C3H6",
+          "smiles": null,
+          "inchikey": "QQONPFPTGQHPMA-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C3H6",
+          "weight": 1.0
+        },
+        {
+          "name": "C2H4",
+          "smiles": null,
+          "inchikey": "VGGSQFUCUMXWEO-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C2H4",
+          "weight": 1.0
+        },
+        {
+          "name": "HCHO",
+          "smiles": null,
+          "inchikey": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "HCHO",
+          "weight": 1.0
+        },
+        {
+          "name": "C2H2",
+          "smiles": null,
+          "inchikey": "HSFWRNGVRCDJHI-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C2H2",
+          "weight": 1.0
+        },
+        {
+          "name": "C4H6",
+          "smiles": null,
+          "inchikey": "KAKZBPTYRLMSJV-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C4H6",
+          "weight": 1.0
+        },
+        {
+          "name": "C3H4",
+          "smiles": null,
+          "inchikey": "MWWATHDPGQKSAR-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C3H4",
+          "weight": 1.0
+        },
+        {
+          "name": "CH3OH",
+          "smiles": null,
+          "inchikey": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "CH3OH",
+          "weight": 1.0
+        },
+        {
+          "name": "C2H5OH",
+          "smiles": null,
+          "inchikey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C2H5OH",
+          "weight": 1.0
+        },
+        {
+          "name": "C2H3OH/CH3CHO",
+          "smiles": null,
+          "inchikey": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C2H3OH/CH3CHO",
+          "weight": 1.0
+        },
+        {
+          "name": "C2H6",
+          "smiles": null,
+          "inchikey": "OTMSDBZUPAUEDD-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C2H6",
+          "weight": 1.0
+        },
+        {
+          "name": "C3H8",
+          "smiles": null,
+          "inchikey": "ATUOYWHBWRKTHZ-UHFFFAOYSA-N",
+          "raw_mech_name": null,
+          "pics_species_key": null,
+          "label": "C3H8",
+          "weight": 1.0
+        }
+      ],
+      "reactor": {
+        "type": "PFR_0D_approx",
+        "residence_time_s": 2.0,
+        "mass_flow_kg_s": null,
+        "area_m2": null,
+        "length_m": null,
+        "isothermal": true,
+        "output_mode": "outlet"
+      },
+      "temperature_K": [
+        773.15,
+        798.15,
+        823.15,
+        848.15,
+        873.15,
+        898.15,
+        923.15,
+        948.15,
+        973.15,
+        998.15,
+        1023.15
+      ],
+      "pressure_atm": 1.0,
+      "top_k": 1,
+      "max_species": 1500,
+      "allow_lumped": true,
+      "allow_unknown_metadata": true,
+      "mech_ids": [
+        "galway_butane_2010"
+      ],
+      "experiment": {
+        "kind": "quantified_csv",
+        "csv_path": "examples/exp_data_butane_real.csv",
+        "quantity": "relative_ion_signal",
+        "x_column": "T_K",
+        "x_name": "T_K",
+        "species_columns": {
+          "canonical:IJDNQMDRQITEOD-UHFFFAOYSA-N": "C4H10",
+          "canonical:MYMOFIZGZYHOMD-UHFFFAOYSA-N": "O2",
+          "canonical:VXNZUUAINFGPBY-UHFFFAOYSA-N": "C4H8",
+          "canonical:QQONPFPTGQHPMA-UHFFFAOYSA-N": "C3H6",
+          "canonical:VGGSQFUCUMXWEO-UHFFFAOYSA-N": "C2H4",
+          "canonical:WSFSSNUMVMOOMR-UHFFFAOYSA-N": "HCHO",
+          "canonical:HSFWRNGVRCDJHI-UHFFFAOYSA-N": "C2H2",
+          "canonical:KAKZBPTYRLMSJV-UHFFFAOYSA-N": "C4H6",
+          "canonical:MWWATHDPGQKSAR-UHFFFAOYSA-N": "C3H4",
+          "canonical:OKKJLVBELUTLKV-UHFFFAOYSA-N": "CH3OH",
+          "canonical:LFQSCWFLJHTTHZ-UHFFFAOYSA-N": "C2H5OH",
+          "canonical:IKHGUXGNUITLKF-UHFFFAOYSA-N": "C2H3OH_CH3CHO",
+          "canonical:OTMSDBZUPAUEDD-UHFFFAOYSA-N": "C2H6",
+          "canonical:ATUOYWHBWRKTHZ-UHFFFAOYSA-N": "C3H8"
+        },
+        "selections": [],
+        "photon_energy_eV": null,
+        "energy_column": null,
+        "reference_species_key": null,
+        "reference_mole_fraction": null,
+        "normalization_mode": "relative_sum",
+        "normalize": true,
+        "pics_curve_ids": {}
+      },
+      "lumped_groups": []
+    },
+    "isothermal": true
+  }
+}

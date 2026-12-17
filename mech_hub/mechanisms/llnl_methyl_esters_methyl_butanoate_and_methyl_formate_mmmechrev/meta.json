@@ -1,0 +1,139 @@
+{
+ "mech_id": "llnl_methyl_esters_methyl_butanoate_and_methyl_formate_mmmechrev",
+ "display_name": "methyl-butanoate-and-methyl-formate (mmmechrev) [LLNL]",
+ "source": "LLNL_Mechanisms",
+ "category": "methyl-esters",
+ "year": 0,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "LLNL_Mechanisms/library/methyl-esters/methyl-butanoate-and-methyl-formate/mmmechrev.txt",
+  "thermo": "LLNL_Mechanisms/library/methyl-esters/methyl-butanoate-and-methyl-formate/mmmbthermo.txt",
+  "transport": null,
+  "sha256": "58f697caac55b210026804e7f56d406dcb4839a1e0b9e9f08a720b16090ad3e5"
+ },
+ "source_url": "https://combustion.llnl.gov/sites/combustion/files/mmmechrev.txt",
+ "counts": {
+  "n_species": 193,
+  "n_reactions_chemkin": 925,
+  "n_reactions_cantera": 1672,
+  "n_species_cantera": 193
+ },
+ "elements": [
+  "h",
+  "c",
+  "o",
+  "n",
+  "ar"
+ ],
+ "fuels": [
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "methane",
+  "methanol",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 30,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 15,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 24,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 1,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 60,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 42,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 69,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 60,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 56,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 44,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 35,
+    "rx_fuel_reactant": 16,
+    "rx_fuel_product": 19,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 36,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 2,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 57,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 23,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 125,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 110,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "methyl-esters",
+  "year": 0,
+  "source_weight": 0.6666666666666666,
+  "has_thermo": true,
+  "has_transport": false,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 41,
+  "total_internal": 193,
+  "mapped_canonical": 37,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "ca10220d0a9a5739a9bf2f5a8e3c270b42f193be38b291a86dfeef39901b093b",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

@@ -1,0 +1,179 @@
+{
+ "mech_id": "galway_esters_methyl_butanoate_2008",
+ "display_name": "Methyl Butanoate 2008 [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Esters",
+ "year": 2008,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Esters/Methyl_Butanoate_2008/mb_cnf_08.dat",
+  "thermo": "Galway_Mechanisms/library/Esters/Methyl_Butanoate_2008/mb_cnf_08_thermo.dat",
+  "transport": "Galway_Mechanisms/library/Esters/Methyl_Butanoate_2008/mb_cnf_08_transport_revised.dat",
+  "sha256": "306fc8d609a0c23362737e5c9fc5b12f71a70dc150c3718fd53bb8f5c2e1fa8b"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/esters/mb_cnf_08.dat",
+ "counts": {
+  "n_species": 275,
+  "n_reactions_chemkin": 1549,
+  "n_reactions_cantera": 2891,
+  "n_species_cantera": 275
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR"
+ ],
+ "fuels": [
+  "butane",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "methyl_butanoate",
+  "propane",
+  "propene",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 47,
+    "rx_fuel_reactant": 47,
+    "rx_fuel_product": 0,
+    "specific_count": 24
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 98,
+    "rx_fuel_reactant": 77,
+    "rx_fuel_product": 21,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 15,
+    "rx_fuel_reactant": 12,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 39,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 20,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 33,
+    "rx_fuel_reactant": 30,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 73,
+    "rx_fuel_reactant": 22,
+    "rx_fuel_product": 51,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 112,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 95,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 40,
+    "rx_fuel_reactant": 40,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 94,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 77,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 54,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 33,
+    "specific_count": 0
+   },
+   "methyl_butanoate": {
+    "n_fuel_species": 1,
+    "rx_fuel": 50,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 43,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 70,
+    "rx_fuel_reactant": 38,
+    "rx_fuel_product": 32,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 179,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 156,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Esters",
+  "year": 2008,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 53,
+  "total_internal": 275,
+  "mapped_canonical": 45,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "eb7f94087df5f3fd463901df69d16c7d947e7602a1b6d2bdc4965add4319abc2",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

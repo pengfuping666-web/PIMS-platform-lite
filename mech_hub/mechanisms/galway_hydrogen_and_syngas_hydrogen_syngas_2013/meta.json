@@ -1,0 +1,85 @@
+{
+ "mech_id": "galway_hydrogen_and_syngas_hydrogen_syngas_2013",
+ "display_name": "Hydrogen Syngas (2013) [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "Hydrogen and Syngas",
+ "year": 2013,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/Hydrogen_and_Syngas/Hydrogen_Syngas_2013/h2_co_nuig_chem.inp",
+  "thermo": "Galway_Mechanisms/library/Hydrogen_and_Syngas/Hydrogen_Syngas_2013/h2_co_nuig_therm.dat",
+  "transport": "Galway_Mechanisms/library/Hydrogen_and_Syngas/Hydrogen_Syngas_2013/h2_co_nuig_tran.dat",
+  "sha256": "508fc2c22b64426ea8e4424059074be989b3898098276b776a668075a7e675de"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/mechanismdownloads/hydrogenandsyngas/h2_co_nuig_chem.inp",
+ "counts": {
+  "n_species": 15,
+  "n_reactions_chemkin": 48,
+  "n_reactions_cantera": 48,
+  "n_species_cantera": 15
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "hydrogen",
+  "syngas"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 8,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 18,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 7,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "Hydrogen and Syngas",
+  "year": 2013,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": false
+ },
+ "species_map_coverage": {
+  "mapped_internal": 14,
+  "total_internal": 15,
+  "mapped_canonical": 14,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "4341df5904a7ba2872dba200efad27afc2d0d2a2bb330f9b887ffc6bd8df1398",
+  "on_demand": false,
+  "error": null,
+  "repair": "",
+  "dropped_reactions": []
+ },
+ "duplicates": []
+}

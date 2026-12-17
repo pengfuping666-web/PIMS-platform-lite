@@ -1,0 +1,117 @@
+{
+ "canonical_to_internal": {
+  "OTMSDBZUPAUEDD-UHFFFAOYSA-N": [
+   "C2H6"
+  ],
+  "SWQJXJOGLNCZEY-UHFFFAOYSA-N": [
+   "HE"
+  ],
+  "UFHFLCQGNIYNRP-UHFFFAOYSA-N": [
+   "H2"
+  ],
+  "YZCKVEUIGOORGS-UHFFFAOYSA-N": [
+   "H"
+  ],
+  "MYMOFIZGZYHOMD-UHFFFAOYSA-N": [
+   "O2"
+  ],
+  "QVGXLLKOCUKJST-UHFFFAOYSA-N": [
+   "O"
+  ],
+  "TUJKJAMUKRIRHC-UHFFFAOYSA-N": [
+   "OH"
+  ],
+  "XLYOFNOQVPJJNP-UHFFFAOYSA-N": [
+   "H2O"
+  ],
+  "IJGRMHOSHXDMSA-UHFFFAOYSA-N": [
+   "N2"
+  ],
+  "XKRFYHLGVUSROY-UHFFFAOYSA-N": [
+   "AR"
+  ],
+  "CURLTUGMZLYLDI-UHFFFAOYSA-N": [
+   "CO2"
+  ],
+  "UGFAIRIUMAVXCW-UHFFFAOYSA-N": [
+   "CO"
+  ],
+  "VNWKTOKETHGBQD-UHFFFAOYSA-N": [
+   "CH4"
+  ],
+  "MHAJPDPJQMAIIY-UHFFFAOYSA-N": [
+   "H2O2"
+  ],
+  "OUUQCZGPVNCOIJ-UHFFFAOYSA-N": [
+   "HO2"
+  ],
+  "QGZKDVFQNNGYKY-UHFFFAOYSA-N": [
+   "NH3"
+  ],
+  "JCXJVPUVTGWSNB-UHFFFAOYSA-N": [
+   "NO2"
+  ],
+  "ODUCDPQEXGNKDN-UHFFFAOYSA-N": [
+   "NO"
+  ],
+  "GQPLMRYTRLFLPF-UHFFFAOYSA-N": [
+   "N2O"
+  ]
+ },
+ "internal_to_canonical": {
+  "C2H6": "OTMSDBZUPAUEDD-UHFFFAOYSA-N",
+  "HE": "SWQJXJOGLNCZEY-UHFFFAOYSA-N",
+  "H2": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+  "H": "YZCKVEUIGOORGS-UHFFFAOYSA-N",
+  "O2": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+  "O": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+  "OH": "TUJKJAMUKRIRHC-UHFFFAOYSA-N",
+  "H2O": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+  "N2": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+  "AR": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+  "CO2": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+  "CO": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+  "CH4": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+  "H2O2": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+  "HO2": "OUUQCZGPVNCOIJ-UHFFFAOYSA-N",
+  "NH3": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+  "NO2": "JCXJVPUVTGWSNB-UHFFFAOYSA-N",
+  "NO": "ODUCDPQEXGNKDN-UHFFFAOYSA-N",
+  "N2O": "GQPLMRYTRLFLPF-UHFFFAOYSA-N"
+ },
+ "coverage": {
+  "mapped_internal": 19,
+  "total_internal": 43,
+  "mapped_canonical": 19,
+  "total_canonical": 76
+ },
+ "unmapped_count": 24,
+ "unmapped_sample": [
+  "OHV",
+  "NH2",
+  "HONO",
+  "HNO2",
+  "NH",
+  "N",
+  "HNO",
+  "H2NO",
+  "HNOH",
+  "NNH",
+  "N2H2",
+  "H2NN",
+  "N2H3",
+  "N2H4",
+  "NO3",
+  "HON",
+  "HONO2",
+  "NH2OH",
+  "H2NNO2",
+  "T-HNN(O)OH",
+  "C-HNN(O)OH",
+  "T-ONNH",
+  "C-ONNH",
+  "ONHN"
+ ],
+ "mechanism_id": "respecth_ammonia_c3mechv4_0_1_2026",
+ "canonical_species_file": "../../species_canonical.json"
+}

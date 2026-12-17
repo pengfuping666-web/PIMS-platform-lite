@@ -1,0 +1,804 @@
+generator: ck2yaml
+input-files: [chem.cnt.inp, therm.cnt.inp, tran.cnt.dat]
+cantera-version: 2.6.0
+date: Mon, 03 Jul 2023 14:08:14 +0200
+
+units: {length: cm, time: s, quantity: mol, activation-energy: K}
+
+phases:
+- name: gas
+  thermo: ideal-gas
+  elements: [Ar, C, H, N, O]
+  species: [AR, C, CH, CH2O, CH2OH, CH3, CH3O, CH3O2, CH3OH, CH4, CO, CO2,
+    H, H2, H2O, H2O2, HCO, HCOH, HCOOH, HO2, N2, O, O2, OH]
+  kinetics: gas
+  transport: mixture-averaged
+  state: {T: 300.0, P: 1 atm}
+
+species:
+- name: AR
+  composition: {Ar: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 5000.0]
+    data:
+    - [2.5, 0.0, 0.0, 0.0, 0.0, -745.375, 4.36600065]
+  transport:
+    model: gas
+    geometry: atom
+    well-depth: 136.5
+    diameter: 3.33
+- name: C
+  composition: {C: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [2.498584, 8.085776e-05, -2.697697e-07, 3.040729e-10, -1.1066518e-13,
+      8.545878e+04, 4.753459]
+    - [2.602087, -1.787081e-04, 9.087041e-08, -1.1499333e-11, 3.310844e-16,
+      8.542154e+04, 4.195177]
+  transport:
+    model: gas
+    geometry: atom
+    well-depth: 71.4
+    diameter: 3.298
+- name: CH
+  composition: {C: 1, H: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [3.200202, 2.072875e-03, -5.134431e-06, 5.73389e-09, -1.955533e-12,
+      7.045259e+04, 3.33158]
+    - [2.196223, 2.340381e-03, -7.058201e-07, 9.007582e-11, -3.85504e-15,
+      7.086723e+04, 9.178373]
+  transport:
+    model: gas
+    geometry: linear
+    well-depth: 80.0
+    diameter: 2.75
+- name: CH2O
+  composition: {C: 1, H: 2, O: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [1.65273118, 0.0126314387, -1.88816848e-05, 2.05003143e-08, -8.41323712e-12,
+      -1.48654043e+04, 13.7848196]
+    - [2.99560618, 6.68132119e-03, -2.62895469e-06, 4.73715289e-10, -3.21251747e-14,
+      -1.53203691e+04, 6.91257238]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 498.0
+    diameter: 3.59
+    rotational-relaxation: 2.0
+- name: CH2OH
+  composition: {C: 1, H: 3, O: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [250.0, 1000.0, 5000.0]
+    data:
+    - [2.86262846, 0.0100152725, -5.28543581e-07, -5.13853982e-09, 2.24604103e-12,
+      -3349.67871, 10.3979378]
+    - [6.32752037, 3.60827078e-03, -3.20154726e-07, -1.93874999e-10, 3.50970473e-14,
+      -4474.50928, -8.32936573]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 417.0
+    diameter: 3.69
+    dipole: 1.7
+    rotational-relaxation: 2.0
+- name: CH3
+  composition: {C: 1, H: 3}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [2.43044281, 0.0111240987, -1.68022034e-05, 1.62182872e-08, -5.86495262e-12,
+      1.64237813e+04, 6.78979397]
+    - [2.8440516, 6.1379741e-03, -2.23034522e-06, 3.7851608e-10, -2.45215903e-14,
+      1.64378086e+04, 5.45269728]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 144.0
+    diameter: 3.8
+- name: CH3O
+  composition: {C: 1, H: 3, O: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [2.10620403, 7.21659511e-03, 5.33847197e-06, -7.37763628e-09, 2.07561052e-12,
+      978.601074, 13.1521769]
+    - [3.77079964, 7.87149742e-03, -2.65638391e-06, 3.94443145e-10, -2.11261638e-14,
+      127.83252, 2.92957497]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 417.0
+    diameter: 3.69
+    dipole: 1.7
+    rotational-relaxation: 2.0
+- name: CH3O2
+  composition: {C: 1, H: 3, O: 2}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 1500.0]
+    data:
+    - [2.6933016, 0.015387384, -2.1002735e-06, -7.4621337e-09, 3.8470957e-12,
+      1272.6113, 12.394253]
+    - [7.3768657, 4.1037921e-03, 1.4735506e-06, -1.0774421e-11, -5.7805915e-13,
+      61.759945, -11.839478]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 481.8
+    diameter: 3.626
+    rotational-relaxation: 1.0
+- name: CH3OH
+  composition: {C: 1, H: 4, O: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [2.66011524, 7.34150782e-03, 7.17005059e-06, -8.79319373e-09, 2.39057038e-12,
+      -2.53534844e+04, 11.2326307]
+    - [4.02906132, 9.37659293e-03, -3.05025424e-06, 4.35879333e-10, -2.22472323e-14,
+      -2.61579102e+04, 2.37819576]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 481.8
+    diameter: 3.626
+    rotational-relaxation: 1.0
+- name: CH4
+  composition: {C: 1, H: 4}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [0.778741479, 0.0174766835, -2.78340904e-05, 3.04970804e-08, -1.22393068e-11,
+      -9825.22852, 13.7221947]
+    - [1.68347883, 0.0102372356, -3.87512864e-06, 6.78558487e-10, -4.50342312e-14,
+      -1.00807871e+04, 9.62339497]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 141.4
+    diameter: 3.746
+    polarizability: 2.6
+    rotational-relaxation: 13.0
+- name: CO
+  composition: {C: 1, O: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [3.26245165, 1.51194085e-03, -3.88175522e-06, 5.58194424e-09, -2.47495123e-12,
+      -1.43105391e+04, 4.84889698]
+    - [3.02507806, 1.44268852e-03, -5.63082779e-07, 1.01858133e-10, -6.91095156e-15,
+      -1.42683496e+04, 6.10821772]
+  transport:
+    model: gas
+    geometry: linear
+    well-depth: 98.1
+    diameter: 3.65
+    polarizability: 1.95
+    rotational-relaxation: 1.8
+- name: CO2
+  composition: {C: 1, O: 2}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [2.27572465, 9.92207229e-03, -1.04091132e-05, 6.86668678e-09, -2.11728009e-12,
+      -4.83731406e+04, 10.188488]
+    - [4.45362282, 3.14016873e-03, -1.27841054e-06, 2.39399667e-10, -1.66903319e-14,
+      -4.89669609e+04, -0.955395877]
+  transport:
+    model: gas
+    geometry: linear
+    well-depth: 244.0
+    diameter: 3.763
+    polarizability: 2.65
+    rotational-relaxation: 2.1
+- name: H
+  composition: {H: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [2.5, 0.0, 0.0, 0.0, 0.0, 2.5471627e+04, -0.460117608]
+    - [2.5, 0.0, 0.0, 0.0, 0.0, 2.5471627e+04, -0.460117638]
+  transport:
+    model: gas
+    geometry: atom
+    well-depth: 145.0
+    diameter: 2.05
+- name: H2
+  composition: {H: 2}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [3.29812431, 8.24944174e-04, -8.14301529e-07, -9.47543433e-11, 4.13487224e-13,
+      -1012.52087, -3.29409409]
+    - [2.99142337, 7.00064411e-04, -5.63382869e-08, -9.23157818e-12, 1.58275179e-15,
+      -835.033997, -1.35511017]
+  transport:
+    model: gas
+    geometry: linear
+    well-depth: 38.0
+    diameter: 2.92
+    polarizability: 0.79
+    rotational-relaxation: 280.0
+- name: H2O
+  composition: {H: 2, O: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [3.38684249, 3.47498246e-03, -6.35469633e-06, 6.96858127e-09, -2.50658847e-12,
+      -3.02081133e+04, 2.59023285]
+    - [2.67214561, 3.05629289e-03, -8.73026011e-07, 1.20099639e-10, -6.39161787e-15,
+      -2.9899209e+04, 6.86281681]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 572.4
+    diameter: 2.605
+    dipole: 1.844
+    rotational-relaxation: 4.0
+- name: H2O2
+  composition: {H: 2, O: 2}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [3.38875365, 6.56922581e-03, -1.48501258e-07, -4.62580552e-09, 2.47151475e-12,
+      -1.76631465e+04, 6.7853632]
+    - [4.57316685, 4.33613639e-03, -1.47468882e-06, 2.34890357e-10, -1.43165356e-14,
+      -1.80069609e+04, 0.501136959]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 107.4
+    diameter: 3.458
+    rotational-relaxation: 3.8
+- name: HCO
+  composition: {C: 1, H: 1, O: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [3.8840192, -8.2974448e-04, 7.7900809e-06, -7.0616962e-09, 1.997173e-12,
+      4056.386, 4.8354133]
+    - [3.4738348, 3.4370227e-03, -1.3632664e-06, 2.4928645e-10, -1.7044331e-14,
+      3959.4005, 6.045334]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 498.0
+    diameter: 3.59
+- name: HCOH
+  composition: {C: 1, H: 2, O: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1398.0, 5000.0]
+    data:
+    - [-2.82157421, 0.0357331702, -3.8086158e-05, 1.86205951e-08, -3.45957838e-12,
+      1.12956672e+04, 34.8487757]
+    - [9.18749272, 1.52011152e-03, -6.27603516e-07, 1.09727989e-10, -6.89655128e-15,
+      7813.64593, -27.3434214]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 498.0
+    diameter: 3.59
+    rotational-relaxation: 1.0
+- name: HCOOH
+  composition: {C: 1, H: 2, O: 2}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1500.0, 4000.0]
+    data:
+    - [0.9326031, 0.01891002, -1.554964e-05, 7.290031e-09, -1.483695e-12,
+      -4.760071e+04, 19.50653]
+    - [7.959698, 3.024532e-03, -3.434242e-07, -1.326767e-10, 2.52024e-14,
+      -5.027445e+04, -18.72208]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 436.0
+    diameter: 3.97
+    rotational-relaxation: 2.0
+- name: HO2
+  composition: {H: 1, O: 2}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [2.979963, 4.996697e-03, -3.790997e-06, 2.354192e-09, -8.089024e-13,
+      176.2273, 9.222724]
+    - [4.072191, 2.131296e-03, -5.308145e-07, 6.112269e-11, -2.841164e-15,
+      -157.9724, 3.476029]
+  transport:
+    model: gas
+    geometry: nonlinear
+    well-depth: 107.4
+    diameter: 3.458
+    rotational-relaxation: 1.0
+- name: N2
+  composition: {N: 2}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [3.29868, 1.40824e-03, -3.96322e-06, 5.64151e-09, -2.44485e-12, -1020.9,
+      3.95]
+    - [2.92664, 1.48798e-03, -5.6848e-07, 1.0097e-10, -6.75e-15, -922.8,
+      5.981]
+  transport:
+    model: gas
+    geometry: linear
+    well-depth: 97.53
+    diameter: 3.621
+    polarizability: 1.76
+    rotational-relaxation: 4.0
+- name: O
+  composition: {O: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [2.94642878, -1.63816649e-03, 2.4210317e-06, -1.60284319e-09, 3.89069636e-13,
+      2.91476445e+04, 2.96399498]
+    - [2.54205966, -2.75506191e-05, -3.10280335e-09, 4.55106742e-12, -4.3680515e-16,
+      2.92308027e+04, 4.92030811]
+  transport:
+    model: gas
+    geometry: atom
+    well-depth: 80.0
+    diameter: 2.75
+- name: O2
+  composition: {O: 2}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [3.2129364, 1.12748635e-03, -5.75615047e-07, 1.31387723e-09, -8.76855392e-13,
+      -1005.24902, 6.03473759]
+    - [3.69757819, 6.13519689e-04, -1.25884199e-07, 1.77528148e-11, -1.13643531e-15,
+      -1233.93018, 3.18916559]
+  transport:
+    model: gas
+    geometry: linear
+    well-depth: 107.4
+    diameter: 3.458
+    polarizability: 1.6
+    rotational-relaxation: 3.8
+- name: OH
+  composition: {H: 1, O: 1}
+  thermo:
+    model: NASA7
+    temperature-ranges: [300.0, 1000.0, 5000.0]
+    data:
+    - [3.63726592, 1.85091049e-04, -1.67616463e-06, 2.38720266e-09, -8.43144185e-13,
+      3606.78174, 1.35886049]
+    - [2.88273048, 1.01397431e-03, -2.27687707e-07, 2.1746837e-11, -5.12630534e-16,
+      3886.88794, 5.59571219]
+  transport:
+    model: gas
+    geometry: linear
+    well-depth: 80.0
+    diameter: 2.75
+
+reactions:
+- equation: H + O2 <=> OH + O  # Reaction 1
+  rate-constant: {A: 1.9e+14, b: 0.0, Ea: 8461.0}
+  note: R0001
+- equation: 2 H + M <=> H2 + M  # Reaction 2
+  type: three-body
+  rate-constant: {A: 1.0e+18, b: -1.0, Ea: 0.0}
+  efficiencies: {AR: 0.63, H2O: 0.0, H2: 0.0}
+  note: R0002
+- equation: 2 O + M <=> O2 + M  # Reaction 3
+  type: three-body
+  rate-constant: {A: 1.2e+17, b: -1.0, Ea: 0.0}
+  efficiencies: {H2O: 15.4, CO: 1.75, CO2: 3.6, CH4: 2.0, H2: 2.4, AR: 0.84}
+  note: R0003
+- equation: O + H + M <=> OH + M  # Reaction 4
+  type: three-body
+  rate-constant: {A: 5.0e+17, b: -1.0, Ea: 0.0}
+  efficiencies: {AR: 0.7}
+  note: R0004
+- equation: H2 + O2 <=> 2 OH  # Reaction 5
+  rate-constant: {A: 1.7e+13, b: 0.0, Ea: 2.40463e+04}
+  note: R0005
+- equation: O + H2 <=> OH + H  # Reaction 6
+  rate-constant: {A: 3.87e+04, b: 2.7, Ea: 3150.48}
+  note: R0006
+- equation: H + O2 + M <=> HO2 + M  # Reaction 7
+  type: three-body
+  rate-constant: {A: 2.8e+18, b: -0.9, Ea: 0.0}
+  efficiencies: {CO: 0.75, CO2: 1.5}
+  note: R0007
+- equation: H + OH + M <=> H2O + M  # Reaction 8
+  type: three-body
+  rate-constant: {A: 2.2e+22, b: -2.0, Ea: 0.0}
+  efficiencies: {H2O: 3.65, CH4: 2.0, H2: 0.73}
+  note: R0008
+- equation: H2 + OH <=> H2O + H  # Reaction 9
+  rate-constant: {A: 2.161e+08, b: 1.51, Ea: 1726.22}
+  note: R0009
+- equation: 2 OH <=> O + H2O  # Reaction 10
+  rate-constant: {A: 3.57e+04, b: 2.4, Ea: -1061.9}
+  note: R0010
+- equation: HO2 + H <=> O2 + H2  # Reaction 11
+  rate-constant: {A: 1.66e+13, b: 0.0, Ea: 412.68}
+  note: R0011
+- equation: HO2 + H <=> 2 OH  # Reaction 12
+  rate-constant: {A: 7.08e+13, b: 0.0, Ea: 150.98}
+  note: R0012
+- equation: H + HO2 <=> H2O + O  # Reaction 13
+  rate-constant: {A: 3.01e+13, b: 0.0, Ea: 866.13}
+  note: R0013
+- equation: 2 H + H2 <=> 2 H2  # Reaction 14
+  rate-constant: {A: 9.0e+16, b: -0.6, Ea: 0.0}
+  note: R0014
+- equation: 2 H + H2O <=> H2 + H2O  # Reaction 15
+  rate-constant: {A: 6.0e+19, b: -1.3, Ea: 0.0}
+  note: R0015
+- equation: 2 H + CO2 <=> H2 + CO2  # Reaction 16
+  rate-constant: {A: 5.5e+20, b: -2.0, Ea: 0.0}
+  note: R0016
+- equation: H + 2 O2 <=> HO2 + O2  # Reaction 17
+  rate-constant: {A: 3.0e+20, b: -1.7, Ea: 0.0}
+  note: R0017
+- equation: H + O2 + H2O <=> HO2 + H2O  # Reaction 18
+  rate-constant: {A: 1.65e+19, b: -0.8, Ea: 0.0}
+  note: R0018
+- equation: H + O2 + AR <=> HO2 + AR  # Reaction 19
+  rate-constant: {A: 7.0e+17, b: -0.8, Ea: 0.0}
+  note: R0019
+- equation: O + OH + M <=> HO2 + M  # Reaction 20
+  type: three-body
+  rate-constant: {A: 1.0e+17, b: 0.0, Ea: 0.0}
+  note: R0020
+- equation: 2 OH (+M) <=> H2O2 (+M)  # Reaction 21
+  type: falloff
+  low-P-rate-constant: {A: 2.211e+19, b: -0.76, Ea: 0.0}
+  high-P-rate-constant: {A: 7.22e+13, b: -0.4, Ea: 0.0}
+  Troe: {A: 0.5, T3: 1.0e+08, T1: 1.0e-06}
+  efficiencies: {H2O: 16.25, CO: 1.87, CO2: 3.75, CH4: 16.25, H2: 2.5}
+  note: R0021
+- equation: C + O2 <=> CO + O  # Reaction 22
+  rate-constant: {A: 2.0e+13, b: 0.0, Ea: 0.0}
+  note: R0022
+- equation: HO2 + OH <=> H2O + O2  # Reaction 23
+  rate-constant: {A: 2.89e+13, b: 0.0, Ea: -250.13}
+  note: R0023
+- equation: HO2 + O <=> OH + O2  # Reaction 24
+  rate-constant: {A: 1.81e+13, b: 0.0, Ea: -199.8}
+  note: R0024
+- equation: 2 HO2 <=> H2O2 + O2  # Reaction 25
+  duplicate: true
+  rate-constant: {A: 4.2e+14, b: 0.0, Ea: 6030.2}
+  note: R0025
+- equation: 2 HO2 <=> H2O2 + O2  # Reaction 26
+  duplicate: true
+  rate-constant: {A: 1.3e+11, b: 0.0, Ea: -820.33}
+  note: R0026
+- equation: H2O2 + OH <=> HO2 + H2O  # Reaction 27
+  duplicate: true
+  rate-constant: {A: 5.8e+14, b: 0.0, Ea: 4809.76}
+  note: R0027
+- equation: H2O2 + OH <=> HO2 + H2O  # Reaction 28
+  duplicate: true
+  rate-constant: {A: 1.75e+12, b: 0.0, Ea: 161.05}
+  note: R0028
+- equation: H2O2 + H <=> HO2 + H2  # Reaction 29
+  rate-constant: {A: 1.7e+12, b: 0.0, Ea: 1887.27}
+  note: R0029
+- equation: H2O2 + H <=> H2O + OH  # Reaction 30
+  rate-constant: {A: 1.017e+13, b: 0.0, Ea: 1806.74}
+  note: R0030
+- equation: H2O2 + O <=> OH + HO2  # Reaction 31
+  rate-constant: {A: 9.63e+06, b: 2.0, Ea: 2013.09}
+  note: R0031
+- equation: H2O2 + O <=> O2 + H2O  # Reaction 32
+  rate-constant: {A: 9.55e+06, b: 2.0, Ea: 1997.99}
+  note: R0032
+- equation: C + OH <=> CO + H  # Reaction 33
+  rate-constant: {A: 5.0e+13, b: 0.0, Ea: 0.0}
+  note: R0033
+- equation: CO + HO2 <=> CO2 + OH  # Reaction 34
+  rate-constant: {A: 3.01e+13, b: 0.0, Ea: 1.157524e+04}
+  note: R0034
+- equation: CO + OH <=> CO2 + H  # Reaction 35
+  rate-constant: {A: 4.76e+07, b: 1.228, Ea: 35.23}
+  note: R0035
+- equation: CO + O (+M) <=> CO2 (+M)  # Reaction 36
+  type: falloff
+  low-P-rate-constant: {A: 1.55e+24, b: 22.79, Ea: 2108.7}
+  high-P-rate-constant: {A: 1.8e+10, b: 0.0, Ea: 1197.79}
+  efficiencies: {H2O: 12.0, CO: 1.9, CO2: 3.8, H2: 2.5}
+  note: R0036
+- equation: CO + O2 <=> CO2 + O  # Reaction 37
+  rate-constant: {A: 2.529e+12, b: 0.0, Ea: 2.407996e+04}
+  note: R0037
+- equation: HCO + M <=> H + CO + M  # Reaction 38
+  type: three-body
+  rate-constant: {A: 4.75e+11, b: 0.7, Ea: 7498.74}
+  efficiencies: {CO: 1.9}
+  note: R0038
+- equation: HCO + OH <=> CO + H2O  # Reaction 39
+  rate-constant: {A: 1.0e+14, b: 0.0, Ea: 0.0}
+  note: R0039
+- equation: HCO + O <=> CO + OH  # Reaction 40
+  rate-constant: {A: 3.0e+13, b: 0.0, Ea: 0.0}
+  note: R0040
+- equation: HCO + O <=> CO2 + H  # Reaction 41
+  rate-constant: {A: 3.0e+13, b: 0.0, Ea: 0.0}
+  note: R0041
+- equation: HCO + H <=> CO + H2  # Reaction 42
+  rate-constant: {A: 7.224e+13, b: 0.0, Ea: 0.0}
+  note: R0042
+- equation: HCO + O2 <=> CO + HO2  # Reaction 43
+  rate-constant: {A: 1.35e+13, b: 0.0, Ea: 201.31}
+  note: R0043
+- equation: HCO + CH3 <=> CO + CH4  # Reaction 44
+  rate-constant: {A: 1.2e+14, b: 0.0, Ea: 0.0}
+  note: R0044
+- equation: HCO + HO2 <=> CO2 + OH + H  # Reaction 45
+  rate-constant: {A: 3.0e+13, b: 0.0, Ea: 0.0}
+  note: R0045
+- equation: 2 HCO <=> CH2O + CO  # Reaction 46
+  rate-constant: {A: 3.0e+13, b: 0.0, Ea: 0.0}
+  note: R0046
+- equation: 2 HCO <=> H2 + 2 CO  # Reaction 47
+  rate-constant: {A: 3.0e+12, b: 0.0, Ea: 0.0}
+  note: R0047
+- equation: CH4 + O <=> CH3 + OH  # Reaction 48
+  rate-constant: {A: 1.62e+06, b: 2.3, Ea: 3570.21}
+  note: R0048
+- equation: CH4 (+M) <=> CH3 + H (+M)  # Reaction 49
+  type: falloff
+  low-P-rate-constant: {A: 4.515e+17, b: 0.0, Ea: 4.5705e+04}
+  high-P-rate-constant: {A: 2.4e+16, b: 0.0, Ea: 5.280322e+04}
+  Troe: {A: 0.64, T3: 1.0e-15, T1: 3200.0, T2: 1.21e+04}
+  note: R0049
+- equation: CH4 <=> CH3 + H  # Reaction 50
+  rate-constant: {A: 4.523e+17, b: 0.0, Ea: 4.575193e+04}
+  note: R0050
+- equation: CH4 + HO2 <=> CH3 + H2O2  # Reaction 51
+  rate-constant: {A: 1.81e+11, b: 0.0, Ea: 9360.85}
+  note: R0051
+- equation: CH4 + H <=> CH3 + H2  # Reaction 52
+  rate-constant: {A: 5.47e+07, b: 2.0, Ea: 5636.64}
+  note: R0052
+- equation: CH3 + HO2 <=> CH4 + O2  # Reaction 53
+  rate-constant: {A: 3.16e+12, b: 0.0, Ea: 0.0}
+  note: R0053
+- equation: CH3 + OH (+M) <=> CH3O + H (+M)  # Reaction 54
+  type: falloff
+  low-P-rate-constant: {A: 1.713e+18, b: -0.02, Ea: 6584.3}
+  high-P-rate-constant: {A: 9.95e+14, b: -0.82, Ea: 8491.19}
+  efficiencies: {H2O: 16.0, CO2: 3.75, CO: 1.87, H2: 2.5, CH4: 16.0}
+  note: R0054
+- equation: CH3 + OH (+M) <=> CH2O + H2 (+M)  # Reaction 55
+  type: falloff
+  low-P-rate-constant: {A: 7.801e+16, b: -0.03, Ea: 4421.7}
+  high-P-rate-constant: {A: 7.39e+14, b: -1.13, Ea: 7323.1}
+  efficiencies: {H2O: 16.0, CO2: 3.75, CO: 1.87, H2: 2.5, CH4: 16.0}
+  note: R0055
+- equation: CH3 + OH <=> HCOH + H2  # Reaction 56
+  rate-constant: {A: 1.0e+10, b: 0.0, Ea: -208.86}
+  note: R0056
+- equation: CH3 + O2 <=> CH3O2  # Reaction 57
+  rate-constant: {A: 9.03e+58, b: -15.0, Ea: 8567.19}
+  note: R0057
+- equation: CH3 + O <=> HCO + H2  # Reaction 58
+  rate-constant: {A: 1.26e+13, b: 0.0, Ea: 0.0}
+  note: R0058
+- equation: CH3 + O <=> CH3O  # Reaction 59
+  rate-constant: {A: 1.78e+14, b: -2.1, Ea: 303.47}
+  note: R0059
+- equation: CH3 + HO2 <=> CH3O + OH  # Reaction 60
+  rate-constant: {A: 2.41e+10, b: 0.8, Ea: -1172.62}
+  note: R0060
+- equation: CH3 + OH <=> CH2OH + H  # Reaction 61
+  rate-constant: {A: 1.99e+19, b: -1.7, Ea: 5615.0}
+  note: R0061
+- equation: CH3 + OH <=> CH2O + H2  # Reaction 62
+  rate-constant: {A: 4.17e+10, b: -0.03, Ea: 4421.74}
+  note: R0062
+- equation: CH3O + H <=> CH3 + OH  # Reaction 63
+  rate-constant: {A: 3.2e+13, b: 0.0, Ea: 0.0}
+  note: R0063
+- equation: CH3 + O <=> CH2O + H  # Reaction 64
+  rate-constant: {A: 8.432e+13, b: 0.0, Ea: 0.0}
+  note: R0064
+- equation: CH3 + O2 <=> O + CH3O  # Reaction 65
+  rate-constant: {A: 1.99e+18, b: -1.6, Ea: 1.469552e+04}
+  note: R0065
+- equation: CH3 + CH3O <=> CH4 + CH2O  # Reaction 66
+  rate-constant: {A: 2.409e+13, b: 0.0, Ea: 0.0}
+  note: R0066
+- equation: CH3 + CH2OH <=> CH4 + CH2O  # Reaction 67
+  rate-constant: {A: 2.41e+12, b: 0.0, Ea: 0.0}
+  note: R0067
+- equation: CH3O + H <=> CH2OH + H  # Reaction 68
+  rate-constant: {A: 3.4e+06, b: 1.6, Ea: 0.0}
+  note: R0068
+- equation: CH3O + H (+M) <=> CH3OH (+M)  # Reaction 69
+  type: falloff
+  low-P-rate-constant: {A: 8.6e+28, b: -4.0, Ea: 1522.4}
+  high-P-rate-constant: {A: 5.0e+13, b: 0.0, Ea: 0.0}
+  Troe: {A: 0.8902, T3: 144.0, T1: 2840.0, T2: 4.56e+04}
+  efficiencies: {CO: 1.5, CO2: 2.0, H2O: 6.0, H2: 2.0, CH4: 2.0}
+  note: R0069
+- equation: CH3O + M <=> CH2O + H + M  # Reaction 70
+  type: three-body
+  rate-constant: {A: 8.3e+17, b: -1.2, Ea: 7800.7}
+  efficiencies: {H2O: 5.0}
+  note: R0070
+- equation: CH3O + HO2 <=> CH2O + H2O2  # Reaction 71
+  rate-constant: {A: 3.011e+11, b: 0.0, Ea: 0.0}
+  note: R0071
+- equation: CH3O + O <=> CH2O + OH  # Reaction 72
+  rate-constant: {A: 6.0e+12, b: 0.0, Ea: 0.0}
+  note: R0072
+- equation: CH3O + H <=> CH2O + H2  # Reaction 73
+  rate-constant: {A: 1.987e+13, b: 0.0, Ea: 0.0}
+  note: R0073
+- equation: CH3O + O2 <=> CH2O + HO2  # Reaction 74
+  rate-constant: {A: 2.168e+10, b: 0.0, Ea: 881.28}
+  note: R0074
+- equation: CH3O + CH2O <=> CH3OH + HCO  # Reaction 75
+  rate-constant: {A: 1.017e+11, b: 0.0, Ea: 1501.36}
+  note: R0075
+- equation: CH3O + CO <=> CH3 + CO2  # Reaction 76
+  rate-constant: {A: 1.572e+13, b: 0.0, Ea: 5946.0}
+  note: R0076
+- equation: CH3O + HCO <=> CH3OH + CO  # Reaction 77
+  rate-constant: {A: 9.034e+13, b: 0.0, Ea: 0.0}
+  note: R0077
+- equation: CH2O + M <=> HCO + H + M  # Reaction 78
+  type: three-body
+  rate-constant: {A: 1.26e+16, b: 0.0, Ea: 3.920383e+04}
+  efficiencies: {H2O: 16.25, CO: 1.87, CO2: 3.75, CH4: 16.25, H2: 2.5}
+  note: R0078
+- equation: CH2O + M <=> CO + H2 + M  # Reaction 79
+  type: three-body
+  rate-constant: {A: 2.8e+15, b: 0.0, Ea: 3.210871e+04}
+  efficiencies: {H2O: 16.25, CO: 1.87, CO2: 3.75, CH4: 16.25, H2: 2.5}
+  note: R0079
+- equation: CH2O + HO2 <=> HCO + H2O2  # Reaction 80
+  rate-constant: {A: 1.0e+12, b: 0.0, Ea: 4026.17}
+  note: R0080
+- equation: CH2O + OH <=> HCO + H2O  # Reaction 81
+  rate-constant: {A: 3.43e+09, b: 1.18, Ea: -224.96}
+  note: R0081
+- equation: CH2O + O <=> HCO + OH  # Reaction 82
+  rate-constant: {A: 1.807e+13, b: 0.0, Ea: 1554.1}
+  note: R0082
+- equation: CH2O + H <=> HCO + H2  # Reaction 83
+  rate-constant: {A: 2.3e+10, b: 1.05, Ea: 1648.21}
+  note: R0083
+- equation: CH2O + O2 <=> HCO + HO2  # Reaction 84
+  rate-constant: {A: 6.023e+13, b: 0.0, Ea: 2.048304e+04}
+  note: R0084
+- equation: CH2O + CH3 <=> HCO + CH4  # Reaction 85
+  rate-constant: {A: 4.089e+12, b: 0.0, Ea: 4454.76}
+  note: R0085
+- equation: CH3OH + OH <=> CH3O + H2O  # Reaction 86
+  rate-constant: {A: 1.0e+06, b: 2.1, Ea: 249.97}
+  note: R0086
+- equation: CH3OH + O <=> CH2OH + OH  # Reaction 87
+  rate-constant: {A: 1.63e+13, b: 0.0, Ea: 2531.45}
+  note: R0087
+- equation: CH3OH + HO2 <=> CH2OH + H2O2  # Reaction 88
+  rate-constant: {A: 9.64e+10, b: 0.0, Ea: 6336.64}
+  note: R0088
+- equation: CH3OH + OH <=> CH2OH + H2O  # Reaction 89
+  rate-constant: {A: 1.44e+06, b: 2.0, Ea: -422.75}
+  note: R0089
+- equation: CH3OH + H <=> CH2OH + H2  # Reaction 90
+  rate-constant: {A: 1.7e+07, b: 2.1, Ea: 2450.93}
+  note: R0090
+- equation: 2 CH3O <=> CH3OH + CH2O  # Reaction 91
+  rate-constant: {A: 6.023e+13, b: 0.0, Ea: 0.0}
+  note: R0091
+- equation: CH3OH + CH3 <=> CH2OH + CH4  # Reaction 92
+  rate-constant: {A: 3.0e+07, b: 1.5, Ea: 5002.52}
+  note: R0092
+- equation: CH3OH + CH3 <=> CH3O + CH4  # Reaction 93
+  rate-constant: {A: 1.0e+07, b: 1.5, Ea: 5002.52}
+  note: R0093
+- equation: CH3OH (+M) <=> CH2OH + H (+M)  # Reaction 94
+  type: falloff
+  low-P-rate-constant: {A: 2.34e+40, b: -6.33, Ea: 5.1887e+04}
+  high-P-rate-constant: {A: 2.69e+16, b: -0.1, Ea: 4.979366e+04}
+  Troe: {A: 0.773, T3: 693.0, T1: 5330.0, T2: 1.0e-10}
+  note: R0094
+- equation: CH3OH + H <=> CH3O + H2  # Reaction 95
+  rate-constant: {A: 3.6e+12, b: 0.0, Ea: 3067.44}
+  note: R0095
+- equation: CH3OH + O2 <=> CH2OH + HO2  # Reaction 96
+  rate-constant: {A: 2.05e+13, b: 0.0, Ea: 2.259688e+04}
+  note: R0096
+- equation: CH3OH + HCO <=> CH2OH + CH2O  # Reaction 97
+  rate-constant: {A: 9630.0, b: 2.9, Ea: 6597.89}
+  note: R0097
+- equation: CH3OH + CH3O <=> CH3OH + CH2OH  # Reaction 98
+  rate-constant: {A: 3.0e+11, b: 0.0, Ea: 2043.28}
+  note: R0098
+- equation: CH3OH (+M) <=> HCOH + H2 (+M)  # Reaction 99
+  type: falloff
+  low-P-rate-constant: {A: 5.02e+47, b: -8.402, Ea: 4.7722e+04}
+  high-P-rate-constant: {A: 4.2e+09, b: 1.12, Ea: 4.308203e+04}
+  Troe: {A: 0.9, T3: 615.0, T1: 915.0, T2: 4620.0}
+  efficiencies: {H2O: 10.0, H2: 2.0, CO2: 3.0, CO: 2.0}
+  note: R0099
+- equation: CH3OH (+M) <=> CH2O + H2 (+M)  # Reaction 100
+  type: falloff
+  low-P-rate-constant: {A: 9.784e+47, b: -8.4, Ea: 5.1213e+04}
+  high-P-rate-constant: {A: 2.03e+09, b: 1.0, Ea: 4.602064e+04}
+  Troe: {A: 0.9, T3: 825.0, T1: 1120.0, T2: 5700.0}
+  efficiencies: {H2O: 10.0, H2: 2.0, CO2: 3.0, CO: 2.0}
+  note: R0100
+- equation: CH3OH + O2 <=> HO2 + CH3O  # Reaction 101
+  rate-constant: {A: 2.5e+12, b: 0.0, Ea: 2.767992e+04}
+  note: R0101
+- equation: CH3OH + M <=> CH3 + OH + M  # Reaction 102
+  type: three-body
+  rate-constant: {A: 3.5e+16, b: 0.0, Ea: 3.343936e+04}
+  note: R0102
+- equation: CH3OH + O <=> CH3O + OH  # Reaction 103
+  rate-constant: {A: 1.3e+05, b: 2.5, Ea: 2516.36}
+  note: R0103
+- equation: CH2OH + M <=> CH2O + H + M  # Reaction 104
+  type: three-body
+  rate-constant: {A: 1.0e+14, b: 0.0, Ea: 1.263211e+04}
+  efficiencies: {H2O: 16.25, CO: 1.87, CO2: 3.75, CH4: 16.25}
+  note: R0104
+- equation: CH2OH + H <=> CH2O + H2  # Reaction 105
+  rate-constant: {A: 3.0e+13, b: 0.0, Ea: 0.0}
+  note: R0105
+- equation: CH2OH + O2 <=> CH2O + HO2  # Reaction 106
+  duplicate: true
+  rate-constant: {A: 2.168e+14, b: 0.0, Ea: 2360.34}
+  note: R0106
+- equation: CH2OH + O2 <=> CH2O + HO2  # Reaction 107
+  duplicate: true
+  rate-constant: {A: 1.51e+15, b: -1.0, Ea: 0.0}
+  note: R0107
+- equation: CH2OH + O <=> CH2O + OH  # Reaction 108
+  rate-constant: {A: 4.2e+13, b: 0.0, Ea: 0.0}
+  note: R0108
+- equation: CH2OH + OH <=> CH2O + H2O  # Reaction 109
+  rate-constant: {A: 2.4e+13, b: 0.0, Ea: 0.0}
+  note: R0109
+- equation: CH2OH + HO2 <=> HCOOH + OH + H  # Reaction 110
+  rate-constant: {A: 2.0e+13, b: 0.0, Ea: 0.0}
+  note: R0110
+- equation: CH2OH + HCO <=> 2 CH2O  # Reaction 111
+  rate-constant: {A: 1.8e+14, b: 0.0, Ea: 0.0}
+  note: R0111
+- equation: CH2OH + HO2 => H2O2 + CH2O  # Reaction 112
+  rate-constant: {A: 4.0e+11, b: 0.0, Ea: 0.0}
+  note: R0112
+- equation: CH2OH + HCO => CH3OH + CO  # Reaction 113
+  rate-constant: {A: 1.0e+13, b: 0.0, Ea: 0.0}
+  note: R0113
+- equation: CH2OH + CH3O => CH3OH + CH2O  # Reaction 114
+  rate-constant: {A: 4.0e+12, b: 0.0, Ea: 0.0}
+  note: R0114
+- equation: 2 CH2OH => CH2O + CH3OH  # Reaction 115
+  rate-constant: {A: 4.0e+12, b: 0.0, Ea: 0.0}
+  note: R0115

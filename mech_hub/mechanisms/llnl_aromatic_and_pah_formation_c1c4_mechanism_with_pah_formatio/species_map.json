@@ -1,0 +1,215 @@
+{
+ "canonical_to_internal": {
+  "UFHFLCQGNIYNRP-UHFFFAOYSA-N": [
+   "h2"
+  ],
+  "YZCKVEUIGOORGS-UHFFFAOYSA-N": [
+   "h"
+  ],
+  "VNWKTOKETHGBQD-UHFFFAOYSA-N": [
+   "ch4"
+  ],
+  "WCYWZMWISLQXQU-UHFFFAOYSA-N": [
+   "ch3"
+  ],
+  "HZVOZRGWRWCICA-UHFFFAOYSA-N": [
+   "ch2"
+  ],
+  "VRLIPUYDFBXWCH-UHFFFAOYSA-N": [
+   "ch"
+  ],
+  "WSFSSNUMVMOOMR-UHFFFAOYSA-N": [
+   "ch2o"
+  ],
+  "CFHIDWOYWUOIHU-UHFFFAOYSA-N": [
+   "hco"
+  ],
+  "CURLTUGMZLYLDI-UHFFFAOYSA-N": [
+   "co2"
+  ],
+  "UGFAIRIUMAVXCW-UHFFFAOYSA-N": [
+   "co"
+  ],
+  "MYMOFIZGZYHOMD-UHFFFAOYSA-N": [
+   "o2"
+  ],
+  "QVGXLLKOCUKJST-UHFFFAOYSA-N": [
+   "o"
+  ],
+  "TUJKJAMUKRIRHC-UHFFFAOYSA-N": [
+   "oh"
+  ],
+  "OUUQCZGPVNCOIJ-UHFFFAOYSA-N": [
+   "ho2"
+  ],
+  "MHAJPDPJQMAIIY-UHFFFAOYSA-N": [
+   "h2o2"
+  ],
+  "XLYOFNOQVPJJNP-UHFFFAOYSA-N": [
+   "h2o"
+  ],
+  "HSFWRNGVRCDJHI-UHFFFAOYSA-N": [
+   "c2h2"
+  ],
+  "ORGHESHFQPYLAO-UHFFFAOYSA-N": [
+   "c2h3"
+  ],
+  "VGGSQFUCUMXWEO-UHFFFAOYSA-N": [
+   "c2h4"
+  ],
+  "QUPDWYMUPZLYJZ-UHFFFAOYSA-N": [
+   "c2h5"
+  ],
+  "OTMSDBZUPAUEDD-UHFFFAOYSA-N": [
+   "c2h6"
+  ],
+  "GRVDJDISBSALJP-UHFFFAOYSA-N": [
+   "ch3o"
+  ],
+  "name:CH2S": [
+   "ch2(s)"
+  ],
+  "OKTJSMMVPCPJKN-UHFFFAOYSA-N": [
+   "c"
+  ],
+  "CIUQDSCDWFSTQR-UHFFFAOYSA-N": [
+   "c6h5"
+  ],
+  "UHOVQNZJYSORNB-UHFFFAOYSA-N": [
+   "c6h6"
+  ],
+  "OKKJLVBELUTLKV-UHFFFAOYSA-N": [
+   "ch3oh"
+  ],
+  "IJDNQMDRQITEOD-UHFFFAOYSA-N": [
+   "c4h10"
+  ],
+  "WPWHSFAFEBZWBB-UHFFFAOYSA-N": [
+   "sc4h9"
+  ],
+  "VXNZUUAINFGPBY-UHFFFAOYSA-N": [
+   "c4h8-1",
+   "c4h8-2"
+  ],
+  "CRPTXKKKIGGDBX-UHFFFAOYSA-N": [
+   "c4h7"
+  ],
+  "QQONPFPTGQHPMA-UHFFFAOYSA-N": [
+   "c3h6"
+  ],
+  "ATUOYWHBWRKTHZ-UHFFFAOYSA-N": [
+   "c3h8"
+  ],
+  "OCBFFGCSTGGPSQ-UHFFFAOYSA-N": [
+   "ic3h7",
+   "nc3h7"
+  ],
+  "XKRFYHLGVUSROY-UHFFFAOYSA-N": [
+   "ar"
+  ],
+  "IJGRMHOSHXDMSA-UHFFFAOYSA-N": [
+   "n2"
+  ]
+ },
+ "internal_to_canonical": {
+  "h2": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+  "h": "YZCKVEUIGOORGS-UHFFFAOYSA-N",
+  "ch4": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+  "ch3": "WCYWZMWISLQXQU-UHFFFAOYSA-N",
+  "ch2": "HZVOZRGWRWCICA-UHFFFAOYSA-N",
+  "ch": "VRLIPUYDFBXWCH-UHFFFAOYSA-N",
+  "ch2o": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+  "hco": "CFHIDWOYWUOIHU-UHFFFAOYSA-N",
+  "co2": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+  "co": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+  "o2": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+  "o": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+  "oh": "TUJKJAMUKRIRHC-UHFFFAOYSA-N",
+  "ho2": "OUUQCZGPVNCOIJ-UHFFFAOYSA-N",
+  "h2o2": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+  "h2o": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+  "c2h2": "HSFWRNGVRCDJHI-UHFFFAOYSA-N",
+  "c2h3": "ORGHESHFQPYLAO-UHFFFAOYSA-N",
+  "c2h4": "VGGSQFUCUMXWEO-UHFFFAOYSA-N",
+  "c2h5": "QUPDWYMUPZLYJZ-UHFFFAOYSA-N",
+  "c2h6": "OTMSDBZUPAUEDD-UHFFFAOYSA-N",
+  "ch3o": "GRVDJDISBSALJP-UHFFFAOYSA-N",
+  "ch2(s)": "name:CH2S",
+  "c": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+  "c6h5": "CIUQDSCDWFSTQR-UHFFFAOYSA-N",
+  "c6h6": "UHOVQNZJYSORNB-UHFFFAOYSA-N",
+  "ch3oh": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+  "c4h10": "IJDNQMDRQITEOD-UHFFFAOYSA-N",
+  "sc4h9": "WPWHSFAFEBZWBB-UHFFFAOYSA-N",
+  "c4h8-1": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+  "c4h8-2": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+  "c4h7": "CRPTXKKKIGGDBX-UHFFFAOYSA-N",
+  "c3h6": "QQONPFPTGQHPMA-UHFFFAOYSA-N",
+  "c3h8": "ATUOYWHBWRKTHZ-UHFFFAOYSA-N",
+  "ic3h7": "OCBFFGCSTGGPSQ-UHFFFAOYSA-N",
+  "nc3h7": "OCBFFGCSTGGPSQ-UHFFFAOYSA-N",
+  "ar": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+  "n2": "IJGRMHOSHXDMSA-UHFFFAOYSA-N"
+ },
+ "coverage": {
+  "mapped_internal": 38,
+  "total_internal": 155,
+  "mapped_canonical": 36,
+  "total_canonical": 76
+ },
+ "unmapped_count": 117,
+ "unmapped_sample": [
+  "c2h",
+  "hcco",
+  "ch2oh",
+  "hccoh",
+  "h2ccch",
+  "c3h2",
+  "ch2co",
+  "c4h2",
+  "c5h2",
+  "c5h3",
+  "c6h2",
+  "c2",
+  "c2o",
+  "hcoh",
+  "ch2chcch",
+  "hcchcch",
+  "h2cccch",
+  "c6h5o",
+  "ch2chchch",
+  "ch2chcch2",
+  "h2c4o",
+  "ch2chchch2",
+  "ch2hco",
+  "c-c5h5",
+  "c-c5h5o",
+  "c-c5h6",
+  "c6h5oh",
+  "c10h8",
+  "c-c5h4oh",
+  "c-c5h4o",
+  "pc4h9",
+  "ac3h5",
+  "pc3h5",
+  "sc3h5",
+  "ch2chcho",
+  "pc3h4",
+  "ac3h4",
+  "ch3co",
+  "c6h5ch2",
+  "c6h5ch3",
+  "ch2chco",
+  "ch3chco",
+  "ch3hco",
+  "chocho",
+  "ch3chcch2",
+  "ch3ccch2",
+  "c6h5c2h5",
+  "c10h10",
+  "c10h9",
+  "c10h7"
+ ],
+ "mechanism_id": "llnl_aromatic_and_pah_formation_c1c4_mechanism_with_pah_formatio",
+ "canonical_species_file": "../../species_canonical.json"
+}

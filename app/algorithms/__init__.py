@@ -1,0 +1,1 @@
+"""Pure numerical operators: no I/O, no paths, no engines, no UI."""

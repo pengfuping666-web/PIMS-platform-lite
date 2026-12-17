@@ -1,0 +1,15 @@
+{
+  "run_id": "final_acceptance",
+  "artifact_id": "sim_respecth_methane_konnov_2017",
+  "kind": "sim_curves",
+  "rel_path": "tmp/respecth_methane_konnov_2017.parquet",
+  "sha256": "f4ddf0ad431d2df7ef4bd6a1649128c9f7fdd9b0f9b4fd1afe69926194326fcc",
+  "metadata": {
+    "mech_id": "respecth_methane_konnov_2017",
+    "n_rows": 40,
+    "warnings": [],
+    "reactor_type": "PFR_0D_approx",
+    "isothermal": true,
+    "x_name": "T_K"
+  }
+}

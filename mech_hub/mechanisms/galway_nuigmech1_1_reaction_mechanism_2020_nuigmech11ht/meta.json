@@ -1,0 +1,230 @@
+{
+ "mech_id": "galway_nuigmech1_1_reaction_mechanism_2020_nuigmech11ht",
+ "display_name": "Reaction Mechanism (2020) (nuigmech11ht) [Galway]",
+ "source": "Galway_Mechanisms",
+ "category": "NUIGMech1.1",
+ "year": 0,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "Galway_Mechanisms/library/NUIGMech1.1/NUIGMECH_1.1_HT.MECH",
+  "thermo": "Galway_Mechanisms/library/NUIGMech1.1/NUIGMech1.1.THERM",
+  "transport": "Galway_Mechanisms/library/NUIGMech1.1/NUIGMech1.1.TRAN",
+  "sha256": "d5d941755f5d48631a6493103c4f99db314c5df98d9008116958d105ac5783db"
+ },
+ "source_url": "https://www.universityofgalway.ie/media/researchcentres/combustionchemistrycentre/files/NUIGMECH_1.1_HT.MECH",
+ "counts": {
+  "n_species": 923,
+  "n_reactions_chemkin": 5966,
+  "n_reactions_cantera": 5966,
+  "n_species_cantera": 923
+ },
+ "elements": [
+  "C",
+  "H",
+  "N",
+  "O",
+  "AR",
+  "HE"
+ ],
+ "fuels": [
+  "ammonia",
+  "benzene",
+  "butane",
+  "butene",
+  "dme",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "heptane",
+  "hexane",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "pentane",
+  "propane",
+  "propanol",
+  "propene",
+  "syngas",
+  "toluene"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "ammonia": {
+    "n_fuel_species": 1,
+    "rx_fuel": 58,
+    "rx_fuel_reactant": 8,
+    "rx_fuel_product": 50,
+    "specific_count": 0
+   },
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 48,
+    "rx_fuel_reactant": 10,
+    "rx_fuel_product": 38,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 39,
+    "rx_fuel_reactant": 37,
+    "rx_fuel_product": 2,
+    "specific_count": 3
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 184,
+    "rx_fuel_reactant": 126,
+    "rx_fuel_product": 58,
+    "specific_count": 0
+   },
+   "dme": {
+    "n_fuel_species": 1,
+    "rx_fuel": 19,
+    "rx_fuel_reactant": 15,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 90,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 69,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 36,
+    "rx_fuel_reactant": 25,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 245,
+    "rx_fuel_reactant": 57,
+    "rx_fuel_product": 188,
+    "specific_count": 0
+   },
+   "heptane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 67,
+    "rx_fuel_reactant": 63,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   },
+   "hexane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 51,
+    "rx_fuel_reactant": 48,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 437,
+    "rx_fuel_reactant": 23,
+    "rx_fuel_product": 414,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 28,
+    "rx_fuel_reactant": 28,
+    "rx_fuel_product": 0,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 337,
+    "rx_fuel_reactant": 20,
+    "rx_fuel_product": 317,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 189,
+    "rx_fuel_reactant": 21,
+    "rx_fuel_product": 168,
+    "specific_count": 0
+   },
+   "pentane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 53,
+    "rx_fuel_reactant": 50,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 45,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 11,
+    "specific_count": 0
+   },
+   "propanol": {
+    "n_fuel_species": 2,
+    "rx_fuel": 77,
+    "rx_fuel_reactant": 74,
+    "rx_fuel_product": 3,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 184,
+    "rx_fuel_reactant": 64,
+    "rx_fuel_product": 120,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 701,
+    "rx_fuel_reactant": 46,
+    "rx_fuel_product": 655,
+    "specific_count": 0
+   },
+   "toluene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 42,
+    "rx_fuel_reactant": 32,
+    "rx_fuel_product": 10,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [
+   "highT"
+  ],
+  "category": "NUIGMech1.1",
+  "year": 0,
+  "source_weight": 1.0,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 68,
+  "total_internal": 923,
+  "mapped_canonical": 57,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "ck2yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "abac78c2892a98a9213e012b3992b137c42bba348a918f143b730505bd64674f",
+  "on_demand": false,
+  "error": null,
+  "repair": ""
+ },
+ "duplicates": []
+}

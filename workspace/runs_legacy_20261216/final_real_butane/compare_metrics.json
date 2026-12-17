@@ -1,0 +1,149 @@
+{
+  "metrics": {
+    "per_species": {
+      "canonical:ATUOYWHBWRKTHZ-UHFFFAOYSA-N": {
+        "n_points": 6,
+        "log_rmse": 0.7194856516545527,
+        "mae": 0.4019236714842979,
+        "r2": -16.1238805153819,
+        "spearman": -0.7142857142857143,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      },
+      "canonical:HSFWRNGVRCDJHI-UHFFFAOYSA-N": {
+        "n_points": 5,
+        "log_rmse": 0.8395576956057277,
+        "mae": 0.429804848285956,
+        "r2": -12.610170289399672,
+        "spearman": -0.3,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      },
+      "canonical:IJDNQMDRQITEOD-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.14073509301851644,
+        "mae": 0.18818638744915003,
+        "r2": -0.3538851191854273,
+        "spearman": 0.642857142857143,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      },
+      "canonical:IKHGUXGNUITLKF-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.33691510775898825,
+        "mae": 0.22636506127251124,
+        "r2": 0.2427921172849331,
+        "spearman": 0.7500000000000002,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      },
+      "canonical:KAKZBPTYRLMSJV-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 0.5568286516087186,
+        "mae": 0.313679840860277,
+        "r2": -1.068261381665399,
+        "spearman": -0.19999999999999998,
+        "mapping_type": "lumped",
+        "pics_curve_id": []
+      },
+      "canonical:LFQSCWFLJHTTHZ-UHFFFAOYSA-N": {
+        "n_points": 2,
+        "log_rmse": 0.8428108549486182,
+        "mae": 0.4861409516204134,
+        "r2": -4.506083729391983,
+        "spearman": null,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      },
+      "canonical:MWWATHDPGQKSAR-UHFFFAOYSA-N": {
+        "n_points": 5,
+        "log_rmse": 0.7803395734826808,
+        "mae": 0.3053551310613468,
+        "r2": -1.0760716296792792,
+        "spearman": 0.8999999999999998,
+        "mapping_type": "lumped",
+        "pics_curve_id": []
+      },
+      "canonical:MYMOFIZGZYHOMD-UHFFFAOYSA-N": {
+        "n_points": 9,
+        "log_rmse": 0.12156781854265637,
+        "mae": 0.18204281151975094,
+        "r2": -0.946091094073926,
+        "spearman": 0.8166666666666667,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      },
+      "canonical:OKKJLVBELUTLKV-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.4650046127717418,
+        "mae": 0.25888799255237493,
+        "r2": -0.446222865213858,
+        "spearman": 0.642857142857143,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      },
+      "canonical:OTMSDBZUPAUEDD-UHFFFAOYSA-N": {
+        "n_points": 5,
+        "log_rmse": 0.5777154753396497,
+        "mae": 0.2858940326459147,
+        "r2": -1.6094427652431285,
+        "spearman": -0.7,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      },
+      "canonical:QQONPFPTGQHPMA-UHFFFAOYSA-N": {
+        "n_points": 6,
+        "log_rmse": 0.7318901905091424,
+        "mae": 0.1957203586548805,
+        "r2": -0.20126258946952813,
+        "spearman": 0.08571428571428573,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      },
+      "canonical:VGGSQFUCUMXWEO-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.8579624041181523,
+        "mae": 0.5510852125457889,
+        "r2": -33.39984226192657,
+        "spearman": 0.4642857142857144,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      },
+      "canonical:VXNZUUAINFGPBY-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.7012620192679095,
+        "mae": 0.18749267440439876,
+        "r2": 0.34792482681536174,
+        "spearman": 0.42857142857142866,
+        "mapping_type": "lumped",
+        "pics_curve_id": []
+      },
+      "canonical:WSFSSNUMVMOOMR-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.181438289937016,
+        "mae": 0.15180808268247664,
+        "r2": 0.6678594155201958,
+        "spearman": 0.9285714285714288,
+        "mapping_type": "exact",
+        "pics_curve_id": []
+      }
+    },
+    "overall": {
+      "n_species": 14,
+      "log_rmse": 0.5609652456117193,
+      "mae": 0.297456218359967,
+      "r2": -5.077331277215012,
+      "spearman": 0.2880952380952382
+    },
+    "n_species": 14,
+    "detection_floor": 0.01,
+    "quantity": "relative_ion_signal",
+    "normalization": "per_species_max"
+  },
+  "warnings": [
+    "REAL EXPERIMENT uses relative ion signals; both sides were normalized per species to their maximum. Metrics are trend metrics, not absolute mole-fraction errors.",
+    "Metrics use a 1% of per-species maximum detection floor; non-detects are excluded from log-RMSE/MAE/R² and Spearman ρ.",
+    "experiment artifact has no pics_curve_id; PICS provenance table is empty"
+  ],
+  "provenance": []
+}

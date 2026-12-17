@@ -1,0 +1,191 @@
+{
+ "mech_id": "respecth_butanol_merchant_2013",
+ "display_name": "Merchant 2013 [ReSpecTh]",
+ "source": "ReSpecTh",
+ "category": "butanol",
+ "year": 2013,
+ "format": "cantera-yaml",
+ "paths": {
+  "mechanism": "mech.yaml",
+  "species_map": "species_map.json",
+  "meta": "meta.json"
+ },
+ "source_files": {
+  "mechanism": "ReSpecTh_Mechanisms/library/butanol/Chemkin_files/Merchant2013.inp",
+  "thermo": "ReSpecTh_Mechanisms/library/thermo/butanol/Merchant2013.thermo.inp",
+  "transport": "ReSpecTh_Mechanisms/library/butanol/Chemkin_files/Merchant2013.tran",
+  "sha256": "608fc47f906969c9a3c6d3a1d6261f11d5fbad8dcaf2c8f343ad711993197174"
+ },
+ "source_url": "/mechanisms/butanol/Chemkin_files/Merchant2013.inp",
+ "counts": {
+  "n_species": 372,
+  "n_reactions_chemkin": 8324,
+  "n_reactions_cantera": 8327,
+  "n_species_cantera": 372
+ },
+ "elements": [
+  "O",
+  "H",
+  "C",
+  "N",
+  "AR"
+ ],
+ "fuels": [
+  "benzene",
+  "butane",
+  "butene",
+  "ethane",
+  "ethanol",
+  "ethylene",
+  "hydrogen",
+  "isobutane",
+  "methane",
+  "methanol",
+  "propane",
+  "propanol",
+  "propene",
+  "syngas",
+  "toluene"
+ ],
+ "selection": {
+  "fuel_stats": {
+   "benzene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 22,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 13,
+    "specific_count": 0
+   },
+   "butane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 37,
+    "rx_fuel_reactant": 17,
+    "rx_fuel_product": 20,
+    "specific_count": 37
+   },
+   "butene": {
+    "n_fuel_species": 3,
+    "rx_fuel": 500,
+    "rx_fuel_reactant": 215,
+    "rx_fuel_product": 285,
+    "specific_count": 0
+   },
+   "ethane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 130,
+    "rx_fuel_reactant": 25,
+    "rx_fuel_product": 105,
+    "specific_count": 0
+   },
+   "ethanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 138,
+    "rx_fuel_reactant": 18,
+    "rx_fuel_product": 120,
+    "specific_count": 0
+   },
+   "ethylene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 387,
+    "rx_fuel_reactant": 117,
+    "rx_fuel_product": 270,
+    "specific_count": 0
+   },
+   "hydrogen": {
+    "n_fuel_species": 1,
+    "rx_fuel": 249,
+    "rx_fuel_reactant": 35,
+    "rx_fuel_product": 214,
+    "specific_count": 0
+   },
+   "isobutane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 17,
+    "rx_fuel_reactant": 11,
+    "rx_fuel_product": 6,
+    "specific_count": 0
+   },
+   "methane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 232,
+    "rx_fuel_reactant": 24,
+    "rx_fuel_product": 208,
+    "specific_count": 0
+   },
+   "methanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 188,
+    "rx_fuel_reactant": 34,
+    "rx_fuel_product": 154,
+    "specific_count": 0
+   },
+   "propane": {
+    "n_fuel_species": 1,
+    "rx_fuel": 125,
+    "rx_fuel_reactant": 9,
+    "rx_fuel_product": 116,
+    "specific_count": 0
+   },
+   "propanol": {
+    "n_fuel_species": 1,
+    "rx_fuel": 46,
+    "rx_fuel_reactant": 19,
+    "rx_fuel_product": 27,
+    "specific_count": 0
+   },
+   "propene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 441,
+    "rx_fuel_reactant": 95,
+    "rx_fuel_product": 346,
+    "specific_count": 0
+   },
+   "syngas": {
+    "n_fuel_species": 2,
+    "rx_fuel": 739,
+    "rx_fuel_reactant": 90,
+    "rx_fuel_product": 649,
+    "specific_count": 0
+   },
+   "toluene": {
+    "n_fuel_species": 1,
+    "rx_fuel": 9,
+    "rx_fuel_reactant": 5,
+    "rx_fuel_product": 4,
+    "specific_count": 0
+   }
+  },
+  "variant_flags": [],
+  "category": "butanol",
+  "year": 2013,
+  "source_weight": 0.3333333333333333,
+  "has_thermo": true,
+  "has_transport": true,
+  "has_nitrogen": true,
+  "has_aromatics": true
+ },
+ "species_map_coverage": {
+  "mapped_internal": 48,
+  "total_internal": 372,
+  "mapped_canonical": 42,
+  "total_canonical": 76
+ },
+ "regime": null,
+ "T_range_K": null,
+ "P_range_atm": null,
+ "priority": null,
+ "build": {
+  "status": "ok",
+  "tool": "source-yaml",
+  "cantera": "3.2.0",
+  "yaml_sha256": "e67312a6b1e5d2621665c36a9f0c796a7ac6c7b290edc8fb7916856b6e968164",
+  "on_demand": false,
+  "error": null,
+  "repair": "source-yaml+dropped-invalid-rate",
+  "dropped_reactions": [
+   "IBUOH <=> C3H7O-N2 + CH3",
+   "IBUOH <=> C3H7O-N2 + CH3"
+  ]
+ },
+ "duplicates": []
+}

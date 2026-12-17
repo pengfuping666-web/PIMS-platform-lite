@@ -1,0 +1,19 @@
+{
+  "run_id": "final_real_butane",
+  "artifact_id": "exp_quant",
+  "kind": "exp_quant",
+  "rel_path": "exp_quant.parquet",
+  "sha256": "0985fa4951ebbe20a850bd823e8c10eea9f400d67e04a80d28f4bd79674f2fc9",
+  "metadata": {
+    "case_id": "butane_flow_2021_real",
+    "source_id": "exp_butane_flow_2021_real",
+    "quantity": "relative_ion_signal",
+    "provenance_note": "REAL n-butane oxidation experiment (500-750 °C, atmospheric flow reactor, synchrotron VUV TOF-MS). The ordinate is a relative ion signal, not an absolute mole fraction; comparison uses per-species maximum normalization and reports trend metrics only. Source: mech_hub/cases/butane_flow_2021/experiment.csv, derived from the supplied 温度曲线/9.8-500 raw spectra.",
+    "n_rows": 154,
+    "synthetic_demo": false,
+    "normalization": "none",
+    "warnings": [
+      "no pics_curve_id recorded for 14 species"
+    ]
+  }
+}

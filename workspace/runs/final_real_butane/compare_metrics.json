@@ -1,0 +1,376 @@
+{
+  "metrics": {
+    "per_mechanism": {
+      "galway_butane_2010": {
+        "per_species": {
+          "canonical:ATUOYWHBWRKTHZ-UHFFFAOYSA-N": {
+            "n_points": 6,
+            "log_rmse": 0.7194856516545527,
+            "mae": 0.4019236714842978,
+            "r2": -16.12388051538189,
+            "spearman": -0.7142857142857143,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:HSFWRNGVRCDJHI-UHFFFAOYSA-N": {
+            "n_points": 5,
+            "log_rmse": 0.8395576956057278,
+            "mae": 0.4298048482859561,
+            "r2": -12.610170289399674,
+            "spearman": -0.3,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:IJDNQMDRQITEOD-UHFFFAOYSA-N": {
+            "n_points": 7,
+            "log_rmse": 0.14073509301851642,
+            "mae": 0.18818638744914992,
+            "r2": -0.35388511918542576,
+            "spearman": 0.642857142857143,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:IKHGUXGNUITLKF-UHFFFAOYSA-N": {
+            "n_points": 7,
+            "log_rmse": 0.3369151077589883,
+            "mae": 0.22636506127251127,
+            "r2": 0.2427921172849331,
+            "spearman": 0.7500000000000002,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:KAKZBPTYRLMSJV-UHFFFAOYSA-N": {
+            "n_points": 4,
+            "log_rmse": 0.5568286516087184,
+            "mae": 0.3136798408602769,
+            "r2": -1.068261381665399,
+            "spearman": -0.19999999999999998,
+            "mapping_type": "lumped",
+            "sim_mapping_type": "lumped",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:LFQSCWFLJHTTHZ-UHFFFAOYSA-N": {
+            "n_points": 2,
+            "log_rmse": 0.8428108549486182,
+            "mae": 0.48614095162041326,
+            "r2": -4.5060837293919835,
+            "spearman": null,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:MWWATHDPGQKSAR-UHFFFAOYSA-N": {
+            "n_points": 5,
+            "log_rmse": 0.7803395734826807,
+            "mae": 0.3053551310613468,
+            "r2": -1.0760716296792787,
+            "spearman": 0.8999999999999998,
+            "mapping_type": "lumped",
+            "sim_mapping_type": "lumped",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:MYMOFIZGZYHOMD-UHFFFAOYSA-N": {
+            "n_points": 9,
+            "log_rmse": 0.12156781854265625,
+            "mae": 0.18204281151975066,
+            "r2": -0.9460910940739202,
+            "spearman": 0.8166666666666667,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:OKKJLVBELUTLKV-UHFFFAOYSA-N": {
+            "n_points": 7,
+            "log_rmse": 0.46500461277174177,
+            "mae": 0.2588879925523749,
+            "r2": -0.446222865213858,
+            "spearman": 0.642857142857143,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:OTMSDBZUPAUEDD-UHFFFAOYSA-N": {
+            "n_points": 5,
+            "log_rmse": 0.5777154753396496,
+            "mae": 0.28589403264591473,
+            "r2": -1.609442765243129,
+            "spearman": -0.7,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:QQONPFPTGQHPMA-UHFFFAOYSA-N": {
+            "n_points": 6,
+            "log_rmse": 0.7318901905091423,
+            "mae": 0.19572035865488058,
+            "r2": -0.20126258946952813,
+            "spearman": 0.08571428571428573,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:VGGSQFUCUMXWEO-UHFFFAOYSA-N": {
+            "n_points": 7,
+            "log_rmse": 0.8579624041181524,
+            "mae": 0.5510852125457891,
+            "r2": -33.39984226192658,
+            "spearman": 0.4642857142857144,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:VXNZUUAINFGPBY-UHFFFAOYSA-N": {
+            "n_points": 7,
+            "log_rmse": 0.7012620192679094,
+            "mae": 0.1874926744043987,
+            "r2": 0.34792482681536185,
+            "spearman": 0.42857142857142866,
+            "mapping_type": "lumped",
+            "sim_mapping_type": "lumped",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          },
+          "canonical:WSFSSNUMVMOOMR-UHFFFAOYSA-N": {
+            "n_points": 7,
+            "log_rmse": 0.18143828993701605,
+            "mae": 0.15180808268247672,
+            "r2": 0.6678594155201957,
+            "spearman": 0.9285714285714288,
+            "mapping_type": "exact",
+            "sim_mapping_type": "exact",
+            "exp_mapping_type": "experiment",
+            "pics_curve_id": [],
+            "source_id": "galway_butane_2010"
+          }
+        },
+        "overall": {
+          "n_species": 14,
+          "log_rmse": 0.5609652456117193,
+          "mae": 0.29745621835996694,
+          "r2": -5.077331277215012,
+          "spearman": 0.2880952380952382
+        }
+      }
+    },
+    "ranking": [
+      "galway_butane_2010"
+    ],
+    "per_species": {
+      "canonical:ATUOYWHBWRKTHZ-UHFFFAOYSA-N": {
+        "n_points": 6,
+        "log_rmse": 0.7194856516545527,
+        "mae": 0.4019236714842978,
+        "r2": -16.12388051538189,
+        "spearman": -0.7142857142857143,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:HSFWRNGVRCDJHI-UHFFFAOYSA-N": {
+        "n_points": 5,
+        "log_rmse": 0.8395576956057278,
+        "mae": 0.4298048482859561,
+        "r2": -12.610170289399674,
+        "spearman": -0.3,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:IJDNQMDRQITEOD-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.14073509301851642,
+        "mae": 0.18818638744914992,
+        "r2": -0.35388511918542576,
+        "spearman": 0.642857142857143,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:IKHGUXGNUITLKF-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.3369151077589883,
+        "mae": 0.22636506127251127,
+        "r2": 0.2427921172849331,
+        "spearman": 0.7500000000000002,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:KAKZBPTYRLMSJV-UHFFFAOYSA-N": {
+        "n_points": 4,
+        "log_rmse": 0.5568286516087184,
+        "mae": 0.3136798408602769,
+        "r2": -1.068261381665399,
+        "spearman": -0.19999999999999998,
+        "mapping_type": "lumped",
+        "sim_mapping_type": "lumped",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:LFQSCWFLJHTTHZ-UHFFFAOYSA-N": {
+        "n_points": 2,
+        "log_rmse": 0.8428108549486182,
+        "mae": 0.48614095162041326,
+        "r2": -4.5060837293919835,
+        "spearman": null,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:MWWATHDPGQKSAR-UHFFFAOYSA-N": {
+        "n_points": 5,
+        "log_rmse": 0.7803395734826807,
+        "mae": 0.3053551310613468,
+        "r2": -1.0760716296792787,
+        "spearman": 0.8999999999999998,
+        "mapping_type": "lumped",
+        "sim_mapping_type": "lumped",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:MYMOFIZGZYHOMD-UHFFFAOYSA-N": {
+        "n_points": 9,
+        "log_rmse": 0.12156781854265625,
+        "mae": 0.18204281151975066,
+        "r2": -0.9460910940739202,
+        "spearman": 0.8166666666666667,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:OKKJLVBELUTLKV-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.46500461277174177,
+        "mae": 0.2588879925523749,
+        "r2": -0.446222865213858,
+        "spearman": 0.642857142857143,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:OTMSDBZUPAUEDD-UHFFFAOYSA-N": {
+        "n_points": 5,
+        "log_rmse": 0.5777154753396496,
+        "mae": 0.28589403264591473,
+        "r2": -1.609442765243129,
+        "spearman": -0.7,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:QQONPFPTGQHPMA-UHFFFAOYSA-N": {
+        "n_points": 6,
+        "log_rmse": 0.7318901905091423,
+        "mae": 0.19572035865488058,
+        "r2": -0.20126258946952813,
+        "spearman": 0.08571428571428573,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:VGGSQFUCUMXWEO-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.8579624041181524,
+        "mae": 0.5510852125457891,
+        "r2": -33.39984226192658,
+        "spearman": 0.4642857142857144,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:VXNZUUAINFGPBY-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.7012620192679094,
+        "mae": 0.1874926744043987,
+        "r2": 0.34792482681536185,
+        "spearman": 0.42857142857142866,
+        "mapping_type": "lumped",
+        "sim_mapping_type": "lumped",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      },
+      "canonical:WSFSSNUMVMOOMR-UHFFFAOYSA-N": {
+        "n_points": 7,
+        "log_rmse": 0.18143828993701605,
+        "mae": 0.15180808268247672,
+        "r2": 0.6678594155201957,
+        "spearman": 0.9285714285714288,
+        "mapping_type": "exact",
+        "sim_mapping_type": "exact",
+        "exp_mapping_type": "experiment",
+        "pics_curve_id": [],
+        "source_id": "galway_butane_2010"
+      }
+    },
+    "overall": {
+      "n_species": 14,
+      "log_rmse": 0.5609652456117193,
+      "mae": 0.29745621835996694,
+      "r2": -5.077331277215012,
+      "spearman": 0.2880952380952382,
+      "best_mechanism": "galway_butane_2010"
+    },
+    "n_species": 14,
+    "detection_floor": 0.01,
+    "quantity": "relative_ion_signal",
+    "normalization": "per_source_species_max"
+  },
+  "warnings": [
+    "REAL EXPERIMENT uses relative ion signals; both sides were normalized per (mechanism, species) to their maximum. Metrics are trend metrics, not absolute mole-fraction errors.",
+    "Metrics use a 1% of per-species maximum detection floor; non-detects are excluded from log-RMSE/MAE/R² and Spearman ρ.",
+    "experiment artifact has no pics_curve_id; PICS provenance table is empty"
+  ],
+  "provenance": []
+}
