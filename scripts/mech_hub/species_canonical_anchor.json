@@ -1,0 +1,1187 @@
+{
+  "schema_version": "2.0",
+  "description": "Shared canonical species anchor bridging mech_hub species maps and PICS species keys. is_group=true marks a lumped isomer/radical group; canonical_id is the group anchor, not a unique isomer identity.",
+  "source": "mech_hub/species_canonical.json + PICS species table",
+  "species": [
+    {
+      "canonical_id": "UFHFLCQGNIYNRP-UHFFFAOYSA-N",
+      "name": "H2",
+      "smiles": "[H][H]",
+      "formula": "H2",
+      "aliases": [
+        "H2",
+        "HYDROGEN"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "H2"
+      ]
+    },
+    {
+      "canonical_id": "MYMOFIZGZYHOMD-UHFFFAOYSA-N",
+      "name": "O2",
+      "smiles": "O=O",
+      "formula": "O2",
+      "aliases": [
+        "O2",
+        "OXYGEN"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "O2"
+      ]
+    },
+    {
+      "canonical_id": "IJGRMHOSHXDMSA-UHFFFAOYSA-N",
+      "name": "N2",
+      "smiles": "N#N",
+      "formula": "N2",
+      "aliases": [
+        "N2",
+        "NITROGEN"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "N2"
+      ]
+    },
+    {
+      "canonical_id": "XKRFYHLGVUSROY-UHFFFAOYSA-N",
+      "name": "Ar",
+      "smiles": "[Ar]",
+      "formula": "Ar",
+      "aliases": [
+        "AR",
+        "ARGON"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "Ar"
+      ]
+    },
+    {
+      "canonical_id": "SWQJXJOGLNCZEY-UHFFFAOYSA-N",
+      "name": "He",
+      "smiles": "[He]",
+      "formula": "He",
+      "aliases": [
+        "HE",
+        "HELIUM"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "He"
+      ]
+    },
+    {
+      "canonical_id": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+      "name": "H2O",
+      "smiles": "O",
+      "formula": "H2O",
+      "aliases": [
+        "H2O",
+        "WATER"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "H2O"
+      ]
+    },
+    {
+      "canonical_id": "YZCKVEUIGOORGS-UHFFFAOYSA-N",
+      "name": "H",
+      "smiles": "[H]",
+      "formula": "H",
+      "aliases": [
+        "H"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "H"
+      ]
+    },
+    {
+      "canonical_id": "QVGXLLKOCUKJST-UHFFFAOYSA-N",
+      "name": "O",
+      "smiles": "[O]",
+      "formula": "O",
+      "aliases": [
+        "O"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "O"
+      ]
+    },
+    {
+      "canonical_id": "TUJKJAMUKRIRHC-UHFFFAOYSA-N",
+      "name": "OH",
+      "smiles": "[OH]",
+      "formula": "HO",
+      "aliases": [
+        "OH",
+        "HYDROXYL"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "OH"
+      ]
+    },
+    {
+      "canonical_id": "OUUQCZGPVNCOIJ-UHFFFAOYSA-N",
+      "name": "HO2",
+      "smiles": "O[O]",
+      "formula": "HO2",
+      "aliases": [
+        "HO2",
+        "HYDROPEROXYL"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "HO2"
+      ]
+    },
+    {
+      "canonical_id": "MHAJPDPJQMAIIY-UHFFFAOYSA-N",
+      "name": "H2O2",
+      "smiles": "OO",
+      "formula": "H2O2",
+      "aliases": [
+        "H2O2",
+        "HYDROGENPEROXIDE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "H2O2"
+      ]
+    },
+    {
+      "canonical_id": "UGFAIRIUMAVXCW-UHFFFAOYSA-N",
+      "name": "CO",
+      "smiles": "[C-]#[O+]",
+      "formula": "CO",
+      "aliases": [
+        "CO",
+        "CARBONMONOXIDE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "CO"
+      ]
+    },
+    {
+      "canonical_id": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+      "name": "CO2",
+      "smiles": "O=C=O",
+      "formula": "CO2",
+      "aliases": [
+        "CO2",
+        "CARBONDIOXIDE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "CO2"
+      ]
+    },
+    {
+      "canonical_id": "VNWKTOKETHGBQD-UHFFFAOYSA-N",
+      "name": "CH4",
+      "smiles": "C",
+      "formula": "CH4",
+      "aliases": [
+        "CH4",
+        "METHANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "CH4"
+      ]
+    },
+    {
+      "canonical_id": "WCYWZMWISLQXQU-UHFFFAOYSA-N",
+      "name": "CH3",
+      "smiles": "[CH3]",
+      "formula": "CH3",
+      "aliases": [
+        "CH3",
+        "METHYL"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "CH3"
+      ]
+    },
+    {
+      "canonical_id": "HZVOZRGWRWCICA-UHFFFAOYSA-N",
+      "name": "CH2",
+      "smiles": "[CH2]",
+      "formula": "CH2",
+      "aliases": [
+        "CH2",
+        "METHYLENE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "name:CH2S",
+      "name": "CH2(S)",
+      "smiles": null,
+      "formula": "CH2",
+      "aliases": [
+        "CH2(S)",
+        "CH2S",
+        "CH2-S"
+      ],
+      "is_group": false,
+      "note": "excited singlet state",
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "VRLIPUYDFBXWCH-UHFFFAOYSA-N",
+      "name": "CH",
+      "smiles": "[CH]",
+      "formula": "CH",
+      "aliases": [
+        "CH",
+        "CHX"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "OKTJSMMVPCPJKN-UHFFFAOYSA-N",
+      "name": "C",
+      "smiles": "[C]",
+      "formula": "C",
+      "aliases": [
+        "C",
+        "CX"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "HSFWRNGVRCDJHI-UHFFFAOYSA-N",
+      "name": "C2H2",
+      "smiles": "C#C",
+      "formula": "C2H2",
+      "aliases": [
+        "C2H2",
+        "ACETYLENE",
+        "ETHYNE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C2H2"
+      ]
+    },
+    {
+      "canonical_id": "VGGSQFUCUMXWEO-UHFFFAOYSA-N",
+      "name": "C2H4",
+      "smiles": "C=C",
+      "formula": "C2H4",
+      "aliases": [
+        "C2H4",
+        "ETHYLENE",
+        "ETHENE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C2H4"
+      ]
+    },
+    {
+      "canonical_id": "OTMSDBZUPAUEDD-UHFFFAOYSA-N",
+      "name": "C2H6",
+      "smiles": "CC",
+      "formula": "C2H6",
+      "aliases": [
+        "C2H6",
+        "ETHANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C2H6"
+      ]
+    },
+    {
+      "canonical_id": "ORGHESHFQPYLAO-UHFFFAOYSA-N",
+      "name": "C2H3",
+      "smiles": "C=[CH]",
+      "formula": "C2H3",
+      "aliases": [
+        "C2H3",
+        "VINYL"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C2H3"
+      ]
+    },
+    {
+      "canonical_id": "QUPDWYMUPZLYJZ-UHFFFAOYSA-N",
+      "name": "C2H5",
+      "smiles": "[CH2]C",
+      "formula": "C2H5",
+      "aliases": [
+        "C2H5",
+        "ETHYL"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C2H5"
+      ]
+    },
+    {
+      "canonical_id": "HHTDMQAIAIRPIW-UHFFFAOYSA-N",
+      "name": "C2H5O2",
+      "smiles": "[CH2]COO",
+      "formula": "C2H5O2",
+      "aliases": [
+        "C2H5O2"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "ATUOYWHBWRKTHZ-UHFFFAOYSA-N",
+      "name": "C3H8",
+      "smiles": "CCC",
+      "formula": "C3H8",
+      "aliases": [
+        "C3H8",
+        "PROPANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C3H8"
+      ]
+    },
+    {
+      "canonical_id": "QQONPFPTGQHPMA-UHFFFAOYSA-N",
+      "name": "C3H6",
+      "smiles": "C=CC",
+      "formula": "C3H6",
+      "aliases": [
+        "C3H6",
+        "PROPENE",
+        "PROPYLENE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C3H6"
+      ]
+    },
+    {
+      "canonical_id": "MWWATHDPGQKSAR-UHFFFAOYSA-N",
+      "name": "C3H4",
+      "smiles": "C#CC",
+      "formula": "C3H4",
+      "aliases": [
+        "C3H4",
+        "C3H4-P",
+        "C3H4-A",
+        "PROPYNE",
+        "ALLENE"
+      ],
+      "is_group": true,
+      "note": "propyne/allene group",
+      "pics_species_keys": [
+        "C3H4O",
+        "aC3H4",
+        "pC3H4"
+      ]
+    },
+    {
+      "canonical_id": "RMRFFCXPLWYOOY-UHFFFAOYSA-N",
+      "name": "C3H5",
+      "smiles": "[CH2]C=C",
+      "formula": "C3H5",
+      "aliases": [
+        "C3H5",
+        "C3H5-A",
+        "C3H5-S",
+        "C3H5-T",
+        "ALLYL"
+      ],
+      "is_group": true,
+      "note": "allyl isomers",
+      "pics_species_keys": [
+        "C3H5COOCH3",
+        "C3H5O",
+        "C3H5OH",
+        "C3H5OH-1"
+      ]
+    },
+    {
+      "canonical_id": "OCBFFGCSTGGPSQ-UHFFFAOYSA-N",
+      "name": "C3H7",
+      "smiles": "[CH2]CC",
+      "formula": "C3H7",
+      "aliases": [
+        "C3H7",
+        "NC3H7",
+        "IC3H7"
+      ],
+      "is_group": true,
+      "note": "n-/i-propyl",
+      "pics_species_keys": [
+        "C3H7CHO",
+        "C3H7COOCH3",
+        "C3H7NO2",
+        "C3H7O",
+        "C3H7OH-2",
+        "iC3H7",
+        "nC3H7"
+      ]
+    },
+    {
+      "canonical_id": "IJDNQMDRQITEOD-UHFFFAOYSA-N",
+      "name": "n-butane",
+      "smiles": "CCCC",
+      "formula": "C4H10",
+      "aliases": [
+        "C4H10",
+        "NC4H10",
+        "N-C4H10",
+        "C4H10-1",
+        "BUTANE",
+        "NBUTANE",
+        "N-BUTANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C4H10"
+      ]
+    },
+    {
+      "canonical_id": "NNPPMTNAJDCUHE-UHFFFAOYSA-N",
+      "name": "i-butane",
+      "smiles": "CC(C)C",
+      "formula": "C4H10",
+      "aliases": [
+        "IC4H10",
+        "I-C4H10",
+        "C4H10-2",
+        "ISOBUTANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "iC4H10"
+      ]
+    },
+    {
+      "canonical_id": "VXNZUUAINFGPBY-UHFFFAOYSA-N",
+      "name": "C4H8",
+      "smiles": "C=CCC",
+      "formula": "C4H8",
+      "aliases": [
+        "C4H8",
+        "C4H8-1",
+        "C4H8-2",
+        "C4H8-3",
+        "IC4H8",
+        "1-C4H8",
+        "2-C4H8",
+        "ISOBUTENE",
+        "BUTENE"
+      ],
+      "is_group": true,
+      "note": "butene isomers",
+      "pics_species_keys": [
+        "C4H8",
+        "C4H8-2",
+        "C4H8-2t",
+        "iC4H8"
+      ]
+    },
+    {
+      "canonical_id": "KAKZBPTYRLMSJV-UHFFFAOYSA-N",
+      "name": "C4H6",
+      "smiles": "C=CC=C",
+      "formula": "C4H6",
+      "aliases": [
+        "C4H6",
+        "C4H6-1",
+        "C4H6-2",
+        "C4H6-3",
+        "BUTADIENE"
+      ],
+      "is_group": true,
+      "note": "butadiene/butyne group",
+      "pics_species_keys": [
+        "C4H6",
+        "C4H6-1",
+        "C4H6-2",
+        "C4H612",
+        "C4H6O23",
+        "C4H6O25"
+      ]
+    },
+    {
+      "canonical_id": "WPWHSFAFEBZWBB-UHFFFAOYSA-N",
+      "name": "C4H9",
+      "smiles": "[CH2]CCC",
+      "formula": "C4H9",
+      "aliases": [
+        "C4H9",
+        "C4H9-1",
+        "C4H9-2",
+        "IC4H9",
+        "SC4H9",
+        "TC4H9"
+      ],
+      "is_group": true,
+      "note": "butyl radicals",
+      "pics_species_keys": [
+        "C4H9",
+        "C4H9N",
+        "C4H9NO",
+        "C4H9OH",
+        "C4H9OH-2",
+        "iC4H9",
+        "tC4H9"
+      ]
+    },
+    {
+      "canonical_id": "CRPTXKKKIGGDBX-UHFFFAOYSA-N",
+      "name": "C4H7",
+      "smiles": "[CH2]C=CC",
+      "formula": "C4H7",
+      "aliases": [
+        "C4H7"
+      ],
+      "is_group": true,
+      "note": "butenyl radicals",
+      "pics_species_keys": [
+        "C4H7"
+      ]
+    },
+    {
+      "canonical_id": "ZPNTUPMDFRRLTJ-UHFFFAOYSA-N",
+      "name": "C4H9O2",
+      "smiles": "[CH2]CCCOO",
+      "formula": "C4H9O2",
+      "aliases": [
+        "C4H9O2"
+      ],
+      "is_group": true,
+      "note": "butylperoxy",
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "AKUNSTOMHUXJOZ-UHFFFAOYSA-N",
+      "name": "C4H9OOH",
+      "smiles": "CCCCOO",
+      "formula": "C4H10O2",
+      "aliases": [
+        "C4H9OOH"
+      ],
+      "is_group": true,
+      "note": "butyl hydroperoxide",
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "JQDSBIVCZAHWFO-UHFFFAOYSA-N",
+      "name": "C4H8OOH",
+      "smiles": "[CH]CCCOO",
+      "formula": "C4H9O2",
+      "aliases": [
+        "C4H8OOH"
+      ],
+      "is_group": true,
+      "note": "butylperoxy radical isomer",
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "ZSPTYLOMNJNZNG-UHFFFAOYSA-N",
+      "name": "C4H8O",
+      "smiles": "C=CCCO",
+      "formula": "C4H8O",
+      "aliases": [
+        "C4H8O"
+      ],
+      "is_group": true,
+      "note": "butanal/butanone/butenol group",
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "SYCPYRBWXMHFQR-UHFFFAOYSA-N",
+      "name": "C4H9O",
+      "smiles": "[CH]CCCO",
+      "formula": "C4H9O",
+      "aliases": [
+        "C4H9O"
+      ],
+      "is_group": true,
+      "note": "butoxy radicals",
+      "pics_species_keys": [
+        "C4H9OH",
+        "C4H9OH-2"
+      ]
+    },
+    {
+      "canonical_id": "WSFSSNUMVMOOMR-UHFFFAOYSA-N",
+      "name": "HCHO",
+      "smiles": "C=O",
+      "formula": "CH2O",
+      "aliases": [
+        "HCHO",
+        "CH2O",
+        "FORMALDEHYDE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "CH2O"
+      ]
+    },
+    {
+      "canonical_id": "CFHIDWOYWUOIHU-UHFFFAOYSA-N",
+      "name": "HCO",
+      "smiles": "[CH]=O",
+      "formula": "CHO",
+      "aliases": [
+        "HCO",
+        "FORMLY"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "HCO"
+      ]
+    },
+    {
+      "canonical_id": "OKKJLVBELUTLKV-UHFFFAOYSA-N",
+      "name": "CH3OH",
+      "smiles": "CO",
+      "formula": "CH4O",
+      "aliases": [
+        "CH3OH",
+        "METHANOL"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "CH3OH"
+      ]
+    },
+    {
+      "canonical_id": "GRVDJDISBSALJP-UHFFFAOYSA-N",
+      "name": "CH3O",
+      "smiles": "C[O]",
+      "formula": "CH3O",
+      "aliases": [
+        "CH3O",
+        "METHOXY"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "CH3O"
+      ]
+    },
+    {
+      "canonical_id": "WTFNSXYULBQCQV-UHFFFAOYSA-N",
+      "name": "CH3O2",
+      "smiles": "CO[O]",
+      "formula": "CH3O2",
+      "aliases": [
+        "CH3O2"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+      "name": "C2H5OH",
+      "smiles": "CCO",
+      "formula": "C2H6O",
+      "aliases": [
+        "C2H5OH",
+        "ETHANOL"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C2H5OH"
+      ]
+    },
+    {
+      "canonical_id": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+      "name": "CH3CHO",
+      "smiles": "CC=O",
+      "formula": "C2H4O",
+      "aliases": [
+        "CH3CHO",
+        "ACETALDEHYDE",
+        "C2H3OH",
+        "C2H3OH/CH3CHO"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C2H3OH",
+        "CH3CHO"
+      ]
+    },
+    {
+      "canonical_id": "name:C3H6O",
+      "name": "C3H6O",
+      "smiles": null,
+      "formula": "C3H6O",
+      "aliases": [
+        "C3H6O",
+        "C2H5CHO/CH3COCH3"
+      ],
+      "is_group": true,
+      "note": "propanal/acetone group",
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+      "name": "CH3COCH3",
+      "smiles": "CC(=O)C",
+      "formula": "C3H6O",
+      "aliases": [
+        "CH3COCH3",
+        "ACETONE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "CH3COCH3"
+      ]
+    },
+    {
+      "canonical_id": "NBBJYMSMWIIQGU-UHFFFAOYSA-N",
+      "name": "C2H5CHO",
+      "smiles": "CCC=O",
+      "formula": "C3H6O",
+      "aliases": [
+        "C2H5CHO",
+        "PROPANAL"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C2H5CHO"
+      ]
+    },
+    {
+      "canonical_id": "BDAGIHXWWSANSR-UHFFFAOYSA-N",
+      "name": "HCOOH",
+      "smiles": "O=CO",
+      "formula": "CH2O2",
+      "aliases": [
+        "HCOOH",
+        "FORMICACID"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "HCOOH"
+      ]
+    },
+    {
+      "canonical_id": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+      "name": "CH3COOH",
+      "smiles": "CC(=O)O",
+      "formula": "C2H4O2",
+      "aliases": [
+        "CH3COOH",
+        "ACETICACID"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "CH3COOH"
+      ]
+    },
+    {
+      "canonical_id": "LCGLNKUTAGEVQW-UHFFFAOYSA-N",
+      "name": "CH3OCH3",
+      "smiles": "COC",
+      "formula": "C2H6O",
+      "aliases": [
+        "CH3OCH3",
+        "DME",
+        "DIMETHYLETHER"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "CH3OCH3"
+      ]
+    },
+    {
+      "canonical_id": "UHOVQNZJYSORNB-UHFFFAOYSA-N",
+      "name": "C6H6",
+      "smiles": "c1ccccc1",
+      "formula": "C6H6",
+      "aliases": [
+        "C6H6",
+        "BENZENE",
+        "A1"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C6H6"
+      ]
+    },
+    {
+      "canonical_id": "CIUQDSCDWFSTQR-UHFFFAOYSA-N",
+      "name": "C6H5",
+      "smiles": "[c]1ccccc1",
+      "formula": "C6H5",
+      "aliases": [
+        "C6H5",
+        "PHENYL",
+        "A1-"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C6H5"
+      ]
+    },
+    {
+      "canonical_id": "YXFVVABEGXRONW-UHFFFAOYSA-N",
+      "name": "C7H8",
+      "smiles": "Cc1ccccc1",
+      "formula": "C7H8",
+      "aliases": [
+        "C7H8",
+        "TOLUENE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C7H8"
+      ]
+    },
+    {
+      "canonical_id": "SLRMQYXOBQWXCR-UHFFFAOYSA-N",
+      "name": "C7H7",
+      "smiles": "[CH2]c1ccccc1",
+      "formula": "C7H7",
+      "aliases": [
+        "C7H7",
+        "BENZYL"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C7H7"
+      ]
+    },
+    {
+      "canonical_id": "OFBQJSOFQDEBGM-UHFFFAOYSA-N",
+      "name": "C5H12",
+      "smiles": "CCCCC",
+      "formula": "C5H12",
+      "aliases": [
+        "C5H12",
+        "NC5H12",
+        "PENTANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C5H12"
+      ]
+    },
+    {
+      "canonical_id": "VLKZOEOYAKHREP-UHFFFAOYSA-N",
+      "name": "C6H14",
+      "smiles": "CCCCCC",
+      "formula": "C6H14",
+      "aliases": [
+        "C6H14",
+        "NC6H14",
+        "HEXANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C6H14"
+      ]
+    },
+    {
+      "canonical_id": "IMNFDUFMRHMDMM-UHFFFAOYSA-N",
+      "name": "C7H16",
+      "smiles": "CCCCCCC",
+      "formula": "C7H16",
+      "aliases": [
+        "C7H16",
+        "NC7H16",
+        "HEPTANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "nC7H16"
+      ]
+    },
+    {
+      "canonical_id": "TVMXDCGIABBOFY-UHFFFAOYSA-N",
+      "name": "C8H18",
+      "smiles": "CCCCCCCC",
+      "formula": "C8H18",
+      "aliases": [
+        "C8H18",
+        "NC8H18",
+        "OCTANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "nC8H18"
+      ]
+    },
+    {
+      "canonical_id": "GUMULFRCHLJNDY-UHFFFAOYSA-N",
+      "name": "i-octane",
+      "smiles": "CC(C)(C)CC(C)(C)C",
+      "formula": "C8H18",
+      "aliases": [
+        "IC8H18",
+        "I-C8H18",
+        "ISO-OCTANE",
+        "ISOOC8H18"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "iC8H18"
+      ]
+    },
+    {
+      "canonical_id": "DIOQZVSQGTUSAI-UHFFFAOYSA-N",
+      "name": "C10H22",
+      "smiles": "CCCCCCCCCC",
+      "formula": "C10H22",
+      "aliases": [
+        "C10H22",
+        "NC10H22",
+        "DECANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C10H22"
+      ]
+    },
+    {
+      "canonical_id": "SNRUBQQJIBEYMU-UHFFFAOYSA-N",
+      "name": "C12H26",
+      "smiles": "CCCCCCCCCCCC",
+      "formula": "C12H26",
+      "aliases": [
+        "C12H26",
+        "NC12H26",
+        "DODECANE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C12H26"
+      ]
+    },
+    {
+      "canonical_id": "XDTMQSROBMDMFD-UHFFFAOYSA-N",
+      "name": "cyclohexane",
+      "smiles": "C1CCCCC1",
+      "formula": "C6H12",
+      "aliases": [
+        "C6H12",
+        "CYCLOHEXANE",
+        "CHX"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C6H12",
+        "cC6H12"
+      ]
+    },
+    {
+      "canonical_id": "UAEPNZWRGJTJPN-UHFFFAOYSA-N",
+      "name": "methylcyclohexane",
+      "smiles": "CC1CCCCC1",
+      "formula": "C7H14",
+      "aliases": [
+        "C7H14",
+        "METHYLCYCLOHEXANE",
+        "MCH"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C7H14"
+      ]
+    },
+    {
+      "canonical_id": "QGZKDVFQNNGYKY-UHFFFAOYSA-N",
+      "name": "NH3",
+      "smiles": "N",
+      "formula": "NH3",
+      "aliases": [
+        "NH3",
+        "AMMONIA"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "NH3"
+      ]
+    },
+    {
+      "canonical_id": "ODUCDPQEXGNKDN-UHFFFAOYSA-N",
+      "name": "NO",
+      "smiles": "N=O",
+      "formula": "NO",
+      "aliases": [
+        "NO",
+        "NITRICOXIDE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "NO"
+      ]
+    },
+    {
+      "canonical_id": "JCXJVPUVTGWSNB-UHFFFAOYSA-N",
+      "name": "NO2",
+      "smiles": "O=N[O]",
+      "formula": "NO2",
+      "aliases": [
+        "NO2",
+        "NITROGENDIOXIDE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "NO2"
+      ]
+    },
+    {
+      "canonical_id": "GQPLMRYTRLFLPF-UHFFFAOYSA-N",
+      "name": "N2O",
+      "smiles": "N#[N+][O-]",
+      "formula": "N2O",
+      "aliases": [
+        "N2O",
+        "NITROUSOXIDE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "N2O"
+      ]
+    },
+    {
+      "canonical_id": "LELOWRISYMNNSU-UHFFFAOYSA-N",
+      "name": "HCN",
+      "smiles": "C#N",
+      "formula": "HCN",
+      "aliases": [
+        "HCN",
+        "HYDROGENCYANIDE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "HCN"
+      ]
+    },
+    {
+      "canonical_id": "OWIKHYCFFJSOEH-UHFFFAOYSA-N",
+      "name": "HNCO",
+      "smiles": "N=C=O",
+      "formula": "HNCO",
+      "aliases": [
+        "HNCO",
+        "ISOCYANICACID"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "UUIQMZJEGPQKFD-UHFFFAOYSA-N",
+      "name": "methyl butanoate",
+      "smiles": "CCCC(=O)OC",
+      "formula": "C5H10O2",
+      "aliases": [
+        "C5H10O2",
+        "MB",
+        "METHYLBUTANOATE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": [
+        "C3H7COOCH3"
+      ]
+    },
+    {
+      "canonical_id": "YRHYCMZPEVDGFQ-UHFFFAOYSA-N",
+      "name": "methyl decanoate",
+      "smiles": "CCCCCCCCCC(=O)OC",
+      "formula": "C11H22O2",
+      "aliases": [
+        "C11H22O2",
+        "MD",
+        "METHYLDECANOATE"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": []
+    },
+    {
+      "canonical_id": "SPSSULHKWOKEEL-UHFFFAOYSA-N",
+      "name": "TNT",
+      "smiles": "Cc1c([N+](=O)[O-])cc([N+](=O)[O-])cc1[N+](=O)[O-]",
+      "formula": "C7H5N3O6",
+      "aliases": [
+        "C7H5N3O6",
+        "TNT"
+      ],
+      "is_group": false,
+      "note": null,
+      "pics_species_keys": []
+    }
+  ]
+}
